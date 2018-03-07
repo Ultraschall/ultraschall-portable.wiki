@@ -26,5 +26,9 @@ Daraus ergibt sich:
 
 Es bietet sich hier die eigene App von GitHub an, zumindest was das Clonen, commiten und Auschecken von Branches angeht:
 - https://desktop.github.com
-
 Die reicht jetzt eigentlich für unsere Zwecke.
+
+# Tutorial Video
+Hier gibt es mein YouTube Video in dem ich - mit einigen Schleifen - den Workflow konkret am Objekt durchgehe:
+
+https://youtu.be/lz7l3wqo5Ds
