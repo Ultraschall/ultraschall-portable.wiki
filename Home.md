@@ -17,6 +17,7 @@ Daraus ergibt sich:
 9. Wenn der `Pull Request`für ein Issue erfolgt ist, so schieben wir die entsprechende Projektkarte eine Spalte weiter auf `Test und Review`
 10. Der finale `merge request` in den `master` wird nie vom Entwickler selbst, sondern immer von einem anderen Mitglied nach finalem Test/Codereview vorgenommen. Hier wird auch auf ausreichende Dokumentation etc. geachtet. Nach erfolgreichem `merge` wird der `feature-branch` gelöscht - die ganze Historie bleibt ja im Git erhalten.
 11. Issues, die sich durch Änderungen in den Settings von REAPER lösen lassen (Änderungen in den .ini Dateien) werden immer mit einem Screenshot illustriert, der das entsprechende Settings-Fenster zeigt.
+12. Ist ein neues Feature in den `master` gemerged worden, so wird direkt hier im Wiki das Changelog erweitert: https://github.com/Ultraschall/ultraschall-portable/wiki/Ultraschall-Changelog - die GIFs dazu produziert @rstockm
 
 # Kontrollregeln:
 * Die Anzahl aller Karten in der Spalte `Test und Review` ist gleich Anzahl der `Pull Requests`
