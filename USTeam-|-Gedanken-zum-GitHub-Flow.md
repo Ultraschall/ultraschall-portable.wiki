@@ -1,4 +1,16 @@
-warum GitHub Flow für uns vielleicht doch nicht so geeignet ist wie git flow
+## Einleitung
 
-ja, git ist kompliziert,
-aber auch: **_git ist geiler Scheiß_** wirklich
+Tach Gemeinde, ich mach mal den Nörgler und versuche zu erklären, warum der GitHub Flow mir für uns zu "unterkomplex" ;-) zu sein scheint.
+Ich bin der Meinung, dass er gut für Cloud-Software genutzt werden kann. Wenn man oft (mehrmals am Tag) und schnell (nach einem Bug ein Update innerhalb einer Stunde) veröffentlicht.
+
+## Hauptteil
+
+Wie in dem Artikel ... beschrieben ...
+
+<Argumente>
+
+## Schluss
+
+ja, git ist __am Anfang__ (und manchmal) kompliziert, aber auch: **_git ist geiler Scheiß_** wirklich
+
+My single point of view: _Wenn du dich damit angefreundet hast, willst du nicht mehr ohne..._
