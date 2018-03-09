@@ -16,6 +16,7 @@ ja, git ist __am Anfang__ (und manchmal) kompliziert, aber auch: **_git ist geil
 My single point of view: _Wenn du dich damit angefreundet hast, willst du nicht mehr ohne..._
 
 ### Links
+* [git ready - Lerne Git Commit für Commit](http://de.gitready.com/)
 * [github flow](https://guides.github.com/introduction/flow/)
 * [git flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 * [workflow comparison](https://www.atlassian.com/git/tutorials/comparing-workflows)
