@@ -1,7 +1,10 @@
 ## Einleitung
 
-Tach Gemeinde, ich mach mal den Nörgler und versuche zu erklären, warum der GitHub Flow mir für uns zu "unterkomplex" ;-) zu sein scheint.
-Ich bin der Meinung, dass er gut für Cloud-Software genutzt werden kann. Wenn man oft (mehrmals am Tag) und schnell (nach einem Bug ein Update innerhalb einer Stunde) veröffentlicht.
+
+Ich _vermute_, dass der GitHub Flow für uns zu "unterkomplex" ;-) zu sein scheint.
+Ich bin der Meinung, dass er gut für Cloud-Software genutzt werden kann - wenn man oft (mehrmals am Tag) und schnell (nach einem Bug ein Update innerhalb einer Stunde) veröffentlicht.
+
+Ich lass mich gern vom Gegenteil überzeugen. Lasst uns erst einmal mit dem [Github Flow](https://guides.github.com/introduction/flow/) starten.
 
 ## Hauptteil
 
