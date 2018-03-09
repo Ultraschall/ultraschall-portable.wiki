@@ -19,4 +19,5 @@ My single point of view: _Wenn du dich damit angefreundet hast, willst du nicht 
 * [git ready - Lerne Git Commit für Commit](http://de.gitready.com/)
 * [github flow](https://guides.github.com/introduction/flow/)
 * [git flow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+* [git flow cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/index.de_DE.html)
 * [workflow comparison](https://www.atlassian.com/git/tutorials/comparing-workflows)
