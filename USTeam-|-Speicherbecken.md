@@ -19,6 +19,19 @@
 ***
 
 #####  lootsy's corner
+
+#### Doku
+
+##### User
+* https://sendegate.de/t/faq-einfacher-schnitt-aller-spuren/6911
+
+So sollte End-User-Doku künftig aussehen
+
+##### Technical
+* http://mespotine.de/Ultraschall/Changelog.html
+* Reaper API "Doku"
+* Plugin Code - Header files - Abhängigkeiten / Struktur / Klassenmodell...
+
 #### GUI
 * https://github.com/RyanSquared/electron-lua-polymer
 * Electron.NET ? example, VS Code / Zusammenspiel Plugin GUI?
