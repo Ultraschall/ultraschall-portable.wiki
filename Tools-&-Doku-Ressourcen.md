@@ -1,6 +1,6 @@
 ## Tools:
 ### Gif-Erstellung für Beispiele
-Wenn Ihr ein Problem mit nem kurzen Gif zeigen wollt, weil es leichter zu verstehen ist, dann könnt Ihr das Tool LiceCap verwenden:  
+Wenn Ihr ein Problem mit nem kurzen Gif zeigen wollt, weil es leichter zu verstehen ist, dann könnt Ihr das Tool LiceCap verwenden, welches von den Reaper-Entwicklern stammt:  
 [https://www.cockos.com/licecap/](https://www.cockos.com/licecap/)  
 Damit ist es sehr einfach Teile des Bildschirms mitzuschneiden.
   
