@@ -9,7 +9,7 @@ Damit ist es sehr einfach Teile des Bildschirms mitzuschneiden.
 Wenn Eure Gifs zu groß von der Dateigröße sind, könnt Ihr die hiermit optimieren  
 [http://www.lcdf.org/gifsicle/](http://www.lcdf.org/gifsicle/)  
 Gifs in das gleiche Verzeichnis wie das gifsicle command-tool packen und dann  
-`gifsicle -O3 --batch -i *.gif`
+`gifsicle -O3 --batch -i *.gif`  
 im Terminal eingeben.  
   
 ## Dokuressourcen Reaper
