@@ -17,8 +17,10 @@ im Terminal eingeben.
 - [Einführung in das Programmieren von Reaper mit ReaScript(Lua/Python/EEL)](https://www.reaper.fm/sdk/reascript/reascript.php)
 - [Funktionsreferenz für ReaScript - Also auch alle Lua Funktionen](https://www.reaper.fm/sdk/reascript/reascripthelp.html#l)
 - [Einführung in Effekt-Plugin-Programmierung in Reaper für JSFX-Plugins](https://www.reaper.fm/sdk/js/js.php)
-- [Reaper-Internals Doku von @mespotine, z.B. zu Konfigurationsdateien](http://mespotine.de/Ultraschall/Reaper_Introduction.html)  
-
+- [Reaper-Internals Doku von @mespotine, z.B. zu Konfigurationsdateien](http://mespotine.de/Ultraschall/Reaper_Introduction.html)
+- [Die ReaScript/JSFX-Sektion im Reaper-Forum](https://forum.cockos.com/forumdisplay.php?s=a30ff2c9787fc4b3d4cb07bc640d86fa&f=3)
+- [Allgemeine Development-Sektion im Reaper-Forum](https://forum.cockos.com/forumdisplay.php?s=a30ff2c9787fc4b3d4cb07bc640d86fa&f=35)
+  
 ### Theme  
 - [Theme Programmierung mit "Walter" in Reaper - Grundlagen](https://www.reaper.fm/sdk/walter/)
 - [Umfangreiches Tutorial zur Programmierung von "Walter", der Reaper-Themesprache](http://www.houseofwhitetie.com/reaper/walter_themers_guide.pdf)  
