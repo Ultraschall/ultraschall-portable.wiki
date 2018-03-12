@@ -1,17 +1,17 @@
 ## Tools:
 ### Gif-Erstellung für Beispiele
-Wenn Ihr ein Problem mit nem kurzen Gif zeigen wollt, weil es leichter zu verstehen ist, dann könnt Ihr das Tool LiceCap verwenden:
-[https://www.cockos.com/licecap/](https://www.cockos.com/licecap/)
+Wenn Ihr ein Problem mit nem kurzen Gif zeigen wollt, weil es leichter zu verstehen ist, dann könnt Ihr das Tool LiceCap verwenden:  
+[https://www.cockos.com/licecap/](https://www.cockos.com/licecap/)  
 Damit ist es sehr einfach Teile des Bildschirms mitzuschneiden.
-
-
-### Gif Optimierung:
-Wenn Eure Gifs zu groß von der Dateigröße sind, könnt Ihr die hiermit optimieren
-[http://www.lcdf.org/gifsicle/](http://www.lcdf.org/gifsicle/)
-Gifs in das gleiche Verzeichnis wie das gifsicle command-tool packen und dann
+  
+  
+### Gif Optimierung
+Wenn Eure Gifs zu groß von der Dateigröße sind, könnt Ihr die hiermit optimieren  
+[http://www.lcdf.org/gifsicle/](http://www.lcdf.org/gifsicle/)  
+Gifs in das gleiche Verzeichnis wie das gifsicle command-tool packen und dann  
 `gifsicle -O3 --batch -i *.gif`
-im Terminal eingeben.
-
+im Terminal eingeben.  
+  
 ## Dokuressourcen Reaper
 - [Einführung in das Programmieren von Reaper mit ReaScript(Lua/Python/EEL)](https://www.reaper.fm/sdk/reascript/reascript.php)
 - [Funktionsreferenz für ReaScript - Also auch alle Lua Funktionen](https://www.reaper.fm/sdk/reascript/reascripthelp.html#l)
