@@ -20,7 +20,7 @@ im Terminal eingeben.
 - [Reaper-Internals Doku von @mespotine, z.B. zu Konfigurationsdateien](http://mespotine.de/Ultraschall/Reaper_Introduction.html)
 - [Die ReaScript/JSFX-Sektion im Reaper-Forum](https://forum.cockos.com/forumdisplay.php?s=a30ff2c9787fc4b3d4cb07bc640d86fa&f=3)
 - [Allgemeine Development-Sektion im Reaper-Forum](https://forum.cockos.com/forumdisplay.php?s=a30ff2c9787fc4b3d4cb07bc640d86fa&f=35)
-- [Reaper-kb.ini-Dokumentation von Mespotine](http://mespotine.de/Ultraschall/reaper-kb.ini.html)
+- [Reaper-kb.ini-Dokumentation von @mespotine](http://mespotine.de/Ultraschall/reaper-kb.ini.html)
   
 ### Theme  
 - [Theme Programmierung mit "Walter" in Reaper - Grundlagen](https://www.reaper.fm/sdk/walter/)
