@@ -30,4 +30,7 @@ im Terminal eingeben.
 - [OSC in Reaper](https://www.reaper.fm/sdk/osc/osc.php)
 - [verprogrammierbare Mouse-Cursor in Lua](https://www.reaper.fm/sdk/cursors/cursors.php)
 - [Extension-Programmierung - Grundlagen (wie z.B.: SWS oder ultraschall-plugin)](https://www.reaper.fm/sdk/plugin/plugin.php)
-- [Programmierung von VST-Plugins für Reaper](https://www.reaper.fm/sdk/vst/vst_ext.php)  
+- [Programmierung von VST-Plugins für Reaper](https://www.reaper.fm/sdk/vst/vst_ext.php) 
+
+### Design
+- [Frontify Online Styleguide, einigermaßen aktuell](https://company-84856.frontify.com/d/sQ03BjGaxnRg)
