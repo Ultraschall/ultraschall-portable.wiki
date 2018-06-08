@@ -21,7 +21,7 @@ im Terminal eingeben.
 - [Die ReaScript/JSFX-Sektion im Reaper-Forum](https://forum.cockos.com/forumdisplay.php?s=a30ff2c9787fc4b3d4cb07bc640d86fa&f=3)
 - [Allgemeine Development-Sektion im Reaper-Forum](https://forum.cockos.com/forumdisplay.php?s=a30ff2c9787fc4b3d4cb07bc640d86fa&f=35)
 - [Reaper-kb.ini-Dokumentation von @mespotine](http://mespotine.de/Ultraschall/reaper-kb.ini.html)
-- [Posting im REAPER-Forum mit allen Doku-Bereichen von @mespotine](https://chat.ultraschall.io/home)
+- [Posting im REAPER-Forum mit allen Doku-Bereichen von @mespotine](https://forum.cockos.com/showthread.php?t=207635)
   
 ### Theme  
 - [Theme Programmierung mit "Walter" in Reaper - Grundlagen](https://www.reaper.fm/sdk/walter/)
