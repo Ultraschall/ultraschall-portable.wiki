@@ -15,7 +15,7 @@ im Terminal eingeben.
 ## Dokuressourcen Reaper
 ### Programmierung
 - [Einführung in das Programmieren von Reaper mit ReaScript(Lua/Python/EEL)](https://www.reaper.fm/sdk/reascript/reascript.php)
-- [Funktionsreferenz für ReaScript - Also auch alle Lua Funktionen](https://www.reaper.fm/sdk/reascript/reascripthelp.html#l)
+- [Funktionsreferenz für ReaScript - Also auch alle C, Lua und SWS-extension Funktionen](http://mespotine.de/Ultraschall/Reaper_Api_Documentation.html)
 - [Einführung in Effekt-Plugin-Programmierung in Reaper für JSFX-Plugins](https://www.reaper.fm/sdk/js/js.php)
 - [Reaper-Internals Doku von @mespotine, z.B. zu Konfigurationsdateien](http://mespotine.de/Ultraschall/Reaper_Introduction.html)
 - [Die ReaScript/JSFX-Sektion im Reaper-Forum](https://forum.cockos.com/forumdisplay.php?s=a30ff2c9787fc4b3d4cb07bc640d86fa&f=3)
