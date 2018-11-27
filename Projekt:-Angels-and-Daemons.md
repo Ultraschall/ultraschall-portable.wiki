@@ -1,7 +1,9 @@
 ## Ziele 
 
 *Minimalziel:* Automatisierung der „prepared all Tracks“ Funktion. 
+
 *Eigentliches Ziel:* easy-Modus ohne Routing-Matrix. 
+
 *Rechts-unten Ziel:* 
 - automatische Zuordnung der Eingangskanäle (H6 beginnt erst auf Kanal 3!)
 - Automatisches Anlegen von Spuren, wenn ein neues Mikro eingestöpselt/im Interface scharf geschaltet wird (!)
