@@ -1,6 +1,6 @@
 ## Ziele 
 
-*Minimalziel:* Automatisierung der „prepared all Tracks“ Funktion. 
+*Minimalziel:* Automatisierung der „Prepare all Tracks for editing...“ Funktion. 
 
 *Eigentliches Ziel:* easy-Modus ohne Routing-Matrix. 
 
