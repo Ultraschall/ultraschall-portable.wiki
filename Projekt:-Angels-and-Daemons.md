@@ -10,7 +10,7 @@
 
 ## Notwendige Schritte
 
-- Ultraschall-Daemon Prozess der immer läuft (haben wir bereits mit Follow- Modus Überwachung
+- Ultraschall-Daemon Prozess der immer läuft (haben wir bereits mit Follow- Modus Überwachung)
     - Reicht das bestehende Framework, oder brauchen wir ein besseres?
     - Prozess X anmelden im scheduler mit Zeitscheibe
     - Stabilität und Performance? 
