@@ -1,11 +1,11 @@
 ## Vor Ort sind:
-Ralf
-Udo
-Sebastian
-Heiko
-Mespotin
-Ludger (?)
-Daniel(?)
+- Ralf
+- Udo
+- Sebastian
+- Heiko
+- Mespotin
+- Ludger
+- Daniel(?)
 ...?
 
 ## Arbeitsbereiche
