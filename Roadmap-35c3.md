@@ -6,6 +6,7 @@
 - Mespotin
 - Ludger
 - Daniel(?)
+- McSnider
 ...?
 
 ## Arbeitsbereiche
