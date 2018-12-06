@@ -6,7 +6,7 @@
 - Mespotine
 - Ludger
 - Daniel(?)
-- McSnider
+- MacSnider
 ...?
 
 ## Arbeitsbereiche
@@ -27,3 +27,4 @@
 ### Dokumentation (Anwender)
 ### Linux-Support
 ### One-Click-Installer besprechen
+### FollowMode Bugfixes
