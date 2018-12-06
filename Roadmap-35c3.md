@@ -3,7 +3,7 @@
 - Udo
 - Sebastian
 - Heiko
-- Mespotin
+- Mespotine
 - Ludger
 - Daniel(?)
 - McSnider
@@ -26,3 +26,4 @@
 ### Soundboard 2(?).0
 ### Dokumentation (Anwender)
 ### Linux-Support
+### One-Click-Installer besprechen
