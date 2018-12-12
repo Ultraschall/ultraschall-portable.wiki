@@ -11,6 +11,7 @@
 
 ## Arbeitsbereiche
 ### Test und Dokumentation der bisherigen, fertigen Issues für die 3.2
+- FollowMode Bugfixes
 ### Projekt Angels & Daemons
 - Struktur für Ultraschall-Daemon-Dienst (abgeleitet aus Follow-Skript)
 - Automatisierung der "Prepare all tracks for editing" Funtion
@@ -27,4 +28,3 @@
 ### Dokumentation (Anwender)
 ### Linux-Support
 ### One-Click-Installer besprechen
-### FollowMode Bugfixes
