@@ -12,6 +12,7 @@
 ## Arbeitsbereiche
 ### Test und Dokumentation der bisherigen, fertigen Issues für die 3.2
 - FollowMode Bugfixes
+- Tims Kapitelmarken-Glocke
 ### Projekt Angels & Daemons
 - Struktur für Ultraschall-Daemon-Dienst (abgeleitet aus Follow-Skript) 
 - Automatisierung der "Prepare all tracks for editing" Funktion
