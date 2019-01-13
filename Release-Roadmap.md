@@ -7,7 +7,7 @@
 - Automatisierung der "Prepare all tracks for editing" Funktion (Popup)
 - Wiederaufnahme der Aufnahme
 - Erweiterte Funktionen: automatisiertes Routing für StudioLink und Soundboard
-- Erweiterte Funktionen: easy-mode on/of über GUI
+- Erweiterte Funktionen: easy-mode on/off über GUI
 ### Soundboard 2.0
 ### Ultraschall Settings
 - Konfigurationsdatei
@@ -18,7 +18,9 @@
 ### Export-Assistent
 - neue Render-API nutzen?
 - GUI für Metadaten (persistent)
-### Linux-Support ?
+### Linux-Support 
+- Portieren von Message- und File-Dialogen: Native-API => wxWidgets
+- Neuer Build-Process für das Plugin: Pre-built Libraries => CMake-ExternalProjects
 ### Dokumentation (Anwender)
 ### One-Click-Installer?
 
