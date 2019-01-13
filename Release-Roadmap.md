@@ -1,6 +1,8 @@
 ## 3.2 - 15.3.2019
 ### Test und Dokumentation der bisherigen, fertigen Issues für die 3.2
-- FollowMode Bugfixes
+- FollowMode Reimplementation; wird ressourcenschonender
+### springe sinnvolle Elemente an (Itemedges, Marker, Zeitselektion, etc)
+
 ### Tims Kapitelmarken-Glocke?
 ### Projekt Angels & Daemons
 - Struktur für Ultraschall-Daemon-Dienst
@@ -29,3 +31,11 @@
 ### Ablösung der Icon-Bereiche durch eigene GUI
 ### Retina?
 ### Plugin und Server
+### eigene Markerverwaltung, die Plugin und neuen Metadatenserver besser abbildet
+### komplett neuer Exportassistant, der den kompletten Exportworkflow abbildet:
+ - Metadaten
+ - Kapitelmarken/Shownotes/Transkripte
+ - gewünschte Exportaudioformate
+ - eventuell Auphonicanbindung
+ - nicetohave: eventuell gleich hochladen auf Server und Publish(wenn Anbindung an Podlove irgendwie möglich wird)
+### One-Click-Installer - falls in 3.3 noch nicht drin: Installer MIT Konfigurationserhaltungsfeature
