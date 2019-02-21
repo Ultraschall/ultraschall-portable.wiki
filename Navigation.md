@@ -8,8 +8,8 @@ Auf dieser Seite wird das Navigationskonzept für die Ultraschall 3.2 Version di
 | Scrolle Timeline vertikal 
 | Zoom horizontal |`+`/`-`|Pinch||`+`/`-`|Pinch||
 | Zoom vertikal
-| nächste Marke
-| vorherige Marke
+| nächste Marke | `ctrl`+`Pfeiltaste R` | || `ctrl`+`Pfeiltaste R`|  |
+| vorherige Marke | `ctrl`+`Pfeiltaste L` | || `ctrl`+`Pfeiltaste L`|  |
 | nächste Kante
 | vorherige Kante
 | Springe zu Anfang
