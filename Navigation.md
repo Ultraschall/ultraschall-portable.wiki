@@ -4,14 +4,14 @@ Auf dieser Seite wird das Navigationskonzept für die Ultraschall 3.2 Version di
 
 | Aktion | Windows Key | Windows Trackpad | Windows Maus | Mac Key | Mac Trackpad | Mac Maus
 | --- | --- | --- | --- | --- | --- | --- |
-| Scrolle Timeline horizontal | `Pfeiltaste L/R` | || `Pfeiltaste L/R`| Zwei Finger L/R |
+| Scrolle Timeline horizontal | `Links`/`Rechts` | || `Links`/`Rechts`| Zwei Finger L/R |
 | Scrolle Timeline vertikal 
 | Zoom horizontal |`+`/`-`|Pinch||`+`/`-`|Pinch||
 | Zoom vertikal
-| nächste Marke | `ctrl`+`Pfeiltaste R` | || `ctrl`+`Pfeiltaste R`|  |
-| vorherige Marke | `ctrl`+`Pfeiltaste L` | || `ctrl`+`Pfeiltaste L`|  |
-| nächste Kante
-| vorherige Kante
+| nächste Marke | `strg`+`Rechts` | || `ctrl`+`Rechts`|  |
+| vorherige Marke | `strg`+`Links` | || `ctrl`+`Links`|  |
+| nächste Kante | `alt`+`Runter` | || `alt`+`Runter`|  |
+| vorherige Kante  | `alt`+`Hoch` | || `alt`+`Hoch`|  |
 | Springe zu Anfang
 | Springe zu Ende
 
