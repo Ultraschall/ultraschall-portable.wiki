@@ -1,6 +1,6 @@
 Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2019)
 
-[ultraschall_clock] 
+**[ultraschall_clock]**  
     settings for the Ultraschall Clock 
 
     used by: 
@@ -19,7 +19,7 @@ Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2
                     &4 - Show Date
                     
 
-[ultraschall_envelope] 
+**[ultraschall_envelope]**  
     settings for the envelope-height-toggle
 
     used by:
@@ -33,7 +33,7 @@ Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2
                                   false, the height-state is minimum-height(EnvelopeMinHeight)
 
                                   
-[ultraschall_follow]
+**[ultraschall_follow]**  
     settings for the Ultraschall-follow-mode
 
     used by:
@@ -55,7 +55,7 @@ Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2
                     1, followmode is on
 
                     
-[ultraschall_gui]
+**[ultraschall_gui]**  
     settings for the view and the toggle-zoom(z)-action
     
     used by:
@@ -79,7 +79,7 @@ Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2
         zoomin_level      - the zoomed in-factor, that is set, when toggle-arrange-view was toggled; default is 400
 
         
-[ultraschall_magicrouting]
+**[ultraschall_magicrouting]**  
     settings for the Ultraschall Soundcheck/Autorouting
     
     used by:
@@ -97,7 +97,7 @@ Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2
                     preshow, recording, editing
 
         
-[ultraschall_mouse]
+**[ultraschall_mouse]**  
     settings for the mouse-selection-action
     
     used by:
@@ -110,7 +110,7 @@ Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2
                     1, state is toggled off
 
                     
-[ultraschall_playrate]
+**[ultraschall_playrate]**  
     settings for the alternative playrate-setting
  
     used by:
@@ -120,8 +120,8 @@ Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2
         AlternativeRate - the alternative playrate of the project(0.25 to 4; default is 1.5)
 
         
-[ultraschall_start]
-    settings for the first start of ultraschall, after (re-)installation
+**[ultraschall_start]**  
+    settings for the first start of ultraschall, after (re-)installation 
     
     used by:
         __startup.lua
@@ -137,7 +137,7 @@ Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2
                             0, don't show startscreen
                             1, show startscreen
 
-[Ultraschall_Transport]
+**[Ultraschall_Transport]**  
     settings for toggling SafeMode for recording on and off
 
     used by:
@@ -152,7 +152,7 @@ Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2
                                 On, safe-mode is on
 
                                 
-[ultraschall_update]
+**[ultraschall_update]**  
     settings for checking for new updates at startup
     
     used by:
