@@ -1,5 +1,7 @@
 Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2019)
 
+The ultraschall.ini is stored in the resources-folder of an Ultraschal-installation.
+
 **[ultraschall_clock]**  
     settings for the Ultraschall Clock 
 
