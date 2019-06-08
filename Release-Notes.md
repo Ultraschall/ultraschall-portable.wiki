@@ -2,7 +2,7 @@
 
 Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 3.2 Miedinger - 2018-X
+## 3.2 Miedinger - 2019-??-??
 
 ### Changelog
 - REAPER: **Unterstützung der Version 5.x**
