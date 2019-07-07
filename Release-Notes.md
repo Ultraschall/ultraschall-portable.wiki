@@ -13,8 +13,21 @@ Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-V
 
 	[Video: Double-Click to Play](http://ultraschall.fm/wp-content/uploads/2018/01/Double_Click_to_Play.gif)
 
+- Editing: **Cmd+X kopiert Items ins Clipboard**
+  _Items, die mit Cmd+X/Ctrl+X per RippleCut herausgeschnitten werden, werden ins Clipboard kopiert. Somit kann man diese wieder neu einfügen._
+
+_TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-portable/issues/34_
+
+- Navigation: **Zoom-Tasten +/- funktionieren auch kombiniert mit CMD**
+ _Wenn der Keyboardfokus den Zoom per +/- nicht nutzbar macht, kann man sie nun kombinieren mit CMD/Ctrl_
+
+- Navigation: **Zoom auf aktuelle Region*
+ _Man kann jetzt auf die aktuelle Region zoomen mit Alt+ä
+
 - Update: Ultraschall enthält jetzt die Version 2.10.0 des SWS Plug-ins.
   [https://github.com/Ultraschall/ultraschall-portable/issues/112](https://github.com/Ultraschall/ultraschall-portable/issues/112)
+
+- Backend: Ultraschall verfügt nun über ein eigenes programmierbares API mit 900+ Endpunkten, auf welchem zukünftig viele Features basieren werden. Informationen, wie man mit dem API eigenes programmieren kann: ultraschall.fm/api
 
 - Fix: Die Zeit, nach der ein erneuter Update-Check ausgeführt werden soll, wird falsch berechnet. (Danke, [@343max](https://twitter.com/343max))
   [https://github.com/Ultraschall/ultraschall-portable/issues/26](https://github.com/Ultraschall/ultraschall-portable/issues/26)
@@ -30,6 +43,10 @@ Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-V
 
 - Fix: Der Export von Kapitelmarken schlägt fehl, wenn die Länge eines Kapitelmarkentitels 62 Zeichen überschreitet.
   [https://github.com/Ultraschall/ultraschall-portable/issues/109](https://github.com/Ultraschall/ultraschall-portable/issues/109)
+
+- Fix: Der Zoomlimiter schlug bei zu kurzen/neuen Projekten zu heftig zu, so dass man sich keinen Überblick verschaffen konnte. [https://github.com/Ultraschall/ultraschall-portable/issues/1](https://github.com/Ultraschall/ultraschall-portable/issues/1)
+
+- Fix: Wenn mehere Items ausgewählt waren und man auf eines geklickt hat, wurde es nicht mehr exklusiv ausgewählt. [https://github.com/Ultraschall/ultraschall-portable/issues/20](https://github.com/Ultraschall/ultraschall-portable/issues/20)
 
 ### Known Issues
 - Feature: Exportierte Kapitelmarken in MP3-Dateien werden in der Apple Podcast-App (iOS) nicht angezeigt. (Danke, [@twittlik](https://twitter.com/twittlik))
