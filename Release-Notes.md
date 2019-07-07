@@ -13,8 +13,14 @@ Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-V
 
 	[Video: Double-Click to Play](http://ultraschall.fm/wp-content/uploads/2018/01/Double_Click_to_Play.gif)
 
-- Editing: **Cmd+X kopiert Items ins Clipboard**
+- Editing: **RippleCut kopiert Items ins Clipboard**
   _Items, die mit Cmd+X/Ctrl+X per RippleCut herausgeschnitten werden, werden ins Clipboard kopiert. Somit kann man diese wieder neu einfügen._
+
+- Editing: **Editcursor springt nach RippleCut an Schnittstelle**
+ _Wenn man Ripplecut anwendet, springt der Editcursor nun an die Stelle des Schnitts. So kann man dort schnell weiterarbeiten._
+
+- Editing: **Bei RippleCut während Play, springt Playcursor zurück**
+ _Wenn das Projekt abspielt und man per RippleCut editiert, so springt der Playcursor nun zurück. So kann man einfach weiter abhören, ohne erst zurückspringen zu müssen._
 
 _TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-portable/issues/34_
 
@@ -27,7 +33,11 @@ _TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-port
 - Update: Ultraschall enthält jetzt die Version 2.10.0 des SWS Plug-ins.
   [https://github.com/Ultraschall/ultraschall-portable/issues/112](https://github.com/Ultraschall/ultraschall-portable/issues/112)
 
+- Update: Das Developertool Ultraschall StateInspector erhielt einige Bugfixes und Layoutkorrekturen https://github.com/Ultraschall/ultraschall-portable/issues/91
+
 - Backend: Ultraschall verfügt nun über ein eigenes programmierbares API mit 900+ Endpunkten, auf welchem zukünftig viele Features basieren werden. Informationen, wie man mit dem API eigenes programmieren kann: ultraschall.fm/api
+
+- Cleanup: Kontextmenüs wurden aufgeräumt und Einträge entfernt, die für Podcastanwendungsfälle unnötig waren
 
 - Fix: Die Zeit, nach der ein erneuter Update-Check ausgeführt werden soll, wird falsch berechnet. (Danke, [@343max](https://twitter.com/343max))
   [https://github.com/Ultraschall/ultraschall-portable/issues/26](https://github.com/Ultraschall/ultraschall-portable/issues/26)
@@ -47,6 +57,18 @@ _TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-port
 - Fix: Der Zoomlimiter schlug bei zu kurzen/neuen Projekten zu heftig zu, so dass man sich keinen Überblick verschaffen konnte. [https://github.com/Ultraschall/ultraschall-portable/issues/1](https://github.com/Ultraschall/ultraschall-portable/issues/1)
 
 - Fix: Wenn mehere Items ausgewählt waren und man auf eines geklickt hat, wurde es nicht mehr exklusiv ausgewählt. [https://github.com/Ultraschall/ultraschall-portable/issues/20](https://github.com/Ultraschall/ultraschall-portable/issues/20)
+
+- Fix: Der Followmode schaltete sich manchmal aus, wenn man etwas in die Mutespur setzte und mit der Maus über die Mute-Spur fuhr. [https://github.com/Ultraschall/ultraschall-portable/pull/93](https://github.com/Ultraschall/ultraschall-portable/pull/93)
+
+- Fix: Wenn man Enter oder Space gedrückt hielt, sprangen Reaper-Dialoge auf, die nicht für Endnutzende notwendig waren.
+ [https://github.com/Ultraschall/ultraschall-portable/issues/69](https://github.com/Ultraschall/ultraschall-portable/issues/69) - Danke an [@timpritlove](https://twitter.com/timpritlove)
+
+- Fix: Wenn man Umlaute im Userpace-Namen hatte (Björn), konnte funktionierten einige Ultraschall-Features nicht mehr.
+ [https://github.com/Ultraschall/ultraschall-portable/issues/71](https://github.com/Ultraschall/ultraschall-portable/issues/71) Danke an [@HobbyQA](https://twitter.com/HobbyQS) und [@fairsein](https://twitter.com/fair_sein)
+
+- Fix: Wenn es Punkte in der Mute-Spur gab und man RippleCut angewendet hat, konnte es sein, dass zuviel stummgeschaltet wurde. [https://github.com/Ultraschall/ultraschall-portable/issues/58](https://github.com/Ultraschall/ultraschall-portable/issues/58)
+ 
+- Fix: Unter Umständen wurden Marker an falsche Stellen gesetzt, nicht an die Playposition. [https://github.com/Ultraschall/ultraschall-portable/issues/64](https://github.com/Ultraschall/ultraschall-portable/issues/64)
 
 ### Known Issues
 - Feature: Exportierte Kapitelmarken in MP3-Dateien werden in der Apple Podcast-App (iOS) nicht angezeigt. (Danke, [@twittlik](https://twitter.com/twittlik))
