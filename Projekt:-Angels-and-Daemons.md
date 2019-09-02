@@ -8,6 +8,17 @@
 - automatische Zuordnung der Eingangskanäle (H6 beginnt erst auf Kanal 3!)
 - Automatisches Anlegen von Spuren, wenn ein neues Mikro eingestöpselt/im Interface scharf geschaltet wird (!)
 
+## Soundcheck-Module
+- Routing bei neuen Spuren
+- Wechsel der Soundkarte
+- Aufnahme mit internem Mikro
+- Sample-Rate bei Studiolink nicht auf 48K
+- Prepare all tracks for editing triggern/vorschlagen
+- Projekt speichern vor Aufnahme
+- Mehr als ein Soundboard
+- 
+
+
 ## Notwendige Schritte
 
 - Ultraschall-Daemon Prozess der immer läuft (haben wir bereits mit Follow- Modus Überwachung)
