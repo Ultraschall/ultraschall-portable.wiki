@@ -11,3 +11,4 @@ Der Standardwert für ein neues Projekt ist vollautomatisch.
 
 
 # ToDos
+- Ducking auf Soundboard, an/ausschaltbar über Settings
