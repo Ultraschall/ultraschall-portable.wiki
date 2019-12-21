@@ -50,7 +50,7 @@ Nach Auswahl des zu testenden Branches könnt ihr oben ganz rechts den Reiter "F
 
 ### 8
 Es fehlen dazu aber noch zwei Dateien:
-1. Die Passende REAPER.app oder .exe Datei. Schaut hierzu im #edeltesterinnen Kanal im Rocket.Chat vorbei, dort sind die jeweils benötigten Versionen zu finden.
+1. Die Passende REAPER.app oder .exe Datei. Schaut hierzu im #edeltesterinnen Kanal im Rocket.Chat vorbei, dort sind die jeweils benötigten Versionen zu finden - und zwar als pinned Message.
 2 (optional) Wenn ihr eine lizensierte Version von REAPER habt, könnt ihr eure Lizenzdatei ebenfalls in den Ordner Ultraschall-Ordner den ihr unter 5. angegeben habt kopieren. Die Datei heißt 'reaper-license.rk' und die findet ihr so: Startet euer normales REAPER und geht oben im Menü auf 'Options' und dann auf 'Show REAPER ressource path...' - dort liegt dann die Lizenzdatei.
 ***Wichtig:** kommt nicht auf die Idee, auch die REAPER.app / .exe aus dem VErzeichnis zu nehmen - unsere Versionen laufen immer schon mit neueren Versionen.
 ![](https://user-images.githubusercontent.com/3195116/69893963-e9bf6980-1318-11ea-9644-a2123168e9da.png)
