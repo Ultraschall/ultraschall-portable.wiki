@@ -30,6 +30,9 @@ _TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-port
 - Navigation: **Zoom auf aktuelle Region*
  _Man kann jetzt auf die aktuelle Region zoomen mit Alt+ä
 
+- UltraClock: enthält nun neue einschaltbare Anzeigen wie: Zeitselektion, Länge des Projekts, letzter/nächster Marker und die Möglichkeit sich die Länge des restlichen Projekts anzuzeigen(aktuelle Position bis Ende des Projekts)
+
+
 - Update: Ultraschall enthält jetzt die Version 2.10.0 des SWS Plug-ins.
   [https://github.com/Ultraschall/ultraschall-portable/issues/112](https://github.com/Ultraschall/ultraschall-portable/issues/112)
 
