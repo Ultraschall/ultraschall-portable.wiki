@@ -38,7 +38,7 @@ _TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-port
 
 - Update: Das Developertool Ultraschall StateInspector erhielt einige Bugfixes und Layoutkorrekturen https://github.com/Ultraschall/ultraschall-portable/issues/91
 
-- Backend: Ultraschall verfügt nun über ein eigenes programmierbares API mit 900+ Endpunkten, auf welchem zukünftig viele Features basieren werden. Informationen, wie man mit dem API eigenes programmieren kann: ultraschall.fm/api
+- Backend: Ultraschall verfügt nun über ein eigenes programmierbares API mit 1000+ Endpunkten, auf welchem zukünftig viele Features basieren werden. Informationen, wie man mit dem API eigenes programmieren kann: ultraschall.fm/api
 
 - Cleanup: Kontextmenüs wurden aufgeräumt und Einträge entfernt, die für Podcastanwendungsfälle unnötig waren
 
