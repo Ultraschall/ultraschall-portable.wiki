@@ -25,12 +25,10 @@ Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-V
 - Editing: **Umbenennen von Takes via Alt+N**
 _Takes können nun umbenannt werden per Shortcut. Das hilft auch dabei in der ProjectBay im Storyboard-View einen besseren Überblick zu bekommen, da Takes nicht mehr kryptisch _01_audio_002_ heißen, sondern z.B. _MeinBesterTake_
 
-_TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-portable/issues/34_
-
 - Navigation: **JKL-Shuttle**
- _Die drei Tasten J,K und L funktionieren wie ein Shuttle-Rad:
- _L spielt vorwärts. Die Wiedergabegechwindigkeit lässt sich durch mehrfaches drücken erhöhen.
- _K beendet den Shuttlemodus und stoppt die Wiedergabe.
+ _Die drei Tasten J,K und L funktionieren wie ein Shuttle-Rad:  
+ _L spielt vorwärts. Die Wiedergabegechwindigkeit lässt sich durch mehrfaches drücken erhöhen.  
+ _K beendet den Shuttlemodus und stoppt die Wiedergabe.  
  _J verhält sich wie die L-Taste, aber rückwärts.
 
 - Navigation: **Zoom-Tasten +/- funktionieren auch kombiniert mit CMD**
