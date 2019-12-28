@@ -55,6 +55,9 @@ _Es gibt jetzt eine zentrale Stelle für Ultraschall-Settings beheimatet im Podc
 - Export: **Plausibilitätscheck vor dem rendern**
  _Vor dem Export wird geprüft, ob Track stumm geschaltet sind und eine Warnung ausgegeben._
 
+- Soundcheck: **Warnhinweise für diverse Probleme**
+_Um diverse Probleme zu vermeiden, gibt es jetzt den Ultraschall-Soundcheck. Ist fälschlicherweise das interne Notebookmikrofon ausgewählt, wurde das Projekt noch nicht gespeichert? Diese und andere Dinge werden überprüft und die benutzende Person muss einschreiten, um die Probleme zu beseitigen._
+
 - UltraClock: enthält nun neue einschaltbare Anzeigen wie: Zeitselektion, Länge des Projekts, letzter/nächster Marker und die Möglichkeit sich die Länge des restlichen Projekts anzuzeigen(aktuelle Position bis Ende des Projekts)
 https://github.com/Ultraschall/ultraschall-portable/issues/125
 
