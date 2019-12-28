@@ -27,8 +27,12 @@ _TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-port
 - Navigation: **Zoom-Tasten +/- funktionieren auch kombiniert mit CMD**
  _Wenn der Keyboardfokus den Zoom per +/- nicht nutzbar macht, kann man sie nun kombinieren mit CMD/Ctrl_
 
-- Navigation: **Zoom auf aktuelle Region*
+- Navigation: **Zoom auf aktuelle Region**
  _Man kann jetzt auf die aktuelle Region zoomen mit Alt+ä
+
+- Navigation: **Manueller Follow Mode**
+_In der vorherigen Version gab es einen Automatismus, der den Follow Mode in bestimmten, sinnvollen Situationen ausgeschaltet hat. Dieser Automatismus funktionierte für Einige nicht und kann nun ausgeschaltet werden.
+Der Followmode bleibt dann solange eingeschaltet, bis man ihn dediziert ausschaltet.
 
 - UltraClock: enthält nun neue einschaltbare Anzeigen wie: Zeitselektion, Länge des Projekts, letzter/nächster Marker und die Möglichkeit sich die Länge des restlichen Projekts anzuzeigen(aktuelle Position bis Ende des Projekts)
 https://github.com/Ultraschall/ultraschall-portable/issues/125
