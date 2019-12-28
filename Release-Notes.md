@@ -27,6 +27,9 @@ Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-V
 - Editing: **Umbenennen von Takes via Alt+N**
 _Takes können nun umbenannt werden per Shortcut. Das hilft auch dabei in der ProjectBay im Storyboard-View einen besseren Überblick zu bekommen, da Takes nicht mehr kryptisch _01_audio_002_ heißen, sondern z.B. _MeinBesterTake_
 
+- Editing: **Kapitelglocke**
+_Aktiviert man die Kapitelglocke in den Ultraschall Settings ertönt ein Glockenklang, wenn der Playcursor an einer Kapitelmarke vorbeikommt. So kann man die Augen vom Bildschirm wenden (z.B. wenn man Shownotes schreibt) und bekommt trotzdem mit, wenn ein Kapitelwechsel ist._
+
 - Editing: **MediaItem Enden snappen jetzt in unseren Projekttemplates**
 _wenn man unsere Projekttemplates benutzt, kann man Items nicht nur an den Anfang "snappen" lassen, wenn man sie aneinander schiebt, sondern auch ans Ende. Wenn das für Euch hilfreich ist, gebt uns Bescheid und wir bauen es generell für alle Projekte ein._
 
