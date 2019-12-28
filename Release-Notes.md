@@ -26,8 +26,8 @@ Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-V
 _Takes können nun umbenannt werden per Shortcut. Das hilft auch dabei in der ProjectBay im Storyboard-View einen besseren Überblick zu bekommen, da Takes nicht mehr kryptisch _01_audio_002_ heißen, sondern z.B. _MeinBesterTake_
 
 - Navigation: **JKL-Shuttle**
- Die drei Tasten **J**,**K** und **L** funktionieren wie ein Shuttle-Rad:  
- **L** spielt vorwärts. Die Wiedergabegechwindigkeit lässt sich durch mehrfaches drücken erhöhen.  
+ Die drei Tasten **J**,**K** und **L** funktionieren wie ein Shuttle-Rad. Man kann damit mit drei Fingern auf der Tastatur sehr schnell in der Timeline navigieren. Die Geschwindigkeitsstufen sind: 1, 2, 3, 5, 8, 20, 40 und 100 fach.  
+ **L** spielt vorwärts. Die Wiedergabegeschwindigkeit lässt sich durch mehrfaches drücken erhöhen.  
  **K** beendet den Shuttlemodus und stoppt die Wiedergabe.  
  **J** verhält sich wie die L-Taste, aber rückwärts.
 
