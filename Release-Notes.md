@@ -8,6 +8,9 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - REAPER: **Unterstützung der Version 6.x**
   _Ultraschall 4.0 ist für die Version 6.x von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig._ **Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen**, _die Ultraschall-Erweiterungen werden dann deaktiviert._
 
+- GUI: **Retina/HiDPI-Support**
+Benutzendenoberfläche ist nun auf Retina(Mac)/HiDPI(Windows) aufgelöst. Für schärfer aussehende Podcasts, als es die Realität erlaubt.
+
 - Editing: **Doppelklick für Play**
   _Ein Doppelklick in der Zeitleiste oder dem Editierfenster spielt wie bisher ab der angeklickten Position ab. Zusätzlich kann nun auch mit einem Doppelklick auf Leerstellen zwischen Items das Abspielen gestartet werden._
 
