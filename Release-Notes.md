@@ -59,7 +59,7 @@ _Es gibt jetzt eine zentrale Stelle für Ultraschall-Settings beheimatet im Podc
 https://github.com/Ultraschall/ultraschall-portable/issues/125
 
 - **Galaktisch: Moonlander**
-_Wenn Du Dich langweilst während des Schneidens, lande doch das ein oder andere Mal auf dem Mond. Je erfolgreicher, desto höher die Punktzahl. Mit Musik und Highscore.
+Wenn Du Dich langweilst während des Schneidens, lande doch das ein oder andere Mal auf dem Mond. Je erfolgreicher, desto höher die Punktzahl. Mit Musik und Highscore.
 
 - Update: Ultraschall enthält jetzt die Version 2.10.0 des SWS Plug-ins.
   [https://github.com/Ultraschall/ultraschall-portable/issues/112](https://github.com/Ultraschall/ultraschall-portable/issues/112)
