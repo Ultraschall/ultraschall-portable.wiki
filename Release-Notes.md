@@ -9,7 +9,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
   _Ultraschall 4.0 ist für die Version 6.x von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig._ **Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen**, _die Ultraschall-Erweiterungen werden dann deaktiviert._
 
 - GUI: **Retina/HiDPI-Support**
-  _Benutzendenoberfläche ist nun auf Retina(Mac)/HiDPI(Windows) aufgelöst. Für schärfer aussehende Podcasts, als es die Realität erlaubt.
+  _Benutzendenoberfläche ist nun auf Retina(Mac)/HiDPI(Windows) aufgelöst. Für schärfer aussehende Podcasts, als es die Realität erlaubt._
 
 - Editing: **Doppelklick für Play**
   _Ein Doppelklick in der Zeitleiste oder dem Editierfenster spielt wie bisher ab der angeklickten Position ab. Zusätzlich kann nun auch mit einem Doppelklick auf Leerstellen zwischen Items das Abspielen gestartet werden._
@@ -47,11 +47,11 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
  _Wenn der Keyboardfokus den Zoom per +/- nicht nutzbar macht, kann man sie nun kombinieren mit CMD/Ctrl_
 
 - Navigation: **Zoom auf aktuelle Region**
- _Man kann jetzt auf die aktuelle Region zoomen mit Alt+ä
+ _Man kann jetzt auf die aktuelle Region zoomen mit Alt+ä_
 
 - Navigation: **Manueller Follow Mode**
  _In der vorherigen Version gab es einen Automatismus, der den Follow Mode in bestimmten, sinnvollen Situationen ausgeschaltet hat. Dieser Automatismus funktionierte für Einige nicht und kann nun ausgeschaltet werden.
-Der Followmode bleibt dann solange eingeschaltet, bis man ihn dediziert ausschaltet.
+Der Followmode bleibt dann solange eingeschaltet, bis man ihn dediziert ausschaltet._
 
 - Settings: **eigene Ultraschall Settings**
 _Es gibt jetzt eine zentrale Stelle für Ultraschall-Settings beheimatet im Podcastmenü. Dort können diverse Ultraschall spezifische Einstellungen gemacht werden._
@@ -63,20 +63,23 @@ _Es gibt jetzt eine zentrale Stelle für Ultraschall-Settings beheimatet im Podc
 _Um diverse Probleme zu vermeiden, gibt es jetzt den Ultraschall-Soundcheck. Ist fälschlicherweise das interne Notebookmikrofon ausgewählt, wurde das Projekt noch nicht gespeichert? Diese und andere Dinge werden überprüft und die benutzende Person muss einschreiten, um die Probleme zu beseitigen._
 
 - UltraClock: **Neue Anzeigen** 
-  _enthält nun neue einschaltbare Anzeigen wie: Zeitselektion, Länge des Projekts, letzter/nächster Marker und die Möglichkeit sich die Länge des restlichen Projekts anzuzeigen(aktuelle Position bis Ende des Projekts)
+  _enthält nun neue einschaltbare Anzeigen wie: Zeitselektion, Länge des Projekts, letzter/nächster Marker und die Möglichkeit sich die Länge des restlichen Projekts anzuzeigen(aktuelle Position bis Ende des Projekts)_
 https://github.com/Ultraschall/ultraschall-portable/issues/125
 
 - **Galaktisch: Moonlander**
-Wenn Du Dich langweilst während des Schneidens, lande doch das ein oder andere Mal auf dem Mond. Je erfolgreicher, desto höher die Punktzahl. Mit Musik und Highscore.
+  _Wenn Du Dich langweilst während des Schneidens, lande doch das ein oder andere Mal auf dem Mond. Je erfolgreicher, desto höher die Punktzahl. Mit Musik und Highscore._
 
 - Update: Ultraschall enthält jetzt die Version 2.10.0 des SWS Plug-ins.
   [https://github.com/Ultraschall/ultraschall-portable/issues/112](https://github.com/Ultraschall/ultraschall-portable/issues/112)
 
-- Update: Das Developertool Ultraschall StateInspector erhielt einige Bugfixes und Layoutkorrekturen https://github.com/Ultraschall/ultraschall-portable/issues/91
+- Update: **Ultraschall State-Inspector**
+  _Das Developertool Ultraschall StateInspector erhielt einige Bugfixes und Layoutkorrekturen_ https://github.com/Ultraschall/ultraschall-portable/issues/91
 
-- Backend: Ultraschall verfügt nun über ein eigenes programmierbares API mit 1000+ Endpunkten, auf welchem zukünftig viele Features basieren werden. Informationen, wie man mit dem API eigenes programmieren kann: ultraschall.fm/api
+- Backend: **Ultraschall-API** 
+  _Ultraschall verfügt nun über ein eigenes programmierbares API mit 1000+ Endpunkten, auf welchem zukünftig viele Features basieren werden. Informationen, wie man mit dem API eigenes programmieren kann: ultraschall.fm/api_
 
-- Cleanup: Kontextmenüs wurden aufgeräumt und Einträge entfernt, die für Podcastanwendungsfälle unnötig waren
+- Cleanup: **Kontextmenüs aufgeräumt**
+ _und Einträge entfernt, die für Podcastanwendungsfälle unnötig waren_
 
 - Fix: Die Zeit, nach der ein erneuter Update-Check ausgeführt werden soll, wird falsch berechnet. (Danke, [@343max](https://twitter.com/343max))
   [https://github.com/Ultraschall/ultraschall-portable/issues/26](https://github.com/Ultraschall/ultraschall-portable/issues/26)
