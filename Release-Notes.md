@@ -22,6 +22,9 @@ Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-V
 - Editing: **Bei RippleCut während Play, springt Playcursor zurück**
  _Wenn das Projekt abspielt und man per RippleCut editiert, so springt der Playcursor nun zurück. So kann man einfach weiter abhören, ohne erst zurückspringen zu müssen._
 
+- Editing: **Umbenennen von Takes via Alt+N**
+_Takes können nun umbenannt werden per Shortcut. Das hilft auch dabei in der ProjectBay im Storyboard-View einen besseren Überblick zu bekommen, da Takes nicht mehr kryptisch _01_audio_002_ heißen, sondern z.B. _MeinBesterTake_
+
 _TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-portable/issues/34_
 
 - Navigation: **Zoom-Tasten +/- funktionieren auch kombiniert mit CMD**
