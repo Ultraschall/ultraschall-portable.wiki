@@ -49,6 +49,9 @@ _wenn man unsere Projekttemplates benutzt, kann man Items nicht nur an den Anfan
 _In der vorherigen Version gab es einen Automatismus, der den Follow Mode in bestimmten, sinnvollen Situationen ausgeschaltet hat. Dieser Automatismus funktionierte für Einige nicht und kann nun ausgeschaltet werden.
 Der Followmode bleibt dann solange eingeschaltet, bis man ihn dediziert ausschaltet.
 
+- Settings: **eigene Ultraschall Settings**
+_Es gibt jetzt eine zentrale Stelle für Ultraschall-Settings beheimatet im Podcastmenü. Dort können diverse Ultraschall spezifische Einstellungen gemacht werden._
+
 - Export: **Plausibilitätscheck vor dem rendern**
  _Vor dem Export wird geprüft, ob Track stumm geschaltet sind und eine Warnung ausgegeben._
 
