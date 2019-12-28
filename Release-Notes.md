@@ -27,6 +27,12 @@ _Takes können nun umbenannt werden per Shortcut. Das hilft auch dabei in der Pr
 
 _TODO!!- Navigation: JKL-Shuttle https://github.com/Ultraschall/ultraschall-portable/issues/34_
 
+- Navigation: **JKL-Shuttle**
+ _Die drei Tasten J,K und L funktionieren wie ein Shuttle-Rad:
+ _L spielt vorwärts. Die Wiedergabegechwindigkeit lässt sich durch mehrfaches drücken erhöhen.
+ _K beendet den Shuttlemodus und stoppt die Wiedergabe.
+ _J verhält sich wie die L-Taste, aber rückwärts.
+
 - Navigation: **Zoom-Tasten +/- funktionieren auch kombiniert mit CMD**
  _Wenn der Keyboardfokus den Zoom per +/- nicht nutzbar macht, kann man sie nun kombinieren mit CMD/Ctrl_
 
