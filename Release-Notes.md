@@ -9,7 +9,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
   _Ultraschall 4.0 ist für die Version 6.x von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig._ **Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen**, _die Ultraschall-Erweiterungen werden dann deaktiviert._
 
 - GUI: **Retina/HiDPI-Support**
-Benutzendenoberfläche ist nun auf Retina(Mac)/HiDPI(Windows) aufgelöst. Für schärfer aussehende Podcasts, als es die Realität erlaubt.
+  _Benutzendenoberfläche ist nun auf Retina(Mac)/HiDPI(Windows) aufgelöst. Für schärfer aussehende Podcasts, als es die Realität erlaubt.
 
 - Editing: **Doppelklick für Play**
   _Ein Doppelklick in der Zeitleiste oder dem Editierfenster spielt wie bisher ab der angeklickten Position ab. Zusätzlich kann nun auch mit einem Doppelklick auf Leerstellen zwischen Items das Abspielen gestartet werden._
@@ -21,6 +21,7 @@ Benutzendenoberfläche ist nun auf Retina(Mac)/HiDPI(Windows) aufgelöst. Für s
 
 - Editing: **CMD/CTRL+Drag Item verschiebt das Item und aktiviert gleichzeitig den Ripple All Modus**
  _Wird eine Item mit gedrückter CMD/CTRL Taste bewegt, dann wird der Ripple All Modus aktiviert._
+
 - Editing: **Editcursor springt nach RippleCut an Schnittstelle**
  _Wenn man Ripplecut anwendet, springt der Editcursor nun an die Stelle des Schnitts. So kann man dort schnell weiterarbeiten._
 
@@ -28,13 +29,13 @@ Benutzendenoberfläche ist nun auf Retina(Mac)/HiDPI(Windows) aufgelöst. Für s
  _Wenn das Projekt abspielt und man per RippleCut editiert, so springt der Playcursor nun zurück. So kann man einfach weiter abhören, ohne erst zurückspringen zu müssen._
 
 - Editing: **Umbenennen von Takes via Alt+N**
-_Takes können nun umbenannt werden per Shortcut. Das hilft auch dabei in der ProjectBay im Storyboard-View einen besseren Überblick zu bekommen, da Takes nicht mehr kryptisch _01_audio_002_ heißen, sondern z.B. _MeinBesterTake_
+  _Takes können nun umbenannt werden per Shortcut. Das hilft auch dabei in der ProjectBay im Storyboard-View einen besseren Überblick zu bekommen, da Takes nicht mehr kryptisch _01_audio_002_ heißen, sondern z.B. _MeinBesterTake_
 
 - Editing: **Kapitelglocke**
-_Aktiviert man die Kapitelglocke in den Ultraschall Settings ertönt ein Glockenklang, wenn der Playcursor an einer Kapitelmarke vorbeikommt. So kann man die Augen vom Bildschirm wenden (z.B. wenn man Shownotes schreibt) und bekommt trotzdem mit, wenn ein Kapitelwechsel ist._
+  _Aktiviert man die Kapitelglocke in den Ultraschall Settings ertönt ein Glockenklang, wenn der Playcursor an einer Kapitelmarke vorbeikommt. So kann man die Augen vom Bildschirm wenden (z.B. wenn man Shownotes schreibt) und bekommt trotzdem mit, wenn ein Kapitelwechsel ist._
 
 - Editing: **MediaItem Enden snappen jetzt in unseren Projekttemplates**
-_wenn man unsere Projekttemplates benutzt, kann man Items nicht nur an den Anfang "snappen" lassen, wenn man sie aneinander schiebt, sondern auch ans Ende. Wenn das für Euch hilfreich ist, gebt uns Bescheid und wir bauen es generell für alle Projekte ein._
+  _wenn man unsere Projekttemplates benutzt, kann man Items nicht nur an den Anfang "snappen" lassen, wenn man sie aneinander schiebt, sondern auch ans Ende. Wenn das für Euch hilfreich ist, gebt uns Bescheid und wir bauen es generell für alle Projekte ein._
 
 - Navigation: **JKL-Shuttle**
  _Die drei Tasten **J**,**K** und **L** funktionieren wie ein Shuttle-Rad. Man kann damit mit drei Fingern auf der Tastatur sehr schnell in der Timeline navigieren. Die Geschwindigkeitsstufen sind: 1, 2, 3, 5, 8, 20, 40 und 100 fach.  
@@ -49,7 +50,7 @@ _wenn man unsere Projekttemplates benutzt, kann man Items nicht nur an den Anfan
  _Man kann jetzt auf die aktuelle Region zoomen mit Alt+ä
 
 - Navigation: **Manueller Follow Mode**
-_In der vorherigen Version gab es einen Automatismus, der den Follow Mode in bestimmten, sinnvollen Situationen ausgeschaltet hat. Dieser Automatismus funktionierte für Einige nicht und kann nun ausgeschaltet werden.
+ _In der vorherigen Version gab es einen Automatismus, der den Follow Mode in bestimmten, sinnvollen Situationen ausgeschaltet hat. Dieser Automatismus funktionierte für Einige nicht und kann nun ausgeschaltet werden.
 Der Followmode bleibt dann solange eingeschaltet, bis man ihn dediziert ausschaltet.
 
 - Settings: **eigene Ultraschall Settings**
@@ -61,7 +62,8 @@ _Es gibt jetzt eine zentrale Stelle für Ultraschall-Settings beheimatet im Podc
 - Soundcheck: **Warnhinweise für diverse Probleme**
 _Um diverse Probleme zu vermeiden, gibt es jetzt den Ultraschall-Soundcheck. Ist fälschlicherweise das interne Notebookmikrofon ausgewählt, wurde das Projekt noch nicht gespeichert? Diese und andere Dinge werden überprüft und die benutzende Person muss einschreiten, um die Probleme zu beseitigen._
 
-- UltraClock: enthält nun neue einschaltbare Anzeigen wie: Zeitselektion, Länge des Projekts, letzter/nächster Marker und die Möglichkeit sich die Länge des restlichen Projekts anzuzeigen(aktuelle Position bis Ende des Projekts)
+- UltraClock: **Neue Anzeigen** 
+  _enthält nun neue einschaltbare Anzeigen wie: Zeitselektion, Länge des Projekts, letzter/nächster Marker und die Möglichkeit sich die Länge des restlichen Projekts anzuzeigen(aktuelle Position bis Ende des Projekts)
 https://github.com/Ultraschall/ultraschall-portable/issues/125
 
 - **Galaktisch: Moonlander**
