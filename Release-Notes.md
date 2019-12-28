@@ -1,6 +1,6 @@
 # Release Notes
 
-Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
+Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
 ## 4.0 ?? - 2020-??-??
 
