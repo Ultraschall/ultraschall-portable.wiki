@@ -16,6 +16,8 @@ Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-V
 - Editing: **RippleCut kopiert Items ins Clipboard**
   _Items, die mit Cmd+X/Ctrl+X per RippleCut herausgeschnitten werden, werden ins Clipboard kopiert. Somit kann man diese wieder neu einfügen._
 
+- Editing: **CMD/CTRL+Drag Item verschiebt das Item und aktiviert gleichzeitig den Ripple All Modus**
+ _Wird eine Item mit gedrückter CMD/CTRL Taste bewegt, dann wird der Ripple All Modus aktiviert._
 - Editing: **Editcursor springt nach RippleCut an Schnittstelle**
  _Wenn man Ripplecut anwendet, springt der Editcursor nun an die Stelle des Schnitts. So kann man dort schnell weiterarbeiten._
 
