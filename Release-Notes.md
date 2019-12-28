@@ -25,6 +25,9 @@ Die nachfolgenden Features werden ausführlich in unseren Ultraschall-Tutorial-V
 - Editing: **Umbenennen von Takes via Alt+N**
 _Takes können nun umbenannt werden per Shortcut. Das hilft auch dabei in der ProjectBay im Storyboard-View einen besseren Überblick zu bekommen, da Takes nicht mehr kryptisch _01_audio_002_ heißen, sondern z.B. _MeinBesterTake_
 
+- Editing: **MediaItem Enden snappen jetzt in unseren Projekttemplates**
+_wenn man unsere Projekttemplates benutzt, kann man Items nicht nur an den Anfang "snappen" lassen, wenn man sie aneinander schiebt, sondern auch ans Ende. Wenn das für Euch hilfreich ist, gebt uns Bescheid und wir bauen es generell für alle Projekte ein.
+
 - Navigation: **JKL-Shuttle**
  Die drei Tasten **J**,**K** und **L** funktionieren wie ein Shuttle-Rad. Man kann damit mit drei Fingern auf der Tastatur sehr schnell in der Timeline navigieren. Die Geschwindigkeitsstufen sind: 1, 2, 3, 5, 8, 20, 40 und 100 fach.  
  **L** spielt vorwärts. Die Wiedergabegeschwindigkeit lässt sich durch mehrfaches drücken erhöhen.  
