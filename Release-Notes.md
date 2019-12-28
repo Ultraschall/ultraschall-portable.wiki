@@ -46,6 +46,9 @@ _wenn man unsere Projekttemplates benutzt, kann man Items nicht nur an den Anfan
 _In der vorherigen Version gab es einen Automatismus, der den Follow Mode in bestimmten, sinnvollen Situationen ausgeschaltet hat. Dieser Automatismus funktionierte für Einige nicht und kann nun ausgeschaltet werden.
 Der Followmode bleibt dann solange eingeschaltet, bis man ihn dediziert ausschaltet.
 
+- Export: **Plausibilitätscheck vor dem rendern**
+ _Vor dem Export wird geprüft, ob Track stumm geschaltet sind und eine Warnung ausgegeben._
+
 - UltraClock: enthält nun neue einschaltbare Anzeigen wie: Zeitselektion, Länge des Projekts, letzter/nächster Marker und die Möglichkeit sich die Länge des restlichen Projekts anzuzeigen(aktuelle Position bis Ende des Projekts)
 https://github.com/Ultraschall/ultraschall-portable/issues/125
 
