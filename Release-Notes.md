@@ -2,7 +2,14 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 4.0 ?? - 2020-??-??
+## 4.0 Beta 2 - 2019-12-29
+
+- Editing: **Belegung des Mausrades**
+  _Mit gedrückter Mausrad-Taste kann man die Inhalte des Editierfensters frei verschieben._
+
+
+
+## 4.0 Beta 1 - 2019-12-28
 
 ### Changelog
 - REAPER: **Unterstützung der Version 6.x**
