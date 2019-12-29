@@ -13,7 +13,8 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Editing: **Normalisierung**
   _Im Kontextmenü für Items gibt es zwei neue Einträge: mit `Toggle normalize items` werden die ausgewählten items normalisiert. Noch schneller geht es mit `shift`+`alt`+`Klick`. Ein bereits normalisiertes item wird wieder auf seine Urspungslautstärke zurückgestellt. Der zweite Eintrag `Normalize loudness to .. -23 LUFS` analysiert die Lautheit des Items und normalisiert dann auf das -23 LUFS Ziel._
 
-
+- Editing: **Fileinfo**
+  _Im Kontextmenü für Items gibt es einen neuen Eintrag `Open item path in explorer/finder' der die Quelldatei des Items im Dateisystem anzeigt._
 
 ## 4.0 Beta 1 - 2019-12-28
 
