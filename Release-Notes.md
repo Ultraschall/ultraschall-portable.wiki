@@ -5,8 +5,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 4.0 Beta 2 - 2019-12-29
 
 - Editing: **Belegung des Mausrades**
-  _Mit gedrückter Mausrad-Taste kann man die Inhalte des Editierfensters frei verschieben._
-_Das Mausrad scrollt zur Mauszeiger-Position hinein und heraus._
+  _Mit gedrückter Mausrad-Taste kann man die Inhalte des Editierfensters frei verschieben. Das Mausrad scrollt zur Mauszeiger-Position hinein und heraus. Mit `SHIFT` und dem Mausrad scrollt die Timeline horizontal, mit `alt` und Mausrad vertikal._
 
 
 
