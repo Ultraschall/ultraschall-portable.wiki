@@ -10,6 +10,8 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Editing: **Schneller Schnitt**
   _Mit `alt`+`Klick` wird das unter dem Mauszeiger befindliche Item geteilt und die rechte Hälfte ausgewählt. Mit `alt`+`cmd`+`Klick` wird das unter dem Mauszeiger befindliche Item geteilt und die linke Hälfte gelöscht. Diese beiden Shortcuts sind ausgesprochen mächtig für einen schnellen Schnitt gebauter Beiträge._ 
 
+- Editing: **Normalisierung**
+  _Im Kontextmenü für Items gibt es zwei neue Einträge: mit `Toggle normalize items` werden die ausgewählten items normalisiert. Noch schneller geht es mit `shift`+`alt`+`Klick`. Ein bereits normalisiertes item wird wieder auf seine Urspungslautstärke zurückgestellt. Der zweite Eintrag `Normalize loudness to .. -23 LUFS` analysiert die Lautheit des Items und normalisiert dann auf das -23 LUFS Ziel._
 
 
 
