@@ -6,6 +6,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 - Editing: **Belegung des Mausrades**
   _Mit gedrückter Mausrad-Taste kann man die Inhalte des Editierfensters frei verschieben._
+_Das Mausrad scrollt zur Mauszeiger-Position hinein und heraus._
 
 
 
