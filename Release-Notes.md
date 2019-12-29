@@ -7,6 +7,10 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Editing: **Belegung der Maus**
   _Mit gedrückter Mausrad-Taste kann man die Inhalte des Editierfensters frei verschieben. Das Mausrad scrollt zur Mauszeiger-Position hinein und heraus. Mit `shift` und dem Mausrad scrollt die Timeline horizontal, mit `alt` und Mausrad vertikal._
 
+- Editing: **Schneller Schnitt**
+  _Mit `alt`+`Klick` wird das unter dem Mauszeiger befindliche Item geteilt und die rechte Hälfte ausgewählt._
+
+
 
 
 ## 4.0 Beta 1 - 2019-12-28
