@@ -5,5 +5,6 @@
 - Move Items verticalli mit Shift
 - Render Button soll alle Spuren selektieren
 - Belegung der Maus: vertikales zoomen geht mit Strg + Mausrad statt Alt + Mausrad.
+- Maus-Modifier für -23LUFS
 
 
