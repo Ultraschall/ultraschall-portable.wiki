@@ -9,5 +9,7 @@
 - Routing Bug StudioLink Sondboard
 - 16 CPUs
 - Ultracklock im Edit-View
+- JKL Abstufungen
+- JKL für Abspielen
 
 
