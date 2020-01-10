@@ -11,5 +11,6 @@
 - Ultracklock im Edit-View
 - JKL Abstufungen
 - JKL für Abspielen
+- Mouseover Text bei Export Audio Button
 
 
