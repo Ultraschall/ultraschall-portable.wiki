@@ -12,5 +12,6 @@
 - JKL Abstufungen
 - JKL für Abspielen
 - Mouseover Text bei Export Audio Button
+- Ausgewählte Tracks etwas hervorheben
 
 
