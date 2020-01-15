@@ -3,10 +3,10 @@
 - Ultracklock im Edit-View
 - JKL Abstufungen
 - JKL für Abspielen
-- Mouseover Text bei Export Audio Button
 - Ausgewählte Tracks etwas hervorheben (geht nicht?)
 
 Done
+- Mouseover Text bei Export Audio Button
 - Render Button soll alle Spuren selektieren
 - Nach Prepare all tracks... Effekte und Dynamics 2 auf Soundboard und StudioLink
 - Projekt-Templates mit Dynamics 2
