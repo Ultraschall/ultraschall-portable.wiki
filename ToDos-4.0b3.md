@@ -1,4 +1,3 @@
-- Render Button soll alle Spuren selektieren
 - Belegung der Maus: vertikales zoomen geht mit Strg + Mausrad statt Alt + Mausrad.
 - Maus-Modifier für -23LUFS
 - Ultracklock im Edit-View
@@ -8,6 +7,7 @@
 - Ausgewählte Tracks etwas hervorheben (geht nicht?)
 
 Done
+- Render Button soll alle Spuren selektieren
 - Nach Prepare all tracks... Effekte und Dynamics 2 auf Soundboard und StudioLink
 - Projekt-Templates mit Dynamics 2
 - Alles Retina
