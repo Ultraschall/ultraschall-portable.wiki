@@ -26,7 +26,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
   _Über das Zahnrad können viele zusätzliche Informationen zur Uhr hinzugefügt werden._
 
 - Vorlagen: **Effektwege**
-  _In den Vorlagen für Traks und Projekten (normale Spuren, StudioLink) werden jetzt immer EW und Ultraschall Dynamics 2 mit eingerichtet - müssen aber händisch aktiviert werden._
+  _In den Vorlagen von Tracks und Projekten (normale Spuren, StudioLink) werden jetzt immer EQ und Ultraschall Dynamics 2 mit eingerichtet - müssen aber händisch aktiviert werden._
 
 
 ## 4.0 Beta 2 - 2019-12-29
