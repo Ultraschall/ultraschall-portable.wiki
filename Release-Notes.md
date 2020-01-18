@@ -4,7 +4,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.0 Beta 3 - 2020-01-18
 
-- Fix: **Setzen von Kapitelmarken**
+- Bugfix: **Setzen von Kapitelmarken**
   _Das Setzen/Verschieben von Kapitelmarken in die Zukunft führt nun nicht mehr zum Löschen von Aufzeichnungen._
 
 - Theme: **Retina Unterstützung**
@@ -12,6 +12,18 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 - Soundboard: **Midi Aktionen**
   _Alle relevanten Funktionen des Soundboards können nun direkt als Aktionen aufgerufen und auf eigene Midi-interfaces gemappt werden._
+
+- Schnitt: **Springen zu Kanten**
+  _Mit `alt`+`links/rechts` springt man zu den Kanten der items. Wenn Spuren selektiert sind, werden nur die Items dieser Spur(en) angesprungen. Sind Items selektiert, kann man mit `shift`+`alt`+`links/rechts` den Start oder das Ende der Selektion anspringen.
+
+- Bugfix: **Export**
+  _Wenn der Render-Dialog aufgerufen wird, werden vorher wieder alle Spuren selektiert für einen möglichen Multitrack Export Richtung Auphonic._
+
+- Bugfix: **Soundboard Ducking und StudioLink**
+  _StudioLink Spuren können nun auch das Ducking des Soundboards aktivieren._
+
+- Ultraclock: **Settings**
+  _Über das Zahnrad können viele zusätzliche Informationen zur Uhr hinzugefügt werden._
 
 
 
