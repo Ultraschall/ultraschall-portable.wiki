@@ -5,7 +5,13 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 4.0 Beta 3 - 2020-01-18
 
 - Fix: **Setzen von Kapitelmarken**
-  _Das Setzen/Verschieben von Kapitelmarken in die Zukunft _
+  _Das Setzen/Verschieben von Kapitelmarken in die Zukunft führt nun nicht mehr zum Löschen von Aufzeichnungen._
+
+- Theme: **Retina Unterstützung**
+  _Alle relevanten Teile der Nutzeroberfläche werden nun auch in Retina-Auflösung angezeigt. Man sieht direkt, ob der Retina-modus aktiviert wurde: das Ultraschall-Logo oben links hat dann ein kleines R in der Mitte._
+
+- Soundboard: **Midi Aktionen**
+  _Alle relevanten Funktionen des Soundboards können nun direkt als Aktionen aufgerufen und auf eigene Midi-interfaces gemappt werden._
 
 
 
