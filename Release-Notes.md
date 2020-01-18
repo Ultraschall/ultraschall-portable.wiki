@@ -2,6 +2,13 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
+## 4.0 Beta 3 - 2020-01-18
+
+- Fix: **Setzen von Kapitelmarken**
+  _Das Setzen/Verschieben von Kapitelmarken in die Zukunft _
+
+
+
 ## 4.0 Beta 2 - 2019-12-29
 
 - Editing: **Belegung der Maus**
