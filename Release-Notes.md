@@ -2,6 +2,13 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
+## 4.0 Beta 4 - 2020-01-xx
+
+- Bugfix: **Colorpicker**
+  _Der Colorpicker funktioniert nun auch im Retina-Modus vernünftig._
+- Marker: **Marker mit Zeitstempel**
+  _Mit dem Shortcut `alt`+`cmd`+`m` setzt man eine Kapitelmarke, die als Namen den aktuellen Zeitstempel enthält im Format YYYY-MM-DD; HH:MM:SS
+
 ## 4.0 Beta 3 - 2020-01-18
 
 - Bugfix: **Setzen von Kapitelmarken**
