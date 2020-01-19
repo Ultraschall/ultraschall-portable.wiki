@@ -7,7 +7,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Bugfix: **Colorpicker**
   _Der Colorpicker funktioniert nun auch im Retina-Modus vernünftig._
 - Marker: **Marker mit Zeitstempel**
-  _Mit dem Shortcut `alt`+`cmd`+`m` setzt man eine Kapitelmarke, die als Namen den aktuellen Zeitstempel enthält im Format YYYY-MM-DD; HH:MM:SS
+  _Mit dem Shortcut `alt`+`cmd`+`m` setzt man eine Kapitelmarke, die als Namen den aktuellen Zeitstempel enthält im Format YYYY-MM-DD; HH:MM:SS_
 
 ## 4.0 Beta 3 - 2020-01-18
 
