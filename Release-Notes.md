@@ -3,13 +3,14 @@
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
 ## 4.0 Beta 4 - 2020-01-xx
-
+- Export: Im Eingabedialog für die MP3-Metadaten sind nun auch Kommas erlaubt, so dass man Kommas nun auch z.B. im Titel eines MP3 haben kann.
 - Bugfix: **Colorpicker**
   _Der Colorpicker funktioniert nun auch im Retina-Modus vernünftig._
 - Marker: **Marker mit Zeitstempel**
   _Mit dem Shortcut `alt`+`cmd`+`m` setzt man eine Kapitelmarke, die als Namen den aktuellen Zeitstempel enthält im Format YYYY-MM-DD; HH:MM:SS_
 - Bugfix: **Doppelklick bei der Aufnahme**
   _Ein Doppelklick bei der Aufnahme auf ein Item oder den Arrangeview führt nicht mehr zu einem Stop der laufenden Aufnahme._
+
 
 ## 4.0 Beta 3 - 2020-01-18
 
