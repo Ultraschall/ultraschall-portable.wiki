@@ -3,9 +3,9 @@
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
 ## 4.0 Beta 4 - 2020-02-xx 
-- Editing: **Abhören wähend Items löscht**
+- Editing: **Abhören während man Items löscht**  
   _Wenn man das Projekt abspielt, Ripple-All eingeschaltet hat und man Items mit Delete löscht, so springt die Abspielposition passend zurück, um nahtlos das Projekt weiter abhören zu können._
-- Editing: **Löschen von Tracks**
+- Editing: **Löschen von Tracks**  
   _Die Entf/Del/Backspace-Tasten löschen nun nicht mehr Tracks. Somit ist es ausgeschlossen, dass man aus Versehen Tracks entfernt. Das Löschen geht weiterhin über Rechtsklick auf Track und "Remove Tracks"._
 - Export: **Metadaten-Dialog**
   _Im Eingabedialog für die MP3-Metadaten sind nun auch Kommas erlaubt, so dass man Kommas nun auch z.B. im Titel eines MP3 haben kann._
