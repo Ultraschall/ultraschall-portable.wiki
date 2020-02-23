@@ -9,6 +9,9 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Export: **Rich Chapters mit Bildern und URLs**
   _Der `Èdit Chapters` Bereich des Export-Assistenten - auch zu erreichen über `alt`+`shift`+`m` wurde erheblich erweitert: man kann nun dort direkt Kapitelmarken editieren sowie Kapitelbilder und URLs verwalten. Um einem Kapitel ein Bild zuzuordnen, erstellt man eine leere Spur, in die man per Drad and Drop einfach beliebige Bilder positionieren kann.
 
+- Theme: **Neues Iconset**
+  _Sämtliche Icons der Buttonleisten wurden als Vektoren neu gezeichnet und liegen nun auch in Retina-Auflösung vor (dank an @twittlik)._
+
 - Editing: **Abhören während man Items löscht**
   _Wenn man das Projekt abspielt, Ripple-All eingeschaltet hat und man Items mit Delete löscht, so springt die Abspielposition passend zurück, um nahtlos das Projekt weiter abhören zu können._
 
