@@ -6,6 +6,9 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Startscreen: **Neuer Startscreen und Quick Tutorial**
   _Beim Start wird ein neuer Screen angezeigt, der die Neuerungen der 4.0 Release präsentiert. Hier lässt sich auch ein Quick Tutorial starten, dass verschiedene Aspekte von Ultraschall kompakt erklärt._
 
+- Export: **Rich Chapters mit Bildern und URLs**
+  _Der `Èdit Chapters` Bereich des Export-Assistenten - auch zu erreichen über `alt`+`shift`+`m` wurde erheblich erweitert: man kann nun dort direkt Kapitelmarken editieren sowie Kapitelbilder und URLs verwalten. Um einem Kapitel ein Bild zuzuordnen, erstellt man eine leere Spur, in die man per Drad and Drop einfach beliebige Bilder positionieren kann.
+
 - Editing: **Abhören während man Items löscht**
   _Wenn man das Projekt abspielt, Ripple-All eingeschaltet hat und man Items mit Delete löscht, so springt die Abspielposition passend zurück, um nahtlos das Projekt weiter abhören zu können._
 
@@ -180,8 +183,6 @@ https://github.com/Ultraschall/ultraschall-portable/issues/125
 - Fix: Unter Umständen wurden Marker an falsche Stellen gesetzt, nicht an die Playposition. [https://github.com/Ultraschall/ultraschall-portable/issues/64](https://github.com/Ultraschall/ultraschall-portable/issues/64)
 
 ### Known Issues
-- Feature: Exportierte Kapitelmarken in MP3-Dateien werden in der Apple Podcast-App (iOS) nicht angezeigt. (Danke, [@twittlik](https://twitter.com/twittlik))
-  [https://github.com/Ultraschall/ultraschall-portable/issues/113](https://github.com/Ultraschall/ultraschall-portable/issues/113)
 
 - Bug: MP4-Dateien, die exportierte Ultraschall-Daten enthalten, werden in der iTunes-Vorschau nicht wiedergegeben. (Danke [@schanzpaulifunk](https://twitter.com/schanzpaulifunk))
   [https://github.com/Ultraschall/ultraschall-portable/issues/114](https://github.com/Ultraschall/ultraschall-portable/issues/114)
