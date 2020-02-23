@@ -24,6 +24,9 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Ultraclock: **Immer sichtbar**
   _Die stark erweiterte Ultracklock ist nun in allen Views voreingestellt._
 
+- Mastering: **Shortcut für Normalisierung**
+  _Der Shortcut auf einem Item `shift`+`alt`+`Klick` startet nun eine Analyse der Lautheit des Items und normalisiert dann auf gemittelte -23 LUFS._
+
 - Bugfix: **Colorpicker**
   _Der Colorpicker funktioniert nun auch im Retina-Modus vernünftig._
 
