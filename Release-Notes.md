@@ -49,7 +49,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
   _Alle relevanten Teile der Nutzeroberfläche werden nun auch in Retina-Auflösung angezeigt. Man sieht direkt, ob der Retina-modus aktiviert wurde: das Ultraschall-Logo oben links hat dann ein kleines R in der Mitte._
 
 - Soundboard: **Midi Aktionen**
-  _Alle relevanten Funktionen des Soundboards können nun direkt als Aktionen aufgerufen und auf eigene Midi-interfaces gemappt werden._
+  _Alle relevanten Funktionen des Soundboards können nun direkt als Aktionen aufgerufen und auf eigene Midi-interfaces gemappt werden. Darüberhinaus gibt es eine einfache Playlist-Funktion, die es möglich macht per Knopfdruck die einzelnen Sounds im Soundboard nacheinander abzuspielen. Dadurch muss man nicht mehr im Soundboard klicken um den nächsten Sound zu starten._
 
 - Schnitt: **Springen zu Kanten**
   _Mit `alt`+`links/rechts` springt man zu den Kanten der items. Wenn Spuren selektiert sind, werden nur die Items dieser Spur(en) angesprungen. Sind Items selektiert, kann man mit `shift`+`alt`+`links/rechts` den Start oder das Ende der Selektion anspringen.
