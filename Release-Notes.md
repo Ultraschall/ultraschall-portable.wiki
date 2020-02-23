@@ -18,6 +18,9 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Export: **Metadaten-Dialog**
   _Im Eingabedialog für die MP3-Metadaten sind nun auch Kommas erlaubt, so dass man Kommas nun auch z.B. im Titel eines MP3 haben kann._
 
+- Ultraclock: **Immer sichtbar**
+  _Die stark erweiterte Ultracklock ist nun in allen Views voreingestellt._
+
 - Bugfix: **Colorpicker**
   _Der Colorpicker funktioniert nun auch im Retina-Modus vernünftig._
 
