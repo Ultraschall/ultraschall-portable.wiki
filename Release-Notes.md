@@ -27,6 +27,9 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Mastering: **Shortcut für Normalisierung**
   _Der Shortcut auf einem Item `shift`+`alt`+`Klick` startet nun eine Analyse der Lautheit des Items und normalisiert dann auf gemittelte -23 LUFS._
 
+- Soundboard: **Neues Layout**
+  _Das wichtige Ordner-Icon zum laden von Sounds ist ganz nach links gewandert, damit man es auch auf sehr kleinen Monitoren immer direkt erreichen kann._
+
 - Bugfix: **Colorpicker**
   _Der Colorpicker funktioniert nun auch im Retina-Modus vernünftig._
 
