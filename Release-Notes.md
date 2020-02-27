@@ -2,7 +2,20 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 4.0 Beta 4 - 2020-02-xx 
+
+## 4.0 RC1 - 2020-03-xx 
+
+- Editing: **Ripple Cut**
+  _cmd+x macht nur noch einen Ripple-Cut auf Zeitselektionen. Item Selektionen werden ignoriert.
+cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc._
+
+- Theme: **Transport Icons**
+  _Die Icons im Transportfeld wurden neu gezeichnet und retinarisiert._
+
+- Bugfix: **MagicRouting**
+  _Im Routing-Preset Preshow wird nun ein in der Lautstärke reduziertes Soundboard auch ebenso an eventuelle StudioLink Partner geschickt_
+
+## 4.0 Beta 4 - 2020-02-24 
 - Startscreen: **Neuer Startscreen und Quick Tutorial**
   _Beim Start wird ein neuer Screen angezeigt, der die Neuerungen der 4.0 Release präsentiert. Hier lässt sich auch ein Quick Tutorial starten, dass verschiedene Aspekte von Ultraschall kompakt erklärt._
 
