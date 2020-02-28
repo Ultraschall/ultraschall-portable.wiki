@@ -5,6 +5,9 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.0 RC1 - 2020-03-xx 
 
+- Editing: **Chapter Images**
+  _Chapter Images, die man in die Timeline zieht, haben jetzt eine Länge von 15 Sekunden und lassen sich damit besser greifen (vorher: 1 Sekunde)._
+
 - Editing: **Ripple Cut**
   _cmd+x macht nur noch einen Ripple-Cut auf Zeitselektionen. Item Selektionen werden ignoriert.
 cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc._
