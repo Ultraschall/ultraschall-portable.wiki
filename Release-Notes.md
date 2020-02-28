@@ -10,7 +10,10 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 - Editing: **Ripple Cut**
   _cmd+x macht nur noch einen Ripple-Cut auf Zeitselektionen. Item Selektionen werden ignoriert.
-cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc. alt+delete lösche selektierte items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist._
+cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc. alt+delete lösche selektierte items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist. Entsprechend löscht alt+w selektierte Items aus einer Zeitauswahl, wobei Ripple global ignoriert wird. Ist kein Item selektiert, werden alle in der Auswahl gelöscht._
+
+- Shortcuts: **Tab schließen**
+  _alt+w schießt den aktuellen Projekte-Tab._
 
 - Theme: **Transport Icons**
   _Die Icons im Transportfeld wurden neu gezeichnet und retinarisiert._
