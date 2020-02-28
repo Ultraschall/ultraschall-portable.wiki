@@ -10,7 +10,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 - Editing: **Ripple Cut**
   _cmd+x macht nur noch einen Ripple-Cut auf Zeitselektionen. Item Selektionen werden ignoriert.
-cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc._
+cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc. alt+delete lösche selektierte items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist._
 
 - Theme: **Transport Icons**
   _Die Icons im Transportfeld wurden neu gezeichnet und retinarisiert._
