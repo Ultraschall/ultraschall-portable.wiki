@@ -24,6 +24,9 @@ cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unt
 - Bugfix: **MagicRouting**
   _Im Routing-Preset Preshow wird nun ein in der Lautstärke reduziertes Soundboard auch ebenso an eventuelle StudioLink Partner geschickt_
 
+- Soundcheck: **Verbesserung Overdub Check**
+  _Der Check, ob eine neue Aufnahme nur am Ende einer bestehenden beginnen kann, ist  nun auf Spuren eingeschränkt die auch wirklich armed sind._
+
 - Soundcheck: **Easteregg**
   _Easteregg in den Soundcheck eingebaut._
 
