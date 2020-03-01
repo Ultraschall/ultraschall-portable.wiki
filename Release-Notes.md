@@ -13,7 +13,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc. alt+delete lösche selektierte items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist. Entsprechend löscht alt+w selektierte Items aus einer Zeitauswahl, wobei Ripple global ignoriert wird. Ist kein Item selektiert, werden alle in der Auswahl gelöscht._
 
 - Editing: **Remove Silence**
-  _Im Kontextmenü von Items, im Podcast-Menü sowie über den Shortcut Shift+d findet sich eine neue Funktion: Remove Silence. Zuerst werden selektierte Items auf -23LUFS normalisiert und danach entlang sehr stiller Passagen zerschnitten. Die Stillen Passagen werden entfernt, jedoch nicht zusammengeschoben. Die übrig bleibenden Blöcke werden mit 500ms sanft ein- und ausgeblendet.
+  _Im Kontextmenü von Items, im Podcast-Menü sowie über den Shortcut Shift+d findet sich eine neue Funktion: Remove Silence. Zuerst werden selektierte Items auf -23LUFS normalisiert und danach entlang sehr stiller Passagen zerschnitten. Die Stillen Passagen werden entfernt, jedoch nicht zusammengeschoben. Die übrig bleibenden Blöcke werden mit 500ms sanft ein- und ausgeblendet._
 
 - Export: **Export Assistent**
   _Die Positionierung der Texte ist nun robust gegenüber unterschiedlichen Schriften. Das Episodenbild des Podcats wird alle 2 Sekunden abgefragt, so dass man das Fenster nicht mehr schließen muss um zu sehen, ob es richtig erkannt wurde._
