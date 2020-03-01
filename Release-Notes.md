@@ -24,6 +24,9 @@ cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unt
 - Bugfix: **MagicRouting**
   _Im Routing-Preset Preshow wird nun ein in der Lautstärke reduziertes Soundboard auch ebenso an eventuelle StudioLink Partner geschickt_
 
+- Soundcheck: **Easteregg**
+  _Easteregg in den Soundcheck eingebaut._
+
 ## 4.0 Beta 4 - 2020-02-24 
 - Startscreen: **Neuer Startscreen und Quick Tutorial**
   _Beim Start wird ein neuer Screen angezeigt, der die Neuerungen der 4.0 Release präsentiert. Hier lässt sich auch ein Quick Tutorial starten, dass verschiedene Aspekte von Ultraschall kompakt erklärt._
