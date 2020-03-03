@@ -25,7 +25,7 @@ cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unt
   _Die Icons im Transportfeld wurden neu gezeichnet und retinarisiert._
 
 - Theme: **Entfernen von Tracks**
-  _Um Fehlbediehnung zu minimieren, kann man Tracks nur noch über das Kontextmenü löschen._ 
+  _Um Fehlbedienung zu minimieren, kann man Tracks nur noch über das Kontextmenü löschen._ 
 
 - Bugfix: **MagicRouting**
   _Im Routing-Preset Preshow wird nun ein in der Lautstärke reduziertes Soundboard auch ebenso an eventuelle StudioLink Partner geschickt_
@@ -41,7 +41,7 @@ cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unt
   _Beim Start wird ein neuer Screen angezeigt, der die Neuerungen der 4.0 Release präsentiert. Hier lässt sich auch ein Quick Tutorial starten, dass verschiedene Aspekte von Ultraschall kompakt erklärt._
 
 - Export: **Rich Chapters mit Bildern und URLs**
-  _Der `Èdit Chapters` Bereich des Export-Assistenten - auch zu erreichen über `alt`+`shift`+`m` wurde erheblich erweitert: man kann nun dort direkt Kapitelmarken editieren sowie Kapitelbilder und URLs verwalten. Um einem Kapitel ein Bild zuzuordnen, erstellt man eine leere Spur, in die man per Drad and Drop einfach beliebige Bilder positionieren kann._
+  _Der `Edit Chapters` Bereich des Export-Assistenten - auch zu erreichen über `alt`+`shift`+`m` wurde erheblich erweitert: man kann nun dort direkt Kapitelmarken editieren sowie Kapitelbilder und URLs verwalten. Um einem Kapitel ein Bild zuzuordnen, erstellt man eine leere Spur, in die man per Drag and Drop einfach beliebige Bilder positionieren kann._
 
 - Theme: **Neues Iconset**
   _Sämtliche Icons der Buttonleisten wurden als Vektoren neu gezeichnet und liegen nun auch in Retina-Auflösung vor (dank an @twittlik)._
@@ -50,7 +50,7 @@ cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unt
   _Wenn man das Projekt abspielt, Ripple-All eingeschaltet hat und man Items mit Delete löscht, so springt die Abspielposition passend zurück, um nahtlos das Projekt weiter abhören zu können._
 
 - Editing: **Löschen von Tracks**
-  _Die Entf/Del/Backspace-Tasten löschen nun nicht mehr Tracks. Somit ist es ausgeschlossen, dass man aus Versehen Tracks entfernt. Das Löschen geht weiterhin über Rechtsklick auf Track und "Remove Tracks"._
+  _Die Entf/Del/Backspace-Tasten löschen nun nicht mehr Tracks. Somit ist es ausgeschlossen, dass man aus Versehen Tracks entfernt, wenn man Items entfernen will. Das Löschen von Tracks geht weiterhin über Rechtsklick auf Track und "Remove Tracks"._
 
 - Export: **Metadaten-Dialog**
   _Im Eingabedialog für die MP3-Metadaten sind nun auch Kommas erlaubt, so dass man Kommas nun auch z.B. im Titel eines MP3 haben kann._
