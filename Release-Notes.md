@@ -5,19 +5,19 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 4.0 RC2 - 2020-03-XX
 
 - Soundboard: **Kontrolle per Nummernblock und Playlist-Feature**  
-_Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externen Nummernblock).  
+_Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externen Nummernblock)._
 
-` - 1 bis 9 - toggelt Play/Pause der entsprechenden Soundboard-Slots  `  
+_` - 1 bis 9 - toggelt Play/Pause der entsprechenden Soundboard-Slots  `  
  `- Opt/Alt+1-9 - toggelt Play/Stop  der entsprechenden Soundboard-Slots  `  
- `- , - stoppt alle derzeitig spielenden Sounds(ne Art Not Aus)`  
+ `- , - stoppt alle derzeitig spielenden Sounds(ne Art Not Aus)`  _
 
 _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sounds durchzugehen und abzuspielen. Man kann sich so mehrere O-Töne ins Soundboard in der richtigen Reihenfolge packen und diese dann der Reihe nach abspielen._
 
-`- Plus-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3 ... dann 24)  `  
+_`- Plus-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3 ... dann 24)  `  
 `- Minus-Taste - spielt den vorherigen Sound im Soundboard ab  `  
 `- Enter - pausiert/spielt den aktuellen Soundboard-Slot(nochmal) ab  `  
 `- Opt/Alt+Enter - stoppt derzeitigen Soundboard-Slot  `  
-`- Cmd/Ctrl+Enter - zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde`  
+`- Cmd/Ctrl+Enter - zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde`_
 
 ## 4.0 RC1 - 2020-03-02
 
