@@ -6,6 +6,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 - Soundboard: **Kontrolle per Nummernblock und Playlist-Feature**
 _Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externen Nummernblock).  
+
 _-1 bis 9 - toggelt Play/Pause der entsprechenden SoundboardSlots  
 -Opt/Alt+1-9 - toggelt Play/Stop  der entsprechenden SoundbardSlots  
 -,  - stoppt alle derzeitig spielenden Sounds(ne Art Not Aus)_
