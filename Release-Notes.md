@@ -4,7 +4,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.0 RC2 - 2020-03-XX
 
-- Soundboard: _Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externen Nummernblock).
+- Soundboard: _Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externen Nummernblock).  
 _1 bis 9 - toggelt Play/Pause der entsprechenden SoundbardSlots  
 Opt/Alt+1-9 - toggelt Play/Stop  der entsprechenden SoundbardSlots  
 ,  - stoppt alle derzeitig spielenden Sounds(ne Art Not Aus)_
