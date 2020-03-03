@@ -21,10 +21,10 @@ _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sound
 ```
 
 - Navigation: **Beschleunigung der Cursorbewegung mit Pfeiltasten**  
-Wenn man mit den Pfeiltasten links/rechts den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter.
+_Wenn man mit den Pfeiltasten links/rechts den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter._
 
 - Zeitselektion: **Beschleunigung der Zeitselektion mit Shift+Pfeiltasten**  
-Wenn man mit Shift+links/rechts eine Zeitselektion erstellt und diese tastenkombination gedrückt hält, so beschleunigt das Größer-werden der Zeitselektion. So kann man größere Zeitselektionen schneller per Tastatur auswählen.
+_Wenn man mit Shift+links/rechts eine Zeitselektion erstellt und diese tastenkombination gedrückt hält, so beschleunigt das Größer-werden der Zeitselektion. So kann man größere Zeitselektionen schneller per Tastatur auswählen._
 
 ## 4.0 RC1 - 2020-03-02
 
