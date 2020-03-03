@@ -10,7 +10,7 @@ _`- 1 bis 9 - toggelt Play/Pause der entsprechenden Soundboard-Slots  `
  `- Opt/Alt+1-9 - toggelt Play/Stop  der entsprechenden Soundboard-Slots  `  
  `- , - stoppt alle derzeitig spielenden Sounds(eine Art Not Aus)`  
 _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sounds durchzugehen und abzuspielen. Man kann sich so mehrere O-Töne ins Soundboard in der richtigen Reihenfolge packen und diese dann der Reihe nach abspielen._  
-`- Plus-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3 ... dann 24)  `  
+`- Plus-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3, etc)  `  
 `- Minus-Taste - spielt den vorherigen Sound im Soundboard ab  `  
 `- Enter - pausiert/spielt den aktuellen Soundboard-Slot(nochmal) ab  `  
 `- Opt/Alt+Enter - stoppt derzeitigen Soundboard-Slot  `  
