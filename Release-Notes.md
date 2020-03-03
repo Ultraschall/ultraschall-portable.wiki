@@ -2,8 +2,22 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
+## 4.0 RC2 - 2020-03-XX
 
-## 4.0 RC1 - 2020-03-xx 
+- Soundboard: _Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externen Nummernblock).
+- 1 bis 9 - toggelt Play/Pause der entsprechenden SoundbardSlots
+- Opt/Alt+1-9 - toggelt Play/Stop  der entsprechenden SoundbardSlots
+- ,  - stoppt alle derzeitig spielenden Sounds(ne Art Not Aus)
+
+Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sounds durchzugehen und abzuspielen. Man kann sich so mehrere O-Töne ins Soundboard in der richtigen Reihenfolge packen und diese dann der Reihe nach abspielen.
+
+- Plus-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3 ... dann 24)
+- Minus-Taste - spielt den vorherigen Sound im Soundboard ab
+- Enter - pausiert/spielt den aktuellen Soundboard-Slot(nochmal) ab
+- Opt/Alt+Enter - stoppt derzeitigen Soundboard-Slot
+- Cmd/Ctrl+Enter - zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde_
+
+## 4.0 RC1 - 2020-03-02
 
 - Editing: **Chapter Images**
   _Chapter Images, die man in die Timeline zieht, haben jetzt eine Länge von 15 Sekunden und lassen sich damit besser greifen (vorher: 1 Sekunde)._
