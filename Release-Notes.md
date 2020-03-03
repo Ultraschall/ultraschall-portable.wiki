@@ -19,7 +19,6 @@ _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sound
 - Opt/Alt+Enter - stoppt derzeitigen Soundboard-Slot   
 - Cmd/Ctrl+Enter - zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde 
 ```
-_
 
 - Navigation: **Beschleunigung der Cursorbewegung mit Pfeiltasten**  
 Wenn man mit den Pfeiltasten links/rechts den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter.
