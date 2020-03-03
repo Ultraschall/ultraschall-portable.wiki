@@ -12,11 +12,11 @@ _-1 bis 9 - toggelt Play/Pause der entsprechenden SoundboardSlots
 
 _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sounds durchzugehen und abzuspielen. Man kann sich so mehrere O-Töne ins Soundboard in der richtigen Reihenfolge packen und diese dann der Reihe nach abspielen._
 
-_- Plus-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3 ... dann 24)
--Minus-Taste - spielt den vorherigen Sound im Soundboard ab
--Enter - pausiert/spielt den aktuellen Soundboard-Slot(nochmal) ab
--Opt/Alt+Enter - stoppt derzeitigen Soundboard-Slot
--Cmd/Ctrl+Enter - zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde_
+_- Plus-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3 ... dann 24)  
+-Minus-Taste - spielt den vorherigen Sound im Soundboard ab  
+-Enter - pausiert/spielt den aktuellen Soundboard-Slot(nochmal) ab  
+-Opt/Alt+Enter - stoppt derzeitigen Soundboard-Slot  
+-Cmd/Ctrl+Enter - zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde_  
 
 ## 4.0 RC1 - 2020-03-02
 
