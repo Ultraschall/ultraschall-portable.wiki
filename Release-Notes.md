@@ -24,6 +24,9 @@ cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unt
 - Theme: **Transport Icons**
   _Die Icons im Transportfeld wurden neu gezeichnet und retinarisiert._
 
+- Theme: **Entfernen von Tracks**
+  _Um Fehlbediehnung zu minimieren, kann man Tracks nur noch über das Kontextmenü löschen._ 
+
 - Bugfix: **MagicRouting**
   _Im Routing-Preset Preshow wird nun ein in der Lautstärke reduziertes Soundboard auch ebenso an eventuelle StudioLink Partner geschickt_
 
