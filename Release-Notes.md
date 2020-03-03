@@ -6,10 +6,10 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 - Soundboard: **Kontrolle per Nummernblock und Playlist-Feature**  
 _Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externen Nummernblock)._  
-`- 1 bis 9 - toggelt Play/Pause der entsprechenden Soundboard-Slots  `  
+_`- 1 bis 9 - toggelt Play/Pause der entsprechenden Soundboard-Slots  `  
  `- Opt/Alt+1-9 - toggelt Play/Stop  der entsprechenden Soundboard-Slots  `  
  `- , - stoppt alle derzeitig spielenden Sounds(eine Art Not Aus)`  
-Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sounds durchzugehen und abzuspielen. Man kann sich so mehrere O-Töne ins Soundboard in der richtigen Reihenfolge packen und diese dann der Reihe nach abspielen.  
+_Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sounds durchzugehen und abzuspielen. Man kann sich so mehrere O-Töne ins Soundboard in der richtigen Reihenfolge packen und diese dann der Reihe nach abspielen._  
 `- Plus-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3 ... dann 24)  `  
 `- Minus-Taste - spielt den vorherigen Sound im Soundboard ab  `  
 `- Enter - pausiert/spielt den aktuellen Soundboard-Slot(nochmal) ab  `  
