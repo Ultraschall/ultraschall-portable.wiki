@@ -19,10 +19,10 @@ _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sound
 - Opt/Alt+Enter - stoppt derzeitigen Soundboard-Slot   
 - Cmd/Ctrl+Enter - zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde 
 ```
-
+  
 
 - Soundboard: **Anzeige des Soundboards**
-  _Mit der `TAB`-Taste wird das Soundboard angezeigt. Ist noch keine Soundboard-Spur im Projekt geladen, bekommt man die Möglichkeit direkt eines einzufügen._
+  _Mit der `TAB`-Taste wird das Soundboard angezeigt. Ist noch keine Soundboard-Spur im Projekt geladen, bekommt man die Möglichkeit direkt eine einzufügen._
 
 - Navigation: **Beschleunigung der Cursorbewegung mit Pfeiltasten**  
 _Wenn man mit den Pfeiltasten links/rechts den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter._
