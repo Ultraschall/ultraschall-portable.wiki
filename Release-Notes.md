@@ -25,10 +25,13 @@ _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sound
   _Mit der `TAB`-Taste wird das Soundboard angezeigt. Ist noch keine Soundboard-Spur im Projekt geladen, bekommt man die Möglichkeit direkt eine einzufügen._
 
 - Navigation: **Beschleunigung der Cursorbewegung mit Pfeiltasten**  
-_Wenn man mit den Pfeiltasten links/rechts den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter._
+  _Wenn man mit den Pfeiltasten links/rechts den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter._
 
 - Zeitselektion: **Beschleunigung der Zeitselektion mit Shift+Pfeiltasten**  
-_Wenn man mit Shift+links/rechts eine Zeitselektion erstellt und diese Tastenkombination gedrückt hält, so beschleunigt das Größer-werden der Zeitselektion. So kann man größere Zeitselektionen schneller per Tastatur auswählen._
+  _Wenn man mit Shift+links/rechts eine Zeitselektion erstellt und diese Tastenkombination gedrückt hält, so beschleunigt das Größer-werden der Zeitselektion. So kann man größere Zeitselektionen schneller per Tastatur auswählen._
+
+- SoundCheck: **Mic Check optimiert**
+  _Soundboard- und StudioLink-Spuren lösen nun keinen Mic-Check mehr aus._
 
 ## 4.0 RC1 - 2020-03-02
 
