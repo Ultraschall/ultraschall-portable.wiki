@@ -26,6 +26,9 @@ _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sound
 - Soundboard: **Anzeige des Soundboards**
   _Mit der `TAB`-Taste wird das Soundboard angezeigt. Ist noch keine Soundboard-Spur im Projekt geladen, bekommt man die Möglichkeit direkt eine einzufügen._
 
+- StudioLink: **Version v20.03.3-stable**
+  _Ultraschall liefert nun die aktuellste StudioLink Version mit. Ebenso für das OnAir Live-Streamingmodul._
+
 - Navigation: **Beschleunigung der Cursorbewegung mit Pfeiltasten**  
   _Wenn man mit den Pfeiltasten links/rechts den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter._
 
