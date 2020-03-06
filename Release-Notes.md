@@ -2,19 +2,21 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 4.0 RC2 - 2020-03-XX
+## 4.0 GM - 2020-03-06
 
 - Soundboard: **Kontrolle per Nummernblock und Playlist-Feature**  
 _Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externen Nummernblock)._  
 ```
  - 1 bis 9 - toggelt Play/Pause der entsprechenden Soundboard-Slots
- - Opt/Alt+1-9 - toggelt Play/Stop  der entsprechenden Soundboard-Slots
  - , - stoppt alle derzeitig spielenden Sounds(eine Art Not Aus)
+ - +-Taste - erhöht die Lautstärke des Soundboards
+ - --Taste - verringert die Lautstärke des Soundboards
+ - 0-Taste - fährt die Lautstärke des Soundboards auf einen niedrigen Wert bzw. wieder auf den Ursprungswert (manuelles Ducking)
 ```
 _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sounds durchzugehen und abzuspielen. Man kann sich so mehrere O-Töne ins Soundboard in der richtigen Reihenfolge packen und diese dann der Reihe nach abspielen._  
 ```
-- Plus-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3, etc)  
-- Minus-Taste - spielt den vorherigen Sound im Soundboard ab  
+- *-Taste -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3, etc)  
+- /-Taste - spielt den vorherigen Sound im Soundboard ab  
 - Enter - pausiert/spielt den aktuellen Soundboard-Slot(nochmal) ab  
 - Opt/Alt+Enter - stoppt derzeitigen Soundboard-Slot   
 - Cmd/Ctrl+Enter - zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde 
@@ -32,6 +34,9 @@ _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sound
 
 - SoundCheck: **Mic Check optimiert**
   _Soundboard- und StudioLink-Spuren lösen nun keinen Mic-Check mehr aus._
+
+- Theme: **Entfernen von Tracks**
+  _mit der `delete`-Taste können wieder selektierte Tracks gelöscht werden. Eine Sicherheitsabfrage verhindert Fehlbedienungen._ 
 
 ## 4.0 RC1 - 2020-03-02
 
