@@ -32,7 +32,7 @@ _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sound
 - Zeitselektion: **Beschleunigung der Zeitselektion mit Shift+Pfeiltasten**  
   _Wenn man mit Shift+links/rechts eine Zeitselektion erstellt und diese Tastenkombination gedrückt hält, so beschleunigt das Größer-werden der Zeitselektion. So kann man größere Zeitselektionen schneller per Tastatur auswählen._
 
-- SoundCheck: **Mic Check optimiert**
+- SoundCheck: **Mic-Check optimiert**
   _Soundboard- und StudioLink-Spuren lösen nun keinen Mic-Check mehr aus._
 
 - Theme: **Entfernen von Tracks**
