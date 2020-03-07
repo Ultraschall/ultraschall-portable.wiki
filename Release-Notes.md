@@ -47,8 +47,10 @@ _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sound
   _Chapter Images, die man in die Timeline zieht, haben jetzt eine Länge von 15 Sekunden und lassen sich damit besser greifen (vorher: 1 Sekunde)._
 
 - Editing: **Ripple Cut**
-  _cmd+x macht nur noch einen Ripple-Cut auf Zeitselektionen. Item Selektionen werden ignoriert.
-cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc. `alt`+`delete` lösche selektierte items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist. Entsprechend löscht `alt`+`x` selektierte Items aus einer Zeitauswahl, wobei Ripple global ignoriert wird. Ist kein Item selektiert, werden alle in der Auswahl gelöscht._
+  _`cmd/strg`+`x` macht nur noch einen Ripple-Cut auf Zeitselektionen. Item Selektionen werden ignoriert.
+`cmd/strg`+`delete` macht nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc.
+`alt`+`delete` löscht selektierte Items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist. 
+`alt`+`x` löscht entsprechend selektierte Items aus einer Zeitauswahl, wobei Ripple global ignoriert wird. Ist kein Item selektiert, werden alle in der Auswahl gelöscht._
 
 - Editing: **Remove Silence**
   _Im Kontextmenü von Items, im Podcast-Menü sowie über den Shortcut Shift+d findet sich eine neue Funktion: Remove Silence. Zuerst werden selektierte Items auf -23LUFS normalisiert und danach entlang sehr stiller Passagen zerschnitten. Die Stillen Passagen werden entfernt, jedoch nicht zusammengeschoben. Die übrig bleibenden Blöcke werden mit 500ms sanft ein- und ausgeblendet._
