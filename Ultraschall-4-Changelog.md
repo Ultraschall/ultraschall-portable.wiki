@@ -23,6 +23,12 @@ _`cmd/strg`+`Enter` zeigt den aktuellen Soundboard-Slot an, der mit Enter abgesp
 - Soundboard: **Anzeige des Soundboards**  
 _Mit der `TAB`-Taste wird das Soundboard angezeigt. Ist noch keine Soundboard-Spur im Projekt geladen, bekommt man die Möglichkeit direkt eine einzufügen._
 
+- Soundboard: **Neues Layout**  
+_Das wichtige Ordner-Icon zum laden von Sounds ist ganz nach links gewandert, damit man es auch auf sehr kleinen Monitoren immer direkt erreichen kann._
+
+- Soundboard: **Midi Aktionen**  
+_Alle relevanten Funktionen des Soundboards können nun direkt als Aktionen aufgerufen und auf eigene Midi-Interfaces gemappt werden._
+
 ### StudioLink
 
 - StudioLink: **Version v20.03.3-stable**  
@@ -42,6 +48,9 @@ _Im Kontextmenü von Items, im Podcast-Menü sowie über den Shortcut `shift`+`d
 - Navigation: **Beschleunigung der Cursorbewegung mit Pfeiltasten**  
 _Wenn man mit den Pfeiltasten `links`/`rechts` den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter._
 
+- Navigation: **Springen zu Kanten**  
+_Mit `alt`+`links`/`rechts` springt man zu den Kanten der Items. Wenn Spuren selektiert sind, werden nur die Items dieser Spur(en) angesprungen._
+
 - Zeitselektion: **Beschleunigung der Zeitselektion mit Shift+Pfeiltasten**  
 _Wenn man mit `shift`+`links`/`rechts` eine Zeitselektion erstellt und diese Tastenkombination gedrückt hält, so beschleunigt das Größer-werden der Zeitselektion. So kann man größere Zeitselektionen schneller per Tastatur auswählen._
 
@@ -56,9 +65,17 @@ _Wenn man das Projekt abspielt, `Ripple-All` eingeschaltet hat und man Items lö
 
 ### SoundCheck
 
+### Recording
+
+- Marker: **Marker mit Zeitstempel**  
+_Mit dem Shortcut `alt`+`cmd`+`m` setzt man eine Kapitelmarke, die als Namen den aktuellen Zeitstempel enthält im Format YYYY-MM-DD; HH:MM:SS_
+
 ### MagicRouting
 
 ### Theme
+
+- Theme: **Retina Unterstützung**  
+_Alle relevanten Teile der Nutzeroberfläche werden unter MacOS nun auch in Retina-Auflösung angezeigt. Unter Windows ist dies bei einer HiDPI-Einstellung prinzipiell auch der Fall, jedoch sind hier noch nicht alle Abhängigkeiten zu REAPER erforscht._
 
 - Startscreen: **Neuer Startscreen und Quick-Tutorial**  
 _Beim Start wird ein neuer Screen angezeigt, der die Neuerungen der 4.0 Release präsentiert. Hier lässt sich auch ein Quick-Tutorial starten, dass verschiedene Aspekte von Ultraschall kompakt erklärt._
