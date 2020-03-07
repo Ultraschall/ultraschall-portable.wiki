@@ -48,7 +48,7 @@ _Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sound
 
 - Editing: **Ripple Cut**
   _cmd+x macht nur noch einen Ripple-Cut auf Zeitselektionen. Item Selektionen werden ignoriert.
-cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc. alt+delete lösche selektierte items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist. Entsprechend löscht alt+w selektierte Items aus einer Zeitauswahl, wobei Ripple global ignoriert wird. Ist kein Item selektiert, werden alle in der Auswahl gelöscht._
+cmd+delete mach nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc. `alt`+`delete` lösche selektierte items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist. Entsprechend löscht `alt`+`x` selektierte Items aus einer Zeitauswahl, wobei Ripple global ignoriert wird. Ist kein Item selektiert, werden alle in der Auswahl gelöscht._
 
 - Editing: **Remove Silence**
   _Im Kontextmenü von Items, im Podcast-Menü sowie über den Shortcut Shift+d findet sich eine neue Funktion: Remove Silence. Zuerst werden selektierte Items auf -23LUFS normalisiert und danach entlang sehr stiller Passagen zerschnitten. Die Stillen Passagen werden entfernt, jedoch nicht zusammengeschoben. Die übrig bleibenden Blöcke werden mit 500ms sanft ein- und ausgeblendet._
