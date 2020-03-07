@@ -5,58 +5,57 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 4.0 GM - 2020-03-06
 
 - Soundboard: **Kontrolle per Nummernblock und Playlist-Feature**  
-_Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externem Nummernblock). Achtung: nicht alle Shortcuts funktionieren auf allen Tastaturen, insbesondere unter Windows. Die entsprechenden Aktionen können jedoch leicht manuell auf passende Tasten gemappt werden._  
-```
- - 1 bis 9 - toggelt Play/Pause der entsprechenden Soundboard-Slots
- - , - stoppt alle derzeitig spielenden Sounds(eine Art Not Aus)
- - + - erhöht die Lautstärke des Soundboards
- - - - verringert die Lautstärke des Soundboards
- - 0 - fährt die Lautstärke des Soundboards auf einen niedrigen Wert bzw. wieder auf den Ursprungswert (manuelles Ducking)
-```
-_Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sounds durchzugehen und abzuspielen. Man kann sich so mehrere O-Töne ins Soundboard in der richtigen Reihenfolge packen und diese dann der Reihe nach abspielen._  
-```
-- * -  spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3, etc)  
-- / - spielt den vorherigen Sound im Soundboard ab  
-- Enter - pausiert/spielt den aktuellen Soundboard-Slot(nochmal) ab  
-- Opt/Alt+Enter - stoppt derzeitigen Soundboard-Slot   
-- Cmd/Ctrl+Enter - zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde 
-```
+_Das Soundboard ist nun per Nummernblock auf der Tastatur steuerbar(auch mit externem Nummernblock):_   
+_`1` bis `9` - toggelt Play/Pause der entsprechenden Soundboard-Slots_  
+_`,` stoppt alle derzeitig spielenden Sounds (eine Art Not-Aus)_  
+_`+` erhöht die Lautstärke des Soundboards_  
+_`-` verringert die Lautstärke des Soundboards_  
+_`0` fährt die Lautstärke des Soundboards auf einen niedrigen Wert bzw. wieder auf den Ursprungswert (manuelles Ducking)_  
   
-  
-- Soundboard: **Anzeige des Soundboards**
-  _Mit der `TAB`-Taste wird das Soundboard angezeigt. Ist noch keine Soundboard-Spur im Projekt geladen, bekommt man die Möglichkeit direkt eine einzufügen._
+    _Achtung: nicht alle Shortcuts funktionieren auf allen Tastaturen, insbesondere unter Windows. Die entsprechenden Aktionen können jedoch leicht manuell auf passende Tasten gemappt werden._
 
-- StudioLink: **Version v20.03.3-stable**
-  _Ultraschall liefert nun die aktuellste StudioLink Version mit. Ebenso für das OnAir Live-Streamingmodul._
+- Soundboard: **Playlist-Feature**   
+_Es gibt nun auch ein einfaches Playlist-Feature. Es erlaubt die einzelnen Sounds durchzugehen und abzuspielen. Man kann sich so mehrere O-Töne ins Soundboard in der richtigen Reihenfolge packen und diese dann der Reihe nach abspielen._  
+_`*` spielt den nächsten Sound im Soundboard ab(zuerst 1, dann 2, dann 3, etc)_  
+_`/` spielt den vorherigen Sound im Soundboard ab_  
+_`Enter` pausiert/spielt den aktuellen Soundboard-Slot(nochmal) ab_  
+_`alt`+`Enter` stoppt derzeitigen Soundboard-Slot_   
+_`cmd/strg`+`Enter` zeigt den aktuellen Soundboard-Slot an, der mit Enter abgespielt würde_ 
+  
+- Soundboard: **Anzeige des Soundboards**  
+_Mit der `TAB`-Taste wird das Soundboard angezeigt. Ist noch keine Soundboard-Spur im Projekt geladen, bekommt man die Möglichkeit direkt eine einzufügen._
+
+- StudioLink: **Version v20.03.3-stable**  
+_Ultraschall liefert nun die aktuellste StudioLink Version mit. Ebenso für das OnAir Live-Streamingmodul._
 
 - Navigation: **Beschleunigung der Cursorbewegung mit Pfeiltasten**  
-  _Wenn man mit den Pfeiltasten links/rechts den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter._
+_Wenn man mit den Pfeiltasten `links`/`rechts` den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter._
 
 - Zeitselektion: **Beschleunigung der Zeitselektion mit Shift+Pfeiltasten**  
-  _Wenn man mit Shift+links/rechts eine Zeitselektion erstellt und diese Tastenkombination gedrückt hält, so beschleunigt das Größer-werden der Zeitselektion. So kann man größere Zeitselektionen schneller per Tastatur auswählen._
+_Wenn man mit `Shift`+`links`/`rechts` eine Zeitselektion erstellt und diese Tastenkombination gedrückt hält, so beschleunigt das Größer-werden der Zeitselektion. So kann man größere Zeitselektionen schneller per Tastatur auswählen._
 
-- SoundCheck: **Mic-Check optimiert**
-  _Soundboard- und StudioLink-Spuren lösen nun keinen Mic-Check mehr aus._
+- SoundCheck: **Mic-Check optimiert**  
+_Soundboard- und StudioLink-Spuren lösen nun keinen Mic-Check mehr aus._
 
-- Theme: **Entfernen von Tracks**
-  _mit der `delete`-Taste können wieder selektierte Tracks gelöscht werden. Eine Sicherheitsabfrage verhindert Fehlbedienungen._ 
+- Theme: **Entfernen von Tracks**  
+_mit der `delete`-Taste können wieder selektierte Tracks gelöscht werden. Eine Sicherheitsabfrage verhindert Fehlbedienungen._ 
 
 ## 4.0 RC1 - 2020-03-02
 
 - Editing: **Chapter Images**
   _Chapter Images, die man in die Timeline zieht, haben jetzt eine Länge von 15 Sekunden und lassen sich damit besser greifen (vorher: 1 Sekunde)._
 
-- Editing: **Ripple Cut**
-  _`cmd/strg`+`x` macht nur noch einen Ripple-Cut auf Zeitselektionen. Item Selektionen werden ignoriert.
-`cmd/strg`+`delete` macht nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc.
-`alt`+`delete` löscht selektierte Items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist. 
-`alt`+`x` löscht entsprechend selektierte Items aus einer Zeitauswahl, wobei Ripple global ignoriert wird. Ist kein Item selektiert, werden alle in der Auswahl gelöscht._
+- Editing: **Ripple Cut**  
+_`cmd/strg`+`x` macht nur noch einen Ripple-Cut auf Zeitselektionen. Item Selektionen werden ignoriert._  
+_`cmd/strg`+`delete` macht nun einen Ripple-Cut auf eines oder mehrere Items. das ganze unter Berücksichtigung von Envelopes, Undo etc._  
+_`alt`+`delete` löscht selektierte Items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist._  
+_`alt`+`x` löscht entsprechend selektierte Items aus einer Zeitauswahl, wobei Ripple global ignoriert wird. Ist kein Item selektiert, werden alle in der Auswahl gelöscht._
 
-- Editing: **Remove Silence**
-  _Im Kontextmenü von Items, im Podcast-Menü sowie über den Shortcut Shift+d findet sich eine neue Funktion: Remove Silence. Zuerst werden selektierte Items auf -23LUFS normalisiert und danach entlang sehr stiller Passagen zerschnitten. Die Stillen Passagen werden entfernt, jedoch nicht zusammengeschoben. Die übrig bleibenden Blöcke werden mit 500ms sanft ein- und ausgeblendet._
+- Editing: **Remove Silence**  
+_Im Kontextmenü von Items, im Podcast-Menü sowie über den Shortcut Shift+d findet sich eine neue Funktion: Remove Silence. Zuerst werden selektierte Items auf -23LUFS normalisiert und danach entlang sehr stiller Passagen zerschnitten. Die Stillen Passagen werden entfernt, jedoch nicht zusammengeschoben. Die übrig bleibenden Blöcke werden mit 500ms sanft ein- und ausgeblendet._
 
-- Export: **Export Assistent**
-  _Die Positionierung der Texte ist nun robust gegenüber unterschiedlichen Schriften. Das Episodenbild des Podcats wird alle 2 Sekunden abgefragt, so dass man das Fenster nicht mehr schließen muss um zu sehen, ob es richtig erkannt wurde._
+- Export: **Export Assistent**  
+_Die Positionierung der Texte ist nun robust gegenüber unterschiedlichen Schriften. Das Episodenbild des Podcats wird alle 2 Sekunden abgefragt, so dass man das Fenster nicht mehr schließen muss um zu sehen, ob es richtig erkannt wurde._
 
 - Shortcuts: **Tab schließen**
   _`cmd/strg`+`w` schießt den aktuellen Projekte-Tab._
