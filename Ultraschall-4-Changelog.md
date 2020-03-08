@@ -22,28 +22,28 @@ Man schaltet den Modus um, indem man den Zauberstab aktiviert (vollautomatisch) 
   - Alle anderen Spuren hören sich nur lokal, aber gehen nicht auf den Stream (kein Send auf den Master)
   - Man kann über die neuen Ultraschall-Settings (`shift`+`,`) einstellen, ob im lokalen Kopfhörer-Mix auch ein Anteil der Soundboard(Musik)-Spur zu hören sein soll um sich etwas einzustimmen.
 
-    **Recording:** Die Normale Aufnahmesituation
+  **Recording:** Die Normale Aufnahmesituation
   - Ist der Preset beim neu Anlegen eines Projektes
   - Alle Spuren gehen auf den Master und damit auf einen möglichen Stream
   - Das Routing der StudioLink-Spuren wird automatisch eingestellt
   - Abhängig davon, ob in den Ultraschall-Settings (`shift`+`,`) für das gerade aktive Soundinterface `Lokales Monitoring` aktiviert (Preset) oder deaktiviert ist, gehen die lokalen Spuren in den Kopfhörer-Mix oder nicht.  
 
-    **Editing**: Das Preset für Schnitt und Mastering der Aufnahme
+  **Editing**: Das Preset für Schnitt und Mastering der Aufnahme
   - Alle Spuren gehen auf den Master (wichtig für den Export)
   - Der Master geht in den Kopfhörer-Mix
 
-#### Umschaltung
-Folgende Wege gibt es, um die Presets umzuschalten:
+  #### Umschaltung
+    Folgende Wege gibt es, um die Presets umzuschalten:  
   - Jederzeit per Drücken des jeweiligen Buttons
   - Wählt man `Prepare all tracks for editing` aus, wird automatisch auf den Preset `Editing` umgestellt
 
-#### Ducking
-Für die Presets `Preshow` und `Recording` kann die Sondboard-Spur mit einem Ducking versehen werden. Ist dies in den `Ultraschall-Settings` aktiviert (`shift`+`,`) so fadet das Soundboard automatisiert etwas runter, wenn irgendjemand spricht. Im Preset `editing` ist das Ducking immer deaktiviert.
+  #### Ducking
+    Für die Presets `Preshow` und `Recording` kann die Sondboard-Spur mit einem Ducking versehen werden. Ist dies in den `Ultraschall-Settings` aktiviert (`shift`+`,`) so fadet das Soundboard automatisiert etwas runter, wenn irgendjemand spricht. Im Preset `editing` ist das Ducking immer deaktiviert.  
 
-#### Manuell/Automatisch
-Ist der Zauberstab aktiviert (Preset), dann wird bei jeder Änderung der Anzahl der Spuren im Projekt die Routing-Matrix entsprechend des gerade ausgewählten Presets neu aufgebaut.  
-Ist das Zahnrad deaktiviert, bleibt das Routing in seinem Status Quo - bis es entweder händisch geändert wird oder über einen der Preset-Buttons umgestellt wird.  
-Man kann jederzeit zwischen Automatik oder Manuell umschalten.
+    #### Manuell/Automatisch
+    Ist der Zauberstab aktiviert (Preset), dann wird bei jeder Änderung der Anzahl der Spuren im Projekt die Routing-Matrix entsprechend des gerade ausgewählten Presets neu aufgebaut.  
+    Ist das Zahnrad deaktiviert, bleibt das Routing in seinem Status Quo - bis es entweder händisch geändert wird oder über einen der Preset-Buttons umgestellt wird.  
+    Man kann jederzeit zwischen Automatik oder Manuell umschalten.
 
 
 ### Soundcheck
