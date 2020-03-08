@@ -10,13 +10,20 @@ _Ultraschall 4.0 ist für die Version 6.05 von REAPER optimiert. Alle anderen Ve
 - Soundcheck: **Warnhinweise für diverse Probleme**  
 _Um diverse Probleme zu vermeiden, gibt es jetzt den Ultraschall Soundcheck. Er meldet sich von selbst, wenn ein Problem vorliegt oder kann manuell über `alt`+`shift`+`,` angezeigt werden. Jeder Soundcheck kann entweder vorübergehend mit `Ignore` ignoriert werden oder in den neuen `Ultrachall Settings` dauerhaft deaktiviert werden. Bei jedem Problem helfen `Call to Action`-Buttons bei der schnellen Lösung des jeweiligen Problems._  
 _Folgende Situationen werden permanent im Hintergrund überwacht:_  
-_**Echo-Warnung:** Wenn das gerade verwendete Soundinterface _kein_ `lokales Monitoring` beherrscht, muss die sogenannte `Block Size` kleiner eingestellt werden um ungewünschte Echo-Effekte zu vermeiden. Sinnvoll sind dann Werte von 64 oder 128, ansonsten empfehlen wir 512 um Verzerrungen zu vermeiden._  
-_**Unbekanntes Soundinterface:** Wenn ein Soundinterface zum ersten mal an Ultraschall 4 angeschlossen wird bzw. es nicht in unserer mitgelieferten Datenbank erfasst ist, muss einmalig angegeben werden, ob es `Local Monitoring` unterstützt (siehe `Ultraschall Settings`)_  
-_**Internes Mikrofon:** Hiermit wird verhindert, dass aus Versehen mit dem internen Mikro - etwa des Notebooks - aufgenommen wird anstatt mit dem ebenfalls angeschlossenem Soundinterface._  
-_**Starte Aufnahme nur am Ende:** Verhindert, dass beim Fortsetzen einer Aufnahme ein bereits aufgenommener Teil überschrieben wird bzw. ein alternativer Take angelegt wird._  
-_**Prepare all Tracks for Editing:** Nach jeder Aufnahme kann (und muss!) man hiermit den Modus von Ultraschall von Aufnahme auf Schnitt umschalten._  
-_**48KHz Samplerate:** Wenn StudioLink Spuren aktiv sind oder ein StudioLink OnAir Streaming aktiv ist, muss die Samplerate auf 48KHz eingestellt sein um Klangstörungen zu vermeiden._  
-_**Nicht gespeichertes Projekt:** So früh wie möglich, in jedem Fall aber vor Beginn der Aufnahme, sollte ein Projekt unter eigenem Namen gespeichert werden._  
+  
+    _**Echo-Warnung:** Wenn das gerade verwendete Soundinterface _kein_ `lokales Monitoring` beherrscht, muss die sogenannte `Block Size` kleiner eingestellt werden um ungewünschte Echo-Effekte zu vermeiden. Sinnvoll sind dann Werte von 64 oder 128, ansonsten empfehlen wir 512 um Verzerrungen zu vermeiden._  
+  
+    _**Unbekanntes Soundinterface:** Wenn ein Soundinterface zum ersten mal an Ultraschall 4 angeschlossen wird bzw. es nicht in unserer mitgelieferten Datenbank erfasst ist, muss einmalig angegeben werden, ob es `Local Monitoring` unterstützt (siehe `Ultraschall Settings`)_  
+  
+    _**Internes Mikrofon:** Hiermit wird verhindert, dass aus Versehen mit dem internen Mikro - etwa des Notebooks - aufgenommen wird anstatt mit dem ebenfalls angeschlossenem Soundinterface._  
+  
+    _**Starte Aufnahme nur am Ende:** Verhindert, dass beim Fortsetzen einer Aufnahme ein bereits aufgenommener Teil überschrieben wird bzw. ein alternativer Take angelegt wird._  
+  
+    _**Prepare all Tracks for Editing:** Nach jeder Aufnahme kann (und muss!) man hiermit den Modus von Ultraschall von Aufnahme auf Schnitt umschalten._  
+  
+    _**48KHz Samplerate:** Wenn StudioLink Spuren aktiv sind oder ein StudioLink OnAir Streaming aktiv ist, muss die Samplerate auf 48KHz eingestellt sein um Klangstörungen zu vermeiden._  
+  
+    _**Nicht gespeichertes Projekt:** So früh wie möglich, in jedem Fall aber vor Beginn der Aufnahme, sollte ein Projekt unter eigenem Namen gespeichert werden._  
 
 *** Ultraschall Settings
 
