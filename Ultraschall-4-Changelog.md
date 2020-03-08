@@ -2,8 +2,13 @@
 
 ### REAPER
 
-- REAPER: **Unterstützung der Version 6.05  
+- REAPER: **Unterstützung der Version 6.05**  
 _Ultraschall 4.0 ist für die Version 6.05 von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig._ **Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen**, _die Ultraschall-Erweiterungen werden dann deaktiviert._
+
+- SWS: **SWS Version 2.10**
+_Ultraschall enthält nun die Version 2.10.0 des SWS Plug-ins._
+
+### MagicRouting
 
 ### Soundcheck
 
@@ -141,15 +146,11 @@ _Wenn man das Projekt abspielt, `Ripple-All` eingeschaltet hat und man Items lö
 _Ein Doppelklick in der Zeitleiste oder dem Editierfenster spielt wie bisher ab der angeklickten Position ab. Zusätzlich kann nun auch mit einem Doppelklick auf Leerstellen zwischen Items das Abspielen gestartet werden._
 
 
-
-### SoundCheck
-
 ### Recording
 
 - Marker: **Marker mit Zeitstempel**  
 _Mit dem Shortcut `alt`+`cmd`+`m` setzt man eine Kapitelmarke, die als Namen den aktuellen Zeitstempel enthält im Format YYYY-MM-DD; HH:MM:SS_
 
-### MagicRouting
 
 ### Theme
 
@@ -163,7 +164,7 @@ _Beim Start wird ein neuer Screen angezeigt, der die Neuerungen der 4.0 Release 
 _Sämtliche Icons der Buttonleisten wurden als Vektoren neu gezeichnet und liegen nun auch in Retina-Auflösung vor._
 
 - Ultraclock: **Immer sichtbar und Settings**  
-_Die stark erweiterte Ultracklock ist nun in allen Views voreingestellt. Über das Zahnrad können viele zusätzliche Informationen zur Uhr hinzugefügt werden._
+_Die stark erweiterte Ultracklock ist nun in allen Views voreingestellt. Über das Zahnrad können viele zusätzliche Informationen zur Uhr hinzugefügt werden, etwa: Zeitselektion, Länge des Projekts, letzter/nächster Marker und die Möglichkeit sich die Länge des restlichen Projekts anzuzeigen(aktuelle Position bis Ende des Projekts)._
 
 
 ### Export
@@ -179,4 +180,48 @@ _Das Episodenbild des Podcats wird alle 2 Sekunden abgefragt, so dass man das Fe
 
 - Export: **Plausibilitätscheck vor dem rendern**  
 _Vor dem Export wird geprüft, ob Track stumm geschaltet sind und eine entsprechende Warnung ausgegeben._
+
+### Sonstiges und Bugfixes
+
+- Backend: **Ultraschall-API** 
+_Ultraschall verfügt nun über ein eigenes programmierbares API mit 1000+ Endpunkten, auf welchem zukünftig viele Features basieren werden. Informationen, wie man mit dem API eigene Features programmieren kann: ultraschall.fm/api_
+
+- Update: **Ultraschall State-Inspector**  
+_Das Developertool Ultraschall StateInspector erhielt einige Bugfixes und Layoutkorrekturen._
+
+- Fix: Die Zeit, nach der ein erneuter Update-Check ausgeführt werden soll, wird falsch berechnet. (Danke, [@343max](https://twitter.com/343max))
+  [https://github.com/Ultraschall/ultraschall-portable/issues/26](https://github.com/Ultraschall/ultraschall-portable/issues/26)
+
+- Fix: Absturz beim Import von Kapitelmarken, wenn die ausgewählte Datei fehlerhafte Zeiteinträge enthält. (Danke, [@moritzklenk](https://twitter.com/moritzklenk))
+  [https://github.com/Ultraschall/ultraschall-portable/issues/111](https://github.com/Ultraschall/ultraschall-portable/issues/111)
+
+- Fix: Beim Export von Chaptermarks werden auch Regions exportiert.
+  [https://github.com/Ultraschall/ultraschall-portable/issues/46](https://github.com/Ultraschall/ultraschall-portable/issues/46)
+
+- Fix: Der Export von Kapitelmarken schlägt fehl, wenn eine Kapitelmarke eine oder mehrere Nicht-ANSI-Zeichen enthält. (Danke, Marcus von [@diezugfunker](https://twitter.com/diezugfunker))
+  [https://github.com/Ultraschall/ultraschall-portable/issues/110](https://github.com/Ultraschall/ultraschall-portable/issues/110)
+
+- Fix: Der Export von Kapitelmarken schlägt fehl, wenn die Länge eines Kapitelmarkentitels 62 Zeichen überschreitet.
+  [https://github.com/Ultraschall/ultraschall-portable/issues/109](https://github.com/Ultraschall/ultraschall-portable/issues/109)
+
+- Fix: Der Zoomlimiter schlug bei zu kurzen/neuen Projekten zu heftig zu, so dass man sich keinen Überblick verschaffen konnte. [https://github.com/Ultraschall/ultraschall-portable/issues/1](https://github.com/Ultraschall/ultraschall-portable/issues/1)
+
+- Fix: Wenn mehere Items ausgewählt waren und man auf eines geklickt hat, wurde es nicht mehr exklusiv ausgewählt. [https://github.com/Ultraschall/ultraschall-portable/issues/20](https://github.com/Ultraschall/ultraschall-portable/issues/20)
+
+- Fix: Der Followmode schaltete sich manchmal aus, wenn man etwas in die Mutespur setzte und mit der Maus über die Mute-Spur fuhr. [https://github.com/Ultraschall/ultraschall-portable/pull/93](https://github.com/Ultraschall/ultraschall-portable/pull/93)
+
+- Fix: Wenn man Enter oder Space gedrückt hielt, sprangen Reaper-Dialoge auf, die nicht für Endnutzende notwendig waren.
+ [https://github.com/Ultraschall/ultraschall-portable/issues/69](https://github.com/Ultraschall/ultraschall-portable/issues/69) - Danke an [@timpritlove](https://twitter.com/timpritlove)
+
+- Fix: Wenn man Umlaute im Userpace-Namen hatte (Björn), konnte funktionierten einige Ultraschall-Features nicht mehr.
+ [https://github.com/Ultraschall/ultraschall-portable/issues/71](https://github.com/Ultraschall/ultraschall-portable/issues/71) Danke an [@HobbyQA](https://twitter.com/HobbyQS) und [@fairsein](https://twitter.com/fair_sein)
+
+- Fix: Wenn es Punkte in der Mute-Spur gab und man RippleCut angewendet hat, konnte es sein, dass zuviel stummgeschaltet wurde. [https://github.com/Ultraschall/ultraschall-portable/issues/58](https://github.com/Ultraschall/ultraschall-portable/issues/58)
+ 
+- Fix: Unter Umständen wurden Marker an falsche Stellen gesetzt, nicht an die Playposition. [https://github.com/Ultraschall/ultraschall-portable/issues/64](https://github.com/Ultraschall/ultraschall-portable/issues/64)
+
+### Deprecated
+
+- Ultraschall unterstützt nicht mehr das Metadaten-Tagging von MP4 Dateien. Es wird empfohlen, nun ausschließlich MP3 zu verwenden.
+
 
