@@ -5,7 +5,7 @@
 - REAPER: **Unterstützung der Version 6.05  
 _Ultraschall 4.0 ist für die Version 6.05 von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig._ **Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen**, _die Ultraschall-Erweiterungen werden dann deaktiviert._
 
-*** Soundcheck
+### Soundcheck
 
 - Soundcheck: **Warnhinweise für diverse Probleme**  
 _Um diverse Probleme zu vermeiden, gibt es jetzt den Ultraschall Soundcheck. Er meldet sich von selbst, wenn ein Problem vorliegt oder kann manuell über `alt`+`shift`+`,` angezeigt werden. Jeder Soundcheck kann entweder vorübergehend mit `Ignore` ignoriert werden oder in den neuen `Ultrachall Settings` dauerhaft deaktiviert werden. Bei jedem Problem helfen `Call to Action`-Buttons bei der schnellen Lösung des jeweiligen Problems._  
@@ -25,7 +25,7 @@ _Folgende Situationen werden permanent im Hintergrund überwacht:_
   
     _**Nicht gespeichertes Projekt:** So früh wie möglich, in jedem Fall aber vor Beginn der Aufnahme, sollte ein Projekt unter eigenem Namen gespeichert werden._  
 
-*** Ultraschall Settings
+### Ultraschall Settings
 
 - Settings: **eigene Ultraschall Settings**  
 _Es gibt jetzt eine zentrale Stelle für Ultraschall-Settings beheimatet im Podcastmenü oder mithilfe des Shortcuts `shift`+`,`. Dort können auf der linken Seite diverse Ultraschall spezifische Einstellungen gemacht werden. Darunter kann jedes Modul des neuen SoundChecks dauerhaft deaktiviert werden. In der rechten Spalte sind alle Soundinterfaces aufgeführt, die bisher an Ultraschall 4 angeschlossen wurden. Für diese kann (und muss! damit MagicRouting funktioniert) einmalig eingestellt werden, ob sie `lokales Monitoring` unterstützen. Einfache Regel: wenn Kopfhörer/Headset zum Abhören an dem Gerät angeschlossen ist, dann muss `local monitoring` aktiviert werden. Mit dem `x`-Button können überflüssige Interfaces aus der Liste gelöscht werden. Mit den richtigen Einstellungen zum lokalen Monitoring in dieser Liste ist es problemlos möglich, den Podcast mit einem dezidierten Soundinterface aufzunehmen, dann aber im Zug auf dem Laptop nur mit der eingebauten Soundkarte zu schneiden - ohne sich um das Routing Gedanken machen zu müssen._
