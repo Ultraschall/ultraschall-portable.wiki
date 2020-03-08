@@ -1,5 +1,10 @@
 ## 4.0 - 2020-03-09
 
+### REAPER
+
+- REAPER: **Unterstützung der Version 6.05  
+_Ultraschall 4.0 ist für die Version 6.05 von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig._ **Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen**, _die Ultraschall-Erweiterungen werden dann deaktiviert._
+
 ### Soundboard
 
 - Soundboard: **Kontrolle per Nummernblock und Playlist-Feature**  
@@ -42,26 +47,66 @@ _`cmd/strg`+`delete` macht nun einen Ripple-Cut auf eines oder mehrere Items. da
 _`alt`+`delete` löscht selektierte Items, ohne dass nachfolgende Items verschoben werden, selbst wenn Ripple global aktiv ist._  
 _`alt`+`x` löscht entsprechend selektierte Items aus einer Zeitauswahl, wobei Ripple global ignoriert wird. Ist kein Item selektiert, werden alle in der Auswahl gelöscht._
 
+- Editing: **RippleCut kopiert Items ins Clipboard**  
+_Items, die mit `cmd/strg`+`x` per RippleCut herausgeschnitten werden, werden ins Clipboard kopiert. Somit kann man diese wieder neu einfügen._
+
+- Editing: **Vorübergehender Ripple-All Modus beim Verschieben**  
+_Wird eine Item mit gedrückter `cmd/strg` -Taste bewegt, dann wird der Ripple All Modus für die Zeitdauer des Schiebens aktiviert. Ausgesprochen nützlich, um schnell Platz zu schaffen oder aber Lücken zu schließen._
+
+- Editing: **Editcursor springt nach RippleCut an Schnittstelle**  
+_Wenn man Ripplecut anwendet, springt der Editcursor nun an die Stelle des Schnitts. So kann man dort schnell weiterarbeiten._
+
+- Editing: **Schneller Schnitt**  
+_Mit `alt`+`Klick` wird das unter dem Mauszeiger befindliche Item geteilt und die rechte Hälfte ausgewählt. Mit `alt`+`cmd`+`Klick` wird das unter dem Mauszeiger befindliche Item geteilt und die linke Hälfte gelöscht. Diese beiden Shortcuts sind ausgesprochen mächtig für den schnellen Schnitt gebauter Beiträge._
+
 - Editing: **Remove Silence**  
 _Im Kontextmenü von Items, im Podcast-Menü sowie über den Shortcut `shift`+`d` findet sich eine neue Funktion: Remove Silence. Zuerst werden selektierte Items auf -23LUFS normalisiert und danach entlang sehr stiller Passagen zerschnitten. Die stillen Passagen werden entfernt, jedoch nicht zusammengeschoben. Die übrig bleibenden Blöcke werden mit 500ms Dauer sanft ein- und ausgeblendet._
-
 - Navigation: **Beschleunigung der Cursorbewegung mit Pfeiltasten**  
 _Wenn man mit den Pfeiltasten `links`/`rechts` den Edit-Cursor bewegt und die Taste gedrückt hält, so beschleunigt sich die Bewegung des Cursors mit der Zeit. Somit ist das Navigieren durch größere Teile des Projekts mit Hilfe der Pfeiltasten einfacher und effizienter._
 
+- Editing: **Umbenennen von Takes**  
+_Takes können nun schnell mit dem Shortcut `alt`+`n` umbenannt werden. Das hilft auch dabei in der ProjectBay im Storyboard-View einen besseren Überblick zu bekommen, da Takes nicht mehr kryptisch _01_audio_002_ heißen, sondern z.B. _MeinBesterTake_
+
+- Editing: **Kapitelglocke**  
+_Aktiviert man die Kapitelglocke in den neuen `Ultraschall Settings`, so ertönt ein Glockenklang, wenn der Playcursor an einer Kapitelmarke vorbeikommt. So kann man die Augen vom Bildschirm wenden (z.B. wenn man Shownotes schreibt) und bekommt trotzdem mit, wenn ein Kapitelwechsel ist. Der Klang ist unterschiedlich für Edit-Marker, noch unbenannte Marker und bereits mit Namen versehene Marker._
+
 - Navigation: **Springen zu Kanten**  
 _Mit `alt`+`links`/`rechts` springt man zu den Kanten der Items. Wenn Spuren selektiert sind, werden nur die Items dieser Spur(en) angesprungen._
+
+- Editing: **MediaItem Enden snappen jetzt in Projekttemplates**  
+_Wenn man die Ultraschall-Projekttemplates benutzt, kann man Items nicht nur an den Anfang "snappen" lassen, wenn man sie aneinander schiebt, sondern auch ans Ende._
+
+- Navigation: **JKL-Shuttle**  
+Die drei Tasten `j`, `k` und `l` funktionieren wie ein Shuttle-Rad. Man kann damit mit drei Fingern auf der Tastatur sehr schnell in der Timeline navigieren. Die Geschwindigkeitsstufen sind: 1, 2, 3, 5, 8, 20, 40 und 100 -fach.  
+`l` spielt vorwärts. Die Wiedergabegeschwindigkeit lässt sich durch mehrfaches Drücken erhöhen.  
+`k` beendet den Shuttlemodus und stoppt die Wiedergabe.  
+`j` verhält sich wie die l-Taste, aber rückwärts._
+
+- Navigation: **Belegung der Maus**  
+_Mit gedrückter Mausrad-Taste kann man die Inhalte des Editierfensters frei verschieben. Das Mausrad scrollt zur Mauszeiger-Position hinein und heraus. Mit `shift` und dem Mausrad scrollt die Timeline horizontal, mit `alt` und Mausrad vertikal._
 
 - Zeitselektion: **Beschleunigung der Zeitselektion mit Shift+Pfeiltasten**  
 _Wenn man mit `shift`+`links`/`rechts` eine Zeitselektion erstellt und diese Tastenkombination gedrückt hält, so beschleunigt das Größer-werden der Zeitselektion. So kann man größere Zeitselektionen schneller per Tastatur auswählen._
 
 - Mastering: **Shortcut für Normalisierung**  
-_Der Shortcut auf einem Item `shift`+`alt`+`Klick` startet nun eine Analyse der Lautheit des Items und normalisiert dann auf gemittelte -23 LUFS. Bei langen Spuren kann dies eine Weile dauern. Diese Normalisierung ist eine gute Grundlage für den `Dynamics 2`-Effekt sowie Bestandteil der neuen `Remove Silence` Funktion._
+_Der Shortcut auf einem Item `shift`+`alt`+`Klick` startet nun eine Analyse der Lautheit des Items und normalisiert dann auf gemittelte -23 LUFS. Bei langen Spuren kann dies eine Weile dauern. Diese Normalisierung ist eine gute Grundlage für den `Dynamics 2`-Effekt sowie Bestandteil der neuen `Remove Silence` Funktion. Im Kontextmenü für Items gibt es ferner den Eintrag `Toggle normalize items` der eine Standard-Normalisierung (Maximierung der höchsten Spitze) vornimmt bzw. bei erneuter Auswahl wieder rückgängig macht. Auch eine -23 LUFS-Normalisierung kann hiermit rückgängig gemacht werden._
+
+- Editing: **Fileinfo**  
+_Im Kontextmenü für Items gibt es einen neuen Eintrag `Open item path in explorer/finder' der die Quelldatei des Items im Dateisystem anzeigt._
+
+- Mastering: **Vorlagen für Effektwege**  
+_In den Vorlagen von Tracks und Projekten (normale Spuren, StudioLink) werden jetzt immer `ReaEQ` und `Ultraschall Dynamics 2` mit eingerichtet - müssen aber händisch aktiviert werden._
 
 - Shortcuts: **Tab schließen**  
 _`cmd/strg`+`w` schießt den aktuellen Projekte-Tab._
 
 - Editing: **Abhören während man Items löscht**  
 _Wenn man das Projekt abspielt, `Ripple-All` eingeschaltet hat und man Items löscht, so springt die Abspielposition passend zurück, um nahtlos das Projekt weiter abhören zu können._
+
+- Editing: **Doppelklick für Play**  
+_Ein Doppelklick in der Zeitleiste oder dem Editierfenster spielt wie bisher ab der angeklickten Position ab. Zusätzlich kann nun auch mit einem Doppelklick auf Leerstellen zwischen Items das Abspielen gestartet werden._
+
+
 
 ### SoundCheck
 
@@ -83,8 +128,8 @@ _Beim Start wird ein neuer Screen angezeigt, der die Neuerungen der 4.0 Release 
 - Theme: **Neues Iconset**  
 _Sämtliche Icons der Buttonleisten wurden als Vektoren neu gezeichnet und liegen nun auch in Retina-Auflösung vor._
 
-- Ultraclock: **Immer sichtbar**  
-_Die stark erweiterte Ultracklock ist nun in allen Views voreingestellt._
+- Ultraclock: **Immer sichtbar und Settings**  
+_Die stark erweiterte Ultracklock ist nun in allen Views voreingestellt. Über das Zahnrad können viele zusätzliche Informationen zur Uhr hinzugefügt werden._
 
 
 ### Export
