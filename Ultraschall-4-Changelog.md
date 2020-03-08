@@ -181,9 +181,6 @@ _Wenn man das Projekt abspielt, `Ripple-All` eingeschaltet hat und man Items lö
 - Editing: **Doppelklick für Play**  
 _Ein Doppelklick in der Zeitleiste oder dem Editierfenster spielt wie bisher ab der angeklickten Position ab. Zusätzlich kann nun auch mit einem Doppelklick auf Leerstellen zwischen Items das Abspielen gestartet werden._
 
-
-### Recording
-
 - Marker: **Marker mit Zeitstempel**  
 _Mit dem Shortcut `alt`+`cmd`+`m` setzt man eine Kapitelmarke, die als Namen den aktuellen Zeitstempel enthält im Format YYYY-MM-DD; HH:MM:SS_
 
