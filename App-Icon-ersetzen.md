@@ -1,7 +1,7 @@
 Um in MacOS (nicht: Windows) das Icon von REAPER durch das Ultraschall-Icon zu ersetzen, muss so vorgegangen werden:
 
 # 1. Das Ultraschall-Icon in die Zwischenablage kopieren
-- Klicke : [Logo](https://user-images.githubusercontent.com/3195116/71555960-5621ab80-2a32-11ea-8799-66dbd2d72b25.png) hier im Browser an so dass die Grafik angezeigt wird.
+- Klicke : [Logo](https://user-images.githubusercontent.com/3195116/75283096-74c5d800-5812-11ea-9862-75b501991a9f.png) hier im Browser an so dass die Grafik angezeigt wird.
 - Wähle mit der rechten Taste "Bild kopieren" aus
 
 # 2. App Icon ersetzen
