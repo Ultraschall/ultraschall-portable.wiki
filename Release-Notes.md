@@ -4,7 +4,29 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.1 prerelease 1 - 2020-XX-XX
 
+- Aufnahme: **SafeMode wieder eingeschaltet**
+_In der 4.0 ist die Sicherheitsabfrage beim Stoppen einer Aufnahme aus Versehen ausgeschaltet worden. Diese ist nun wieder aktiv und warnt, bevor eine Aufnahme beendet wird._
 
+- Button: **Projektordner öffnen erlaubt nun Projektordner mit Umlaut im Namen**
+_Bei Projektordnern, die Umlaut im Pfad oder eigenen Namen hatten, konnte es sein, dass diese mit dem "Open project folder"-Button nicht geöffnet wurden._
+
+- Ultraclock: **Die Gesamtprojektzeit während Aufnahme wird korrekt angezeigt**
+_Während einer Aufnahme hat sich die "Project Duration" nicht an die neue Projektlänge angepasst sondern konnte unter Umständen nur die Startposition der neuen Aufnahme als Projektende anzeigen. Dies ist nun angepasst._
+
+- Shortcuts: **Alle Tastaturshortcuts sind nun auf global gesetzt**
+_Je nach Tastaturfokus konnte es sein, dass Tastaturshortcuts nicht reagiert haben oder anders reagiert haben, als man es gewohnt war. Jetzt sind die Shortcuts so eingestellt, dass die auch dann funktionieren, wenn man z.B. etwas im Soundboard angeklickt hat. Dies sollte typische Probleme lösen, wie das nicht reagieren von Shortcuts fürs Marker setzen._
+
+- Render: **"Render project to MP3..." wurde wieder umbenannt in "Render project..."**
+_Die Benamung führte des Öfteren zu Verwirrung, weil manche Nutzende nicht als MP3 rendern wollten und so den Eindruck hatten, dass nur noch MP3 rendern von uns unterstützt wurde._
+
+- Render: **Mitgelieferte Ultraschall-Render-Presets nun im Menü auswählbar**
+_Man kann nun im File-Menu ein Untermenü aufrufen, in welchen man den Render to File-Dialog gleich mit richtigem Render-Preset öffnen kann. Unterstützt werden unsere Standard-Render-Presets wie Auphonic Multichannel, m4a und MP3._
+
+- Dialoge: **Ultraschall-Dialoge nun mit Cmd+W/Alt+F4 schließbar**
+
+- Bugfix: **In leeren Projekten führte Alt+links zu Fehlermeldungen**
+
+- Shortcuts: **Aktuelles Projekttab schließen ist auf dem Mac nun mit Cmd+W möglich**
 
 
 ## 4.0 GM - 2020-03-06
