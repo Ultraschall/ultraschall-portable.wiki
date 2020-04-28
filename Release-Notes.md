@@ -2,6 +2,11 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
+## 4.1 prerelease 1 - 2020-XX-XX
+
+
+
+
 ## 4.0 GM - 2020-03-06
 
 - Soundboard: **Kontrolle per Nummernblock und Playlist-Feature**  
