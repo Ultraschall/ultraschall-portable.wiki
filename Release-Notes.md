@@ -17,7 +17,7 @@ _Während einer Aufnahme hat sich die "Project Duration" nicht an die neue Proje
 _Je nach Tastaturfokus konnte es sein, dass Tastaturshortcuts nicht reagiert haben oder anders reagiert haben, als man es gewohnt war. Jetzt sind die Shortcuts so eingestellt, dass die auch dann funktionieren, wenn man z.B. etwas im Soundboard angeklickt hat. Dies sollte typische Probleme lösen, wie das nicht reagieren von Shortcuts fürs Marker setzen._
 
 - Render: **"Render project to MP3..." wurde wieder umbenannt in "Render project..."**
-_Die Benamung führte des Öfteren zu Verwirrung, weil manche Nutzende nicht als MP3 rendern wollten und so den Eindruck hatten, dass nur noch MP3 rendern von uns unterstützt wurde._
+_Die Benamung führte des Öfteren zu Verwirrung, weil manche Nutzende nicht als MP3 rendern wollten und so den Eindruck hatten, dass nur noch MP3 rendern von uns unterstützt wurde. Daher haben wir das wieder geändert._
 
 - Render: **Mitgelieferte Ultraschall-Render-Presets nun im Menü auswählbar**
 _Man kann nun im File-Menu ein Untermenü aufrufen, in welchen man den Render to File-Dialog gleich mit richtigem Render-Preset öffnen kann. Unterstützt werden unsere Standard-Render-Presets wie Auphonic Multichannel, m4a und MP3._
