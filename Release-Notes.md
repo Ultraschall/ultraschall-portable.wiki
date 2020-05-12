@@ -29,7 +29,7 @@ _Man kann nun im File-Menu ein Untermenü aufrufen, in welchen man den Render to
 - Shortcuts: **Aktuelles Projekttab schließen ist auf dem Mac nun mit Cmd+W möglich**
 
 - Installation: **Windows-Installer: Theme auf Desktop installieren**
-Statt eines Links auf das Ultraschall Theme wird jetzt während der Installation das Theme selber auf dem Desktop kopiert.
+Statt eines Links auf das Ultraschall Theme wird jetzt während der Installation das Theme selber auf den Desktop kopiert.
 
 ## 4.0 GM - 2020-03-06
 
