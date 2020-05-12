@@ -31,6 +31,9 @@ _Man kann nun im File-Menu ein Untermenü aufrufen, in welchen man den Render to
 - Installation: **Windows-Installer: Theme auf Desktop installieren**
 Statt eines Links auf das Ultraschall Theme wird jetzt während der Installation das Theme selber auf den Desktop kopiert.
 
+- Plugin: **Fehlende Konvertierung des Projektverzeichnisses von UTF-8 nach Windows-1252 beim exportieren von Kapitelmarken**
+Der Name des Projektverzeichnisses auf Windows wird jetzt richtig konvertiert. 
+
 ## 4.0 GM - 2020-03-06
 
 - Soundboard: **Kontrolle per Nummernblock und Playlist-Feature**  
