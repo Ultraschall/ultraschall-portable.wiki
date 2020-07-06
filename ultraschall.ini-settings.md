@@ -1,13 +1,17 @@
-Ultraschall.ini settings as of Ultraschall 3.2 - (current state: 10th of April 2019)
+Ultraschall.ini settings as of Ultraschall 4.0 - (current state: 6th of July 2020)
 
-The ultraschall.ini is stored in the resources-folder of an Ultraschal-installation.
+The ultraschall.ini is stored in the resources-folder of an Ultraschall-installation.
 
 **[ultraschall_clock]**  
     settings for the Ultraschall Clock 
 
     used by: 
-        ultraschall_ultraclock.lua
+        __startup.lua
+        ultraschall_set_view_edit.lua
         ultraschall_set_view_record.lua
+        ultraschall_set_view_setup.lua
+        ultraschall_set_view_story.lua
+        ultraschall_ultraclock.lua
 
     settings:
         docked - the docked-state, the last time the clock was closed/the last time the user changed dockstate IN the contextmenu
@@ -19,6 +23,10 @@ The ultraschall.ini is stored in the resources-folder of an Ultraschal-installat
                     &1 - Show Realtime
                     &2 - Show Timecode
                     &4 - Show Date
+                    &8 - Show Remaining Projecttime
+                    &16 - Show Time Selection
+                    &32 - Show Project Length
+                    &64 - Show remaining time until next Marker/Region/Projectend
                     
 
 **[ultraschall_envelope]**  
@@ -40,16 +48,20 @@ The ultraschall.ini is stored in the resources-folder of an Ultraschal-installat
 
     used by:
         __startup.lua
-        ultraschall_zoomlimiter.lua
-        ultraschall_zoom_out_limiter.lua
-        ultraschall_toggle_follow.lua
-        ultraschall_set_next_planned_marker.lua
-        ultraschall_set_namedmarker.lua
-        ultraschall_set_marker.lua
-        ultraschall_set_edit.lua
-        ultraschall_helper_functions.lua
+        testscript.lua
         ultraschall_center_arrangeview_to_cursor.lua
         Ultraschall_Force_Playcursor_To_Center_In_Follow.lua
+        ultraschall_helper_functions.lua
+        ultraschall_safemode_start_stop.lua
+        ultraschall_set_edit.lua
+        ultraschall_set_marker.lua
+        ultraschall_set_marker_with_timestamp.lua
+        ultraschall_set_namedmarker.lua
+        ultraschall_set_next_planned_marker.lua
+        Ultraschall-Inspector.ini
+        ultraschall_toggle_follow.lua
+        ultraschall_zoom_out_limiter.lua
+        ultraschall_zoomlimiter.lua
 
     settings:
         state - the followmode-on/off state
@@ -58,45 +70,92 @@ The ultraschall.ini is stored in the resources-folder of an Ultraschal-installat
 
                     
 **[ultraschall_gui]**  
-    settings for the view and the toggle-zoom(z)-action
+    settings for the view
     
     used by:
         __startup.lua
-        ultraschall_toggle_arrange_zoom.lua
-        ultraschall_ultraclock.lua
-        ultraschall_set_view_story.lua
-        ultraschall_set_view_setup.lua
-        ultraschall_set_view_record.lua
-        ultraschall_set_view_edit.lua
+        ultraschall_colorpicker.lua
+        ultraschall_export_assistant.lua
+        ultraschall_marker_dashboard.lua
         ultraschall_prepare_for_editing.lua
+        ultraschall_routing_snapshots.lua
+        ultraschall_routing_snapshots_functions.lua
+        ultraschall_set_view_edit.lua
+        ultraschall_set_view_record.lua
+        ultraschall_set_view_setup.lua
+        ultraschall_set_view_story.lua
+        ultraschall_settings.lua
+        slideshow_test.lua
+        slideshow_welcome.lua
+        ultraschall_soundcheck_gui2.lua
+        ultraschall_soundcheck_startgui.lua
+        ultraschall_startscreen.lua
+        Ultraschall-Inspector.ini
+        ultraschall_timer.lua
+        ultraschall_ultraclock.lua
 
     settings:
         view              - the currently set view
                                 setup, record, edit, story
-                  
-        zoom_toggle_state - the current toggle state of the toggle-arrange-zoom
-                                false, the zoom-level is the normal level
-                                true, the zoom-level is the zoomed-in-level(zoomin_level)
-        zoomfactor_old    - the old zoomfactor, before zoomed in was toggled
-        zoomin_level      - the zoomed in-factor, that is set, when toggle-arrange-view was toggled; default is 400
+        views - deprecated
+        sec   - deprecated
+
+**[Ultraschall_Jump_To_ItemEdge]**  
+    settings for jumping from itemedge to itemedge
+    
+    used by:
+        ultraschall_jump_left_to_next_itemedge.lua
+        ultraschall_jump_right_to_next_itemedge.lua
+        
+    settings:
+        PrerollTime_Left - the number of seconds to jump left of the next left item-edge
+                              0, default(jumps directly to the next left itemedge)
+                              negative, jump x seconds left of the previous itemedge
+                              positive, jump x seconds right if the previous itemedge
+                    
+        PrerollTime_Right  - the number of seconds to jump right of the next right item-edge
+                              0, default(jumps directly to the next right itemedge)
+                              negative, jump x seconds left of the next itemedge
+                              positive, jump x seconds right if the next itemedge
+
+
+**[Ultraschall_Jump_To_Selected_ItemEdge]**  
+    settings for jumping from the first selected itemedge to the last selected itemedge in the project
+    
+    used by:
+        ultraschall_jump_to_end_of_last_selected_itemedge.lua
+        ultraschall_jump_to_start_of_first_selected_itemedge.lua
+        
+    settings:
+        SelItem_PrerollTime_End - the number of seconds to jump left of the next selected left item-edge
+                                    0, default(jumps directly to the next left selected itemedge)
+                                    negative, jump x seconds left of the previous selected itemedge
+                                    positive, jump x seconds right if the previous selected itemedge
+                    
+        SelItem_PrerollTime_Start  - the number of seconds to jump right of the next selected right item-edge
+                                    0, default(jumps directly to the next right selected itemedge)
+                                    negative, jump x seconds left of the next selected itemedge
+                                    positive, jump x seconds right if the next selected itemedge
 
         
 **[ultraschall_magicrouting]**  
     settings for the Ultraschall Soundcheck/Autorouting
     
     used by:
+        __startup.lua
+        ultraschall_interface_monitoring_off.lua
+        ultraschall_interface_monitoring_on.lua
         ultraschall_set_matrix_editing.lua
         ultraschall_set_matrix_preshow.lua
         ultraschall_set_matrix_recording.lua
+        ultraschall_settings.lua
+        ultraschall_soundcheck_functions.lua
         ultraschall_toggle_magicrouting.lua
         
     settings:
-        state - the on/off-toggle-state of the Ultraschall-Soundcheck
-                    0, Ultraschall-Soundcheck is off
-                    1, Ultraschall-Soundcheck is on
-                    
-        step  - the current phase of the show(and therefore needed routing-matrix)
-                    preshow, recording, editing
+        state - the on/off-toggle-state of the Ultraschall-Magicrouting
+                    0, Ultraschall-Magicrouting is off
+                    1, Ultraschall-Magicrouting is on
 
         
 **[ultraschall_mouse]**  
@@ -166,3 +225,22 @@ The ultraschall.ini is stored in the resources-folder of an Ultraschal-installat
                             0, don't check for updates(checkbox unchecked)
                             1, check for updates(checkbox checked)
 
+
+**[ultraschall_view]**  
+    settings for quick-zoom-script(z-key)
+    
+    used by:
+        ultraschall_toggle_arrange_zoom.lua
+
+    settings:
+        zoom_toggle_state - the current toggle state of the toggle-arrange-zoom
+                                false, the zoom-level is the normal level
+                                true, the zoom-level is the zoomed-in-level(zoomin_level)
+        old_zoomfactor    - the old zoomfactor, before zoomed in was toggled
+        zoomin_level      - the zoomed in-factor, that is set, when toggle-arrange-view was toggled
+                            This setting is NOT linear, but rather some kind of exponential!
+                                400.0, default
+                                1000000.0, maximum zoom-in
+                                0.28815693524397 - maximum zoom-out
+                                
+                                
