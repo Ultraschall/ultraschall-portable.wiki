@@ -14,7 +14,8 @@ The ultraschall.ini is stored in the resources-folder of an Ultraschall-installa
         ultraschall_ultraclock.lua
 
     settings:
-        docked - the docked-state, the last time the clock was closed/the last time the user changed dockstate IN the contextmenu
+        docked - the docked-state, the last time the clock was closed/the last 
+                 time the user changed dockstate IN the contextmenu
                       true, the clock was docked
                       false, the clock was undocked
         
