@@ -22,7 +22,7 @@ _Die Benamung führte des Öfteren zu Verwirrung, weil manche Nutzende nicht als
 - Render: **Mitgelieferte Ultraschall-Render-Presets nun im Menü auswählbar**
 _Man kann nun im File-Menu ein Untermenü aufrufen, in welchen man den Render to File-Dialog gleich mit richtigem Render-Preset öffnen kann. Unterstützt werden unsere Standard-Render-Presets wie Auphonic Multichannel, m4a und MP3._
 
-- Dialoge: **Ultraschall-Dialoge nun mit Cmd+W/Alt+F4 schließbar**
+- Dialoge: **Alle Ultraschall-Dialoge wie Color-Picker oder Marker-Dashboard sind nun mit `Cmd`+`w` / `Alt`+`F4` schließbar. Alternatic kann auch die `esc` Taste verwendet werden.**
 
 - Bugfix: **In leeren Projekten führte Alt+links zu Fehlermeldungen**
 
