@@ -5,7 +5,10 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 4.1 prerelease 1 - 2020-XX-XX
 
 - Design: **Neues Fensterlayout**
-_Viele Ultraschall-eigene Fenster wie Settings, Soundcheck und Marker Dashboard haben eine neue Design
+_Die Ultraschall-Fenster Settings, Soundcheck, Marker-Dashboard und Export-Assistent folgen nun einer einheitlichen Bedienungs- und Formensprache (danke an @twittlik). 
+
+- Soundcheck:: **Runderneuerung**
+_Der Ultraschall-Soundchek wurde im Vergleich zur 4er Version an viele Stellen optimiert: Es werden nur noch die akuten oder pausierten Problembereiche angezeigt, nicht mehr die unproblematischen; eine Erläuterung des jeweiligen Problems ist nun immer sichtbar; der `Ignore` Button wurde von den Buttons zur Problemlösung getrennt; die Fensterposition wird gespeichert; über die Ultraschall-Settings kann der Modus "Graceful Soundcheck" aktiviert werden: schließt man das Soundcheck-Fenster trotz offener Probleme, werden diese auf den Status `Ignored` gesetzt; die Logik hinter einigen Soundchecks wurde optimiert (hier im Detail dokumentiert: XX)_
 
 - Marker Dashboard: **Erweiterte Funktionen**
 _Das Marker Dashboard (`alt`+`shift`+`m`) kann nun in der Höhe verändert werden, so dass mehr Marker sichtbar sind. Ferner wurde eine Blätterlogik eingefügt, so dass beliebig viele Marker bearbeitet werden können. Ein selektierter Marker kann nun auch im Dashboard gelöscht werden. Ein Hilfebutton erläutert eventuell auftretende Probleme._
