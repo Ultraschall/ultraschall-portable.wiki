@@ -4,6 +4,29 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.1 Beta 1 - 2020-XX-XX
 
+- Welcome Screen: **Direktverlinkungen**  
+_Die auf dem Startscreen vorgestellten Features verlinken nun direkt auf die jeweilige Stelle im Kurz-Tutorial._
+
+- Rendern: **Umstellen des Routing**  
+_Vor jedem Export wir geprüft, ob das Routing auf `Schnitt` steht damit alle Spuren in den Export einfließen können._
+
+- Bugfix: **+18dB Check**  
+_Der häufiger zu Problemen führende +18dB Check von REAPER (führte zum Auto-muten von Kanälen) ist nun standardmäßig deaktiviert._
+
+- Bugfix: **Prepare all tracks for editing**  
+_Die Funktion `Prepare all tracks for editing` löscht nun auch auf dem Mac zuverlässig den StudioLink OnAir Effekt aus dem Master-Kanal, und nicht mehr nur den ersten sichtbaren Effekt._
+
+- Bugfix: **Ducking**  
+_Im Routing-Preset `Preshow` ist nun das automatische Ducking durch alle anderen Spuren deaktiviert._
+
+- Stream Deck: **Support für das Elgato Stream Deck**  
+_Ultraschall bietet nun umfassende Unterstützung für das Elgato Stream Deck zur Steuerung beliebiger Funktionen. Eine detailierte Dokumentation ist hier zu finden: XX_
+
+- Recording: **Ripple Insert Recording**  
+_Wenn man merkt, dass irgendwo in der bestehenden Aufnahme noch ein Satz fehlt, kann man diesen nun schnell hinzu fügen: den Edit-Cursor an die entsprechende Stelle setzen, die benötigten Spuren auf `arm` setzen und dann `cmd/strg`+`alt`+`i` drücken. Es wird sofort "Platz" in der Aufnahme gemacht für den neuen Take, so lange bis man die Aufnahme wieder stoppt. alle Lücken werden danach automatisch geschlossen. An die Start-Endpositionen werden Edit-Marker gesetzt damit man die Stelle für ein Finetuning besser wiederfindet._
+
+- Editing: **Zoom auf Edit-Cursor**  
+_Mit `cmd/strg`+`Pinch` auf dem Trackpad wird nicht an die Position des Mauszeigers gezoomt, sondern an die des Edit-Cursors._
 
 - Marker: **Lautstärke der Kapitelglocke**  
 _Die Lautstärke der Kapitelglocke wird nun nicht mehr linear, sondern logarithmisch eingestellt - dies erleichtert die EInstellung von niedrigen Lautstärken._
