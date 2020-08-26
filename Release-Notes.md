@@ -2,7 +2,21 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 4.1 prerelease 1 - 2020-XX-XX
+## 4.1 Beta 1 - 2020-XX-XX
+
+
+
+- Shortcuts: **Dynamic Split Items**
+_Die Funktion Dynamic Split Items ist nun wieder direkt über den Shortcut `cmd/strg`+`shift`+`d` zu erreichen._
+
+- User-Interface: **Persistenz der Button-Zustände**
+_Die Buttons in den Bereichen Views, Routing, Mouse-Selection und Followmode zeigen nun immer korrekt den aktuellen Status auch - auch nach neu laden eines Projektes oder dem Wechsel zwischen verschiedenen parallel geöffneten Projekten._
+
+- Marker: **Nächsten Marker auf "planned" setzen**
+_Im Podcast-Menü gibt es unter `Recording/Markers` den neuen Eintrag `Set next marker to planning stage`. Dieser setzt den nächsten normalen Kapitel-Marker rechts vom Cursor auf den Status "planned"._
+
+- Magic Routing: **Automagisches Umschalten**
+_Ist Magic Routing aktiviert, so springen die Routings-Presets nun automatisch um: Wird eine Aufnahme gestartet, wird das Preset `Recording` ausgewählt. Wird eine bereits erfolgt Aufnahme abgehört (Play), so wird das Preset `Schnitt` ausgewählt. Wurde das Preset `Preshow` ausgewählt, bleibt dieses erhalten bis man manuell auf `Recording` umschaltet._
 
 - Design: **Neues Fensterlayout**
 _Die Ultraschall-Fenster Settings, Soundcheck, Marker-Dashboard und Export-Assistent folgen nun einer einheitlichen Bedienungs- und Formensprache (danke an @twittlik). 
