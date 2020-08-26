@@ -8,60 +8,60 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Marker: **Lautstärke der Kapitelglocke**  
 _Die Lautstärke der Kapitelglocke wird nun nicht mehr linear, sondern logarithmisch eingestellt - dies erleichtert die EInstellung von niedrigen Lautstärken._
 
-- Shortcuts: **Dynamic Split Items**
+- Shortcuts: **Dynamic Split Items**  
 _Die Funktion Dynamic Split Items ist nun wieder direkt über den Shortcut `cmd/strg`+`shift`+`d` zu erreichen._
 
-- User-Interface: **Persistenz der Button-Zustände**
+- User-Interface: **Persistenz der Button-Zustände**  
 _Die Buttons in den Bereichen Views, Routing, Mouse-Selection und Followmode zeigen nun immer korrekt den aktuellen Status auch - auch nach neu laden eines Projektes oder dem Wechsel zwischen verschiedenen parallel geöffneten Projekten._
 
-- Marker: **Nächsten Marker auf "planned" setzen**
+- Marker: **Nächsten Marker auf "planned" setzen**  
 _Im Podcast-Menü gibt es unter `Recording/Markers` den neuen Eintrag `Set next marker to planning stage`. Dieser setzt den nächsten normalen Kapitel-Marker rechts vom Cursor auf den Status "planned"._
 
-- Magic Routing: **Automagisches Umschalten**
+- Magic Routing: **Automagisches Umschalten**  
 _Ist Magic Routing aktiviert, so springen die Routings-Presets nun automatisch um: Wird eine Aufnahme gestartet, wird das Preset `Recording` ausgewählt. Wird eine bereits erfolgt Aufnahme abgehört (Play), so wird das Preset `Schnitt` ausgewählt. Wurde das Preset `Preshow` ausgewählt, bleibt dieses erhalten bis man manuell auf `Recording` umschaltet._
 
-- Design: **Neues Fensterlayout**
+- Design: **Neues Fensterlayout**  
 _Die Ultraschall-Fenster Settings, Soundcheck, Marker-Dashboard und Export-Assistent folgen nun einer einheitlichen Bedienungs- und Formensprache (danke an @twittlik)._
 
-- Settings: **neues Layout**
+- Settings: **neues Layout**  
 _Die Ultraschall-Settings werden nun in drei Tabs organisiert: `General`, `Soundcheck` und `Interfaces`_
 
-- Soundcheck: **Runderneuerung**
+- Soundcheck: **Runderneuerung**  
 _Der Ultraschall-Soundchek wurde im Vergleich zur 4er Version an viele Stellen optimiert: Es werden nur noch die akuten oder pausierten Problembereiche angezeigt, nicht mehr die unproblematischen; eine Erläuterung des jeweiligen Problems ist nun immer sichtbar; der `Ignore` Button wurde von den Buttons zur Problemlösung getrennt; die Fensterposition wird gespeichert; über die Ultraschall-Settings kann der Modus "Graceful Soundcheck" aktiviert werden: schließt man das Soundcheck-Fenster trotz offener Probleme, werden diese auf den Status `Ignored` gesetzt; wenn das letzte offene Problem auf `Ignored` gesetzt wurde, schließt sich das Soundcheck-Fenster nach drei Sekunden von selbst; die Logik hinter einigen Soundchecks wurde optimiert (hier im Detail dokumentiert: XX)_
 
-- Marker Dashboard: **Erweiterte Funktionen**
+- Marker Dashboard: **Erweiterte Funktionen**  
 _Das Marker Dashboard (`alt`+`shift`+`m`) kann nun in der Höhe verändert werden, so dass mehr Marker sichtbar sind. Ferner wurde eine Blätterlogik eingefügt, so dass beliebig viele Marker bearbeitet werden können. Ein selektierter Marker kann nun auch im Dashboard gelöscht werden. Ein Hilfebutton erläutert eventuell auftretende Probleme._
 
-- Aufnahme: **SafeMode wieder eingeschaltet**
+- Aufnahme: **SafeMode wieder eingeschaltet**  
 _In der 4.0 ist die Sicherheitsabfrage beim Stoppen einer Aufnahme aus Versehen ausgeschaltet worden. Diese ist nun wieder aktiv und warnt, bevor eine Aufnahme beendet wird._
 
-- Button: **Projektordner öffnen erlaubt nun Projektordner mit Umlaut im Namen**
+- Button: **Projektordner öffnen erlaubt nun Projektordner mit Umlaut im Namen**  
 _Bei Projektordnern, die Umlaut im Pfad oder eigenen Namen hatten, konnte es sein, dass diese mit dem "Open project folder"-Button nicht geöffnet wurden._
 
-- Ultraclock: **Die Gesamtprojektzeit während Aufnahme wird korrekt angezeigt**
+- Ultraclock: **Die Gesamtprojektzeit während Aufnahme wird korrekt angezeigt**  
 _Während einer Aufnahme hat sich die "Project Duration" nicht an die neue Projektlänge angepasst sondern konnte unter Umständen nur die Startposition der neuen Aufnahme als Projektende anzeigen. Dies ist nun angepasst._
 
-- Shortcuts: **Alle Tastaturshortcuts sind nun auf global gesetzt**
+- Shortcuts: **Alle Tastaturshortcuts sind nun auf global gesetzt**  
 _Je nach Tastaturfokus konnte es sein, dass Tastaturshortcuts nicht reagiert haben oder anders reagiert haben, als man es gewohnt war. Jetzt sind die Shortcuts so eingestellt, dass die auch dann funktionieren, wenn man z.B. etwas im Soundboard angeklickt hat. Dies sollte typische Probleme lösen, wie das nicht reagieren von Shortcuts fürs Marker setzen._
 
-- Render: **"Render project to MP3..." wurde wieder umbenannt in "Render project..."**
+- Render: **"Render project to MP3..." wurde wieder umbenannt in "Render project..."**  
 _Die Benamung führte des Öfteren zu Verwirrung, weil manche Nutzende nicht als MP3 rendern wollten und so den Eindruck hatten, dass nur noch MP3 rendern von uns unterstützt wurde. Daher haben wir das wieder geändert._
 
-- Render: **Mitgelieferte Ultraschall-Render-Presets nun im Menü auswählbar**
+- Render: **Mitgelieferte Ultraschall-Render-Presets nun im Menü auswählbar**  
 _Man kann nun im File-Menu ein Untermenü aufrufen, in welchen man den Render to File-Dialog gleich mit richtigem Render-Preset öffnen kann. Unterstützt werden unsere Standard-Render-Presets wie Auphonic Multichannel, m4a und MP3._
 
-- User-Interface: **Dialoge mit Shortcuts schließen**
+- User-Interface: **Dialoge mit Shortcuts schließen**  
 _Alle Ultraschall-Dialoge wie Color-Picker oder Marker-Dashboard sind nun mit `Cmd`+`w` / `Alt`+`F4` schließbar. Alternativ kann auch die `esc` Taste verwendet werden._
 
 - Bugfix: **In leeren Projekten führte Alt+links zu Fehlermeldungen**
 
 - Shortcuts: **Aktuelles Projekttab schließen ist auf dem Mac nun mit Cmd+W möglich**
 
-- Installation: **Windows-Installer: Theme auf Desktop installieren**
-Statt eines Links auf das Ultraschall Theme wird jetzt während der Installation das Theme selber auf den Desktop kopiert.
+- Installation: **Windows-Installer: Theme auf Desktop installieren**  
+_Statt eines Links auf das Ultraschall Theme wird jetzt während der Installation das Theme selber auf den Desktop kopiert._
 
-- Plugin: **Fehlende Konvertierung des Projektverzeichnisses von UTF-8 nach Windows-1252 beim exportieren von Kapitelmarken**
-Der Name des Projektverzeichnisses auf Windows wird jetzt richtig konvertiert. 
+- Plugin: **Fehlende Konvertierung des Projektverzeichnisses von UTF-8 nach Windows-1252 beim exportieren von Kapitelmarken**  
+_Der Name des Projektverzeichnisses auf Windows wird jetzt richtig konvertiert._
 
 ## 4.0 GM - 2020-03-06
 
