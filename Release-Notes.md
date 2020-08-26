@@ -5,6 +5,8 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 4.1 Beta 1 - 2020-XX-XX
 
 
+- Marker: **Lautstärke der Kapitelglocke**  
+_Die Lautstärke der Kapitelglocke wird nun nicht mehr linear, sondern logarithmisch eingestellt - dies erleichtert die EInstellung von niedrigen Lautstärken._
 
 - Shortcuts: **Dynamic Split Items**
 _Die Funktion Dynamic Split Items ist nun wieder direkt über den Shortcut `cmd/strg`+`shift`+`d` zu erreichen._
