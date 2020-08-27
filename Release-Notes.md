@@ -4,6 +4,15 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.1 Beta 1 - 2020-XX-XX
 
+- Export: **Episodenbilder per Drag-and-Drop**  
+_Episodenbilder können nun im Export-Assistent direkt per Drag-and-Drop eingefügt werden. Es gibt ferner vier Speicherslots, in denen man die Cover für unterschiedliche Podcasts hinterlegen kann - um diese dann mit einem Klick für den jeweilig aktuellen Podcast zu aktivieren._
+
+- Export: **Erweiterter Export-Assistent**  
+_Der Export-Assistent wurde um ein Ampel-System erweitert das noch fehlende oder unvollständige Metadaten anzeigt._
+
+- Editing: **Einfache Lautstärkeanpassungen bei Items**  
+_Mit dem neuen Shortcut `alt`+`shift`+`v` aktiviert man für selektierte Items einen Volume-Envelope, der direkt im Item angezeigt wird. Erstellt man nun innerhalb des Items mit dem Mauszeiger eine Zeitauswahl, kann man danach den Envelope-Abschnitt in der Mitte greifen und leicht anpassen. Das Ergebnis ist eine sehr schnelle Möglichkeit komplexe Lautstärkeverläufe einstellen zu können, die auch garantiert stabil am Item verbleiben - vergleichbar zu Hindenburg. Das Feature wird hier genauer beschrieben: XX_
+
 - Welcome Screen: **Direktverlinkungen**  
 _Die auf dem Startscreen vorgestellten Features verlinken nun direkt auf die jeweilige Stelle im Kurz-Tutorial._
 
