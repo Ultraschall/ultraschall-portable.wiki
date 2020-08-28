@@ -4,6 +4,15 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.1 Beta 1 - 2020-XX-XX
 
+- Recording: **Preroll-Recording**
+_zuweilen möchte man eine Passage, die nicht perfekt war, neu aufnehmen bzw. "überschreiben". Hierfür bieten wir nun ein Preroll-Recording an: man platziert den Edit Cursor an die Stelle, ab der man neu aufnehmen möchte. Mit `cmd/strg`+`shift`+`r` wird nun um einige Sekunden zurückgesprungen und das bisherige abgespielt. Wird die zu verändernde Stelle erreicht, wird dort alles Folgende gelöscht und direkt ein neues Recording gestartet. Der Wert um wieviel Sekunden zurückgesprungen wird kann in den Ultraschall-Settings angepasst werden. Mit `alt`+`shift`+`r` kann man den Cursor an eine beliebige Stelle setzen, von der aus das Vorhören beginnen soll. Letzteres Verhalten kann auch über einen Soundcheck gestartet werden: das Preroll-Recording wird angeboten, wenn man innerhalb einer bestehenden Aufnahme auf Record drückt. Das Feature wird genauer hier beschrieben: XX_
+
+- Editing: **Neue Schnitt-Funktionen**  
+_Über die Actions-Liste (`alt`+`,`) stehen neue Schnittfunktionen zur Verfügung, die man sich bei Bedarf auf Shortcuts legen kann:_  
+  - Cut all items within time-selection in selected tracks
+  - Ripple cut in selected tracks, markers stay at their position
+  - Ripple cut in selected tracks, moving markers
+
 - Export: **Episodenbilder per Drag-and-Drop**  
 _Episodenbilder können nun im Export-Assistent direkt per Drag-and-Drop eingefügt werden. Es gibt ferner vier Speicherslots, in denen man die Cover für unterschiedliche Podcasts hinterlegen kann - um diese dann mit einem Klick für den jeweilig aktuellen Podcast zu aktivieren._
 
@@ -23,7 +32,7 @@ _Vor jedem Export wir geprüft, ob das Routing auf `Schnitt` steht damit alle Sp
 _Der häufiger zu Problemen führende +18dB Check von REAPER (führte zum Auto-muten von Kanälen) ist nun standardmäßig deaktiviert._
 
 - Bugfix: **Setzen der Playrate**  
-_Die Playrate wird erst bei einer realen Aufnahme automatisch auf 1x gesetzt, nicht wie bisher schon beim scharf schalten ("arm") eines Tracks._
+_Die Playrate wird erst bei einer realen Aufnahme automatisch auf 1x gesetzt, nicht wie bisher schon beim Scharfschalten ("arm") eines Tracks._
 
 - Bugfix: **Prepare all tracks for editing**  
 _Die Funktion `Prepare all tracks for editing` löscht nun auch auf dem Mac zuverlässig den StudioLink OnAir Effekt aus dem Master-Kanal, und nicht mehr nur den ersten sichtbaren Effekt._
