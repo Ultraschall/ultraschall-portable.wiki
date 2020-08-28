@@ -22,6 +22,9 @@ _Vor jedem Export wir geprüft, ob das Routing auf `Schnitt` steht damit alle Sp
 - Bugfix: **+18dB Check**  
 _Der häufiger zu Problemen führende +18dB Check von REAPER (führte zum Auto-muten von Kanälen) ist nun standardmäßig deaktiviert._
 
+- Bugfix: **Setzen der Playrate**  
+_Die Playrate wird erst bei einer realen Aufnahme automatisch auf 1x gesetzt, nicht wie bisher schon beim scharf schalten ("arm") eines Tracks._
+
 - Bugfix: **Prepare all tracks for editing**  
 _Die Funktion `Prepare all tracks for editing` löscht nun auch auf dem Mac zuverlässig den StudioLink OnAir Effekt aus dem Master-Kanal, und nicht mehr nur den ersten sichtbaren Effekt._
 
