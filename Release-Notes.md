@@ -19,6 +19,12 @@ _Episodenbilder können nun im Export-Assistent direkt per Drag-and-Drop eingef�
 - Export: **Erweiterter Export-Assistent**  
 _Der Export-Assistent wurde um ein Ampel-System erweitert das noch fehlende oder unvollständige Metadaten anzeigt._
 
+- Recording: **Es gibt nun togglemute, mute und unmute pro Track**  
+_Die ersten 10 Tracks haben nun dedizierte Mute-Actions, die immer muten/unmuten, egal auf welchen Automationmode die Mutespur ist und egal, ob sie gerecarmed sind. Die entsprechenden Actions können über die Actions-Liste (`alt`+`,`) beispielsweise Midi-Noten zugewiesen werden._
+
+- Interface: **Erweitertes Podcast-Menü**
+_Das Podcast-Menü wurde um etliche neue Einträge erweitert, etwa solche, die sich auf selektierte Items beziehen._
+
 - Editing: **Einfache Lautstärkeanpassungen bei Items**  
 _Mit dem neuen Shortcut `alt`+`shift`+`v` aktiviert man für selektierte Items einen Volume-Envelope, der direkt im Item angezeigt wird. Erstellt man nun innerhalb des Items mit dem Mauszeiger eine Zeitauswahl, kann man danach den Envelope-Abschnitt in der Mitte greifen und leicht anpassen. Das Ergebnis ist eine sehr schnelle Möglichkeit komplexe Lautstärkeverläufe einstellen zu können, die auch garantiert stabil am Item verbleiben - vergleichbar zu Hindenburg. Das Feature wird hier genauer beschrieben: XX_
 
