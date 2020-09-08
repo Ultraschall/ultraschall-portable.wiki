@@ -44,7 +44,7 @@ _Die Playrate wird erst bei einer realen Aufnahme automatisch auf 1x gesetzt, ni
 _Die Funktion `Prepare all tracks for editing` löscht nun auch auf dem Mac zuverlässig den StudioLink OnAir Effekt aus dem Master-Kanal, und nicht mehr nur den ersten sichtbaren Effekt._
 
 - Bugfix: **Ducking**  
-_Im Routing-Preset `Preshow` ist nun das automatische Ducking durch alle anderen Spuren deaktiviert._
+_Im Routing-Preset `Preshow` ist nun das automatische Ducking des Soundboards durch alle anderen Spuren deaktiviert._
 
 - Stream Deck: **Support für das Elgato Stream Deck**  
 _Ultraschall bietet nun umfassende Unterstützung für das Elgato Stream Deck zur Steuerung beliebiger Funktionen. Eine detailierte Dokumentation ist hier zu finden: XX_
