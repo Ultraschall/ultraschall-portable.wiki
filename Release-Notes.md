@@ -26,7 +26,7 @@ _Die ersten 10 Tracks haben nun dedizierte Mute-Actions, die immer muten/unmuten
 _Das Podcast-Menü wurde um etliche neue Einträge erweitert, etwa solche, die sich auf selektierte Items beziehen._
 
 - Editing: **Einfache Lautstärkeanpassungen bei Items**  
-_Mit dem neuen Shortcut `alt`+`shift`+`v` aktiviert man für selektierte Items einen Volume-Envelope, der direkt im Item angezeigt wird. Erstellt man nun innerhalb des Items mit dem Mauszeiger eine Zeitauswahl, kann man danach den Envelope-Abschnitt in der Mitte greifen und leicht anpassen. Das Ergebnis ist eine sehr schnelle Möglichkeit komplexe Lautstärkeverläufe einstellen zu können, die auch garantiert stabil am Item verbleiben - vergleichbar zu Hindenburg. Das Feature wird hier genauer beschrieben: XX_
+_Mit dem neuen Shortcut `v` aktiviert man für selektierte Items einen Volume-Envelope, der direkt im Item angezeigt wird. Erstellt man nun innerhalb des Items mit dem Mauszeiger eine Zeitauswahl, kann man danach den Envelope-Abschnitt in der Mitte greifen und leicht anpassen. Das Ergebnis ist eine sehr schnelle Möglichkeit komplexe Lautstärkeverläufe einstellen zu können, die auch garantiert stabil am Item verbleiben - vergleichbar zu Hindenburg. Das Feature wird hier genauer beschrieben: XX_
 
 - Welcome Screen: **Direktverlinkungen**  
 _Die auf dem Startscreen vorgestellten Features verlinken nun direkt auf die jeweilige Stelle im Kurz-Tutorial._
