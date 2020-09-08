@@ -34,7 +34,7 @@ _Die auf dem Startscreen vorgestellten Features verlinken nun direkt auf die jew
 - Rendern: **Umstellen des Routing**  
 _Vor jedem Export wir geprüft, ob das Routing auf `Schnitt` steht damit alle Spuren in den Export einfließen können._
 
-- Bugfix: **+18dB Check**  
+- Recording: **+18dB Check**  
 _Der häufiger zu Problemen führende +18dB Check von REAPER (führte zum Auto-muten von Kanälen) ist nun standardmäßig deaktiviert._
 
 - Bugfix: **Setzen der Playrate**  
