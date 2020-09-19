@@ -4,6 +4,13 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.1 Beta 1 - 2020-XX-XX
 
+- Setup: **Automatische Zuweisung von Inputs**  
+_Ein neuer Soundcheck: prüft ob  
+a) mehrere Spuren denselben Input-Kanal eines Soundinterface nutzen und  
+b) bei einem angeschlossenen Zoom Interface (H4, H5, H6) die ersten beiden Stereo-Aufsatz-Kanäle verwendet werden.  
+Der Soundcheck schlägt an, sobald irgendein Kanal auf Recarm gesetzt wird. Es wird eine Autoassign-Funktion angeboten, die sämtlichen normalen, lokalen Spuren (nicht: Soundboard und StudioLink) aufsteigende Input-Kanäle zuweist. Im Falle der Zoom-Interfaces starten diese mit Kanal 3.  
+Die neue Autoassign-Funktion kann unabhängig vom Soundcheck auch im Bereich Setup des Podcast-Menüs aufgerufen werden._
+
 - Recording: **Preroll-Recording**  
 _zuweilen möchte man eine Passage, die nicht perfekt war, neu aufnehmen bzw. "überschreiben". Hierfür bieten wir nun ein Preroll-Recording an: man platziert den Edit Cursor an die Stelle, ab der man neu aufnehmen möchte. Mit `cmd/strg`+`shift`+`r` wird nun um einige Sekunden zurückgesprungen und das bisherige abgespielt. Wird die zu verändernde Stelle erreicht, wird dort alles Folgende gelöscht und direkt ein neues Recording gestartet. Der Wert um wieviel Sekunden zurückgesprungen wird kann in den Ultraschall-Settings angepasst werden. Mit `alt`+`shift`+`r` kann man den Cursor an eine beliebige Stelle setzen, von der aus das Vorhören beginnen soll. Letzteres Verhalten kann auch über einen Soundcheck gestartet werden: das Preroll-Recording wird angeboten, wenn man innerhalb einer bestehenden Aufnahme auf Record drückt. Das Feature wird genauer hier beschrieben: XX_
 
