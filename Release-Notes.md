@@ -4,6 +4,9 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.1 Beta 1 - 2020-XX-XX
 
+- Settings: **Automatisches Speichern**  
+_Auf vielfachen Wunsch wird nun alle 10 Minuten eine Sicherheitskopie der Projektdatei (nicht: der Audiofiles, die ohnehin nie verändert werden) im Projektordner abgelegt. Der Name enthält den Zeitstempel so dass man sich im Notfall schnell orientieren kann._
+
 - Setup: **Automatische Zuweisung von Inputs**  
 _Ein neuer Soundcheck: prüft ob  
 a) mehrere Spuren denselben Input-Kanal eines Soundinterface nutzen und  
