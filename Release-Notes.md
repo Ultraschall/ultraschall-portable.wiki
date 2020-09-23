@@ -4,6 +4,15 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 4.1 Beta 1 - 2020-XX-XX
 
+- Navigation: **Optimierung der Trackpad-/Mausradfunktionen**
+_Trackpads und Mausrad kommen sich leider in den Belegungen in die Quere. Das Mausrad hat nun folgende Belegungen, sie so auch in nahezu allen anderen Schnittprogrammen zu finden sind:  
+`Scroll` - Verikales Scrollen des Arbeitsbereichs  
+`Scroll` + `Shift` - Horizontales Scrollen des Arbeitsbereichs  
+`Scroll` + `Alt` - Horizontaler Zoom  
+`Scroll` + `cmd/strg` - Vertikaler Zoom  
+`Klick`+ `Drag` - Freies Verschieben des Arbeitsbereichs  
+`Klick` - Setzt den Edit-Cursor ohne Auswahl von Spuren/items_
+
 - Settings: **Automatisches Speichern**  
 _Auf vielfachen Wunsch wird nun alle 10 Minuten eine Sicherheitskopie der Projektdatei (nicht: der Audiofiles, die ohnehin nie verändert werden) im Projektordner abgelegt. Der Name enthält den Zeitstempel so dass man sich im Notfall schnell orientieren kann._
 
