@@ -7,6 +7,17 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - REAPER: **Unterstützung der Version 6.14**  
 _Ultraschall 5.0 ist für die Version 6.14 von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig. Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen, die Ultraschall-Erweiterungen werden dann deaktiviert._
 
+- Effekte: **Neue Effektsammlung für Spuren**  
+_Bei neu angelegten Spuren werden nun standardmäßig diese Effekte in der richtigen Reihenfolge geladen:_  
+  - DeNoise (der ReaFir Rauschfilter)
+  - DeEsser (ein Kompressor zum Reduzieren von Zischlauten)
+  - ReaEQ (Multiband EQ mit verschiedenen Presets, etwa auch "Telefon-Sound"
+  - Ambience (Ein Raumsimulator mit verschiedenen Presets, etwa Studio oder Kirche)
+  - Ultraschall Dynamics 2 (Anpassung der Lautheit eines Tracks und Expander)  
+
+  _Die Effekte sind zunächst deaktiviert. Sie sollten - mit Ausnahme des Dynamics 2 - nur maßvoll angewandt werden und nur dann, wenn auch wirklich PRobleme zu beheben sind. Aus sehr guten Ausgangsmaterial führen Filter ansonsten eher zu einer Verschlechterung der Klangqualität._
+
+
 - Navigation: **Optimierung der Trackpad-/Mausradfunktionen**
 _Trackpads und Mausrad kommen sich leider in den Belegungen in die Quere. Das Mausrad hat nun folgende Belegungen, sie so auch in nahezu allen anderen Schnittprogrammen zu finden sind:  
 `Scroll` - Verikales Scrollen des Arbeitsbereichs  
