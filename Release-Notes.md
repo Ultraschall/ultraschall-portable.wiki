@@ -17,6 +17,8 @@ _Bei neu angelegten Spuren werden nun standardmäßig diese Effekte in der richt
 
   _Die Effekte sind zunächst deaktiviert. Sie sollten - mit Ausnahme des Dynamics 2 - nur maßvoll angewandt werden und nur dann, wenn auch wirklich PRobleme zu beheben sind. Aus sehr guten Ausgangsmaterial führen Filter ansonsten eher zu einer Verschlechterung der Klangqualität._
 
+- Mastering: **Neue Prozesskette für -16 LUFS Mastering**  
+_Bisher wurde der Dynamics 2 Effekt so voreingestellt, das jede einzelne Spur auf - 16 LUFS Lautheit optimiert wurde. Dies konnte jedoch bei sich überlagernden Spuren - etwa bei gemeinsamen lauten Lachen - dazu führen, dass die Summe der Spuren verzerrt und zu laut wird. Daher wird nun ein neues Dynamics 2 Preset voreingestellt, welches die Einzelspuren lediglich auf -20 LUFS hin optimiert. Die fehlenden 4 LUFS Lautheit erreicht man dadurch, dass man den MGA JS Limiter Effekt mit dem Preset `Master -16 LUFS` auf dem Masterkanal lädt. Das Ergebnis ist ein auch in lauten Passagen besser klingender Podcast._
 
 - Navigation: **Optimierung der Trackpad-/Mausradfunktionen**
 _Trackpads und Mausrad kommen sich leider in den Belegungen in die Quere. Das Mausrad hat nun folgende Belegungen, sie so auch in nahezu allen anderen Schnittprogrammen zu finden sind:  
