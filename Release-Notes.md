@@ -2,7 +2,10 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 4.1 Beta 1 - 2020-XX-XX
+## 5 Beta 1 - 2020-XX-XX
+
+- REAPER: **Unterstützung der Version 6.14**  
+_Ultraschall 5.0 ist für die Version 6.14 von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig. Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen, die Ultraschall-Erweiterungen werden dann deaktiviert._
 
 - Navigation: **Optimierung der Trackpad-/Mausradfunktionen**
 _Trackpads und Mausrad kommen sich leider in den Belegungen in die Quere. Das Mausrad hat nun folgende Belegungen, sie so auch in nahezu allen anderen Schnittprogrammen zu finden sind:  
