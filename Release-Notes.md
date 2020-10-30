@@ -4,8 +4,8 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 5 Beta 1 - 2020-XX-XX
 
-- REAPER: **Unterstützung der Version 6.14**  
-_Ultraschall 5.0 ist für die Version 6.14 von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig. Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen, die Ultraschall-Erweiterungen werden dann deaktiviert._
+- REAPER: **Unterstützung der Version 6.15**  
+_Ultraschall 5.0 ist für die Version 6.15 von REAPER optimiert. Alle anderen Versionen sind nicht lauffähig. Von einem manuellen Update von REAPER ist daher in Zukunft unbedingt abzusehen, die Ultraschall-Erweiterungen werden dann deaktiviert._
 
 - Effekte: **Neue Effektsammlung für Spuren**  
 _Bei neu angelegten Spuren werden nun standardmäßig diese Effekte in der richtigen Reihenfolge geladen:_  
