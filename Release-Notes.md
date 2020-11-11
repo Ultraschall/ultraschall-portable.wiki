@@ -105,7 +105,7 @@ _Im Podcast-Menü gibt es unter `Recording/Markers` den neuen Eintrag `Set next 
 _Ist Magic Routing aktiviert, so springen die Routings-Presets nun automatisch um: Wird eine Aufnahme gestartet, wird das Preset `Recording` ausgewählt. Wird eine bereits erfolgt Aufnahme abgehört (Play), so wird das Preset `Schnitt` ausgewählt. Wurde das Preset `Preshow` ausgewählt, bleibt dieses erhalten bis man manuell auf `Recording` umschaltet._
 
 - Design: **Ultra Gray**  
-_Die Ultraschall-Fenster Settings, Soundcheck, Marker-Dashboard und Export-Assistent folgen nun einer einheitlichen Bedienungs- und Formensprache. Noch grauer als Space Gray: ULTRA GRAY! (danke an @twittlik)._
+_Die Ultraschall-Fenster Settings, Soundcheck, Marker-Dashboard und Export-Assistent folgen nun einer einheitlichen Bedienungs- und Formensprache. Noch grauer als Space Gray: ULTRA GRAY! (danke an @twittlik). Gleichzeitig wurde der Ressourcenverbrauch aller Fenster auf 10% des bisherigen Wertes reduziert - die Lüfter bleiben nun aus._
 
 - Settings: **neues Layout**  
 _Die Ultraschall-Settings werden nun in drei Tabs organisiert: `General`, `Soundcheck` und `Interfaces`_
