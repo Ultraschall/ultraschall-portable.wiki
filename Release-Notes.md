@@ -20,6 +20,13 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Kapitelbilder werden in das Projektverzeichnis kopiert, Umbenennen/Verschieben der Quellen hat also keine Auswirkungen mehr
 - Neuer Menüpunkt "Help and Documentation" im Podcast-Menü mit vielen Einträgen
 - Dort unter anderem: automatisch generierte, durchsortierte Liste sämtlicher (!) aktiver Shortcuts und Maus-Modifier
+- Export Check prüft nun korrekt ob alle MP3 Metadaten ausgefüllt sind und wirft nicht mehr eine Warnung obwohl alles stimmt
+- Das Safemode Recording kann nun über die Ultraschall Settings eingestellt werden.
+- Kein erneutes Setzen der Routoing Matrix vor dem Rendern - erhält so custom Routings
+- Der neue State Manager wurde nicht geladen, jetzt erhält er den Status der Buttons richtig
+- Das Soundcheck-Fenster springt nun nicht mehr in der Position wenn Einträge hinzukommen oder verschwinden
+- Falsche Blocksize und unbekannte Soundinterfaces werden nun in der Titelzeile des entsprechenden Soundchecks angezeigt
+- Verhalten der Echo-Warnung optimiert - action button zu Settings-Seite der Devices eingeführt, Texte gekürzt und optimiert, aktives Device wird in den Settings farbig hervorgehoben
 
 
 ## 5 Beta 1 - 2020-XX-XX
