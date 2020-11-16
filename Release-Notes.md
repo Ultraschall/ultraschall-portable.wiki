@@ -22,7 +22,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Dort unter anderem: automatisch generierte, durchsortierte Liste sämtlicher (!) aktiver Shortcuts und Maus-Modifier
 - Export Check prüft nun korrekt ob alle MP3 Metadaten ausgefüllt sind und wirft nicht mehr eine Warnung obwohl alles stimmt
 - Das Safemode Recording kann nun über die Ultraschall Settings eingestellt werden.
-- Kein erneutes Setzen der Routoing Matrix vor dem Rendern - erhält so custom Routings
+- Kein erneutes Setzen der Routing Matrix vor dem Rendern - erhält so custom Routings
 - Der neue State Manager wurde nicht geladen, jetzt erhält er den Status der Buttons richtig
 - Das Soundcheck-Fenster springt nun nicht mehr in der Position wenn Einträge hinzukommen oder verschwinden
 - Falsche Blocksize und unbekannte Soundinterfaces werden nun in der Titelzeile des entsprechenden Soundchecks angezeigt
