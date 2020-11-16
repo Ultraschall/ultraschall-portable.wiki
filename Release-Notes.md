@@ -37,7 +37,7 @@ _Trackpads und Mausrad kommen sich leider in den Belegungen in die Quere. Das Ma
 _Auf vielfachen Wunsch wird nun alle 10 Minuten eine Sicherheitskopie der Projektdatei (nicht: der Audiofiles, die ohnehin nie verändert werden) im Projektordner abgelegt. Der Name enthält den Zeitstempel so dass man sich im Notfall schnell orientieren kann._
 
 - Setup: **Automatische Zuweisung von Inputs**  
-_Ein neuer Soundcheck: prüft ob  
+_Ein neuer Soundcheck prüft, ob:  
 a) mehrere Spuren denselben Input-Kanal eines Soundinterface nutzen und  
 b) bei einem angeschlossenen Zoom Interface (H4, H5, H6) die ersten beiden Stereo-Aufsatz-Kanäle verwendet werden.  
 Der Soundcheck schlägt an, sobald irgendein Kanal auf Recarm gesetzt wird. Es wird eine Autoassign-Funktion angeboten, die sämtlichen normalen, lokalen Spuren (nicht: Soundboard und StudioLink) aufsteigende Input-Kanäle zuweist. Im Falle der Zoom-Interfaces starten diese mit Kanal 3. Die neue Autoassign-Funktion kann unabhängig vom Soundcheck auch im Bereich Setup des Podcast-Menüs aufgerufen werden._
