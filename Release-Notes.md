@@ -4,6 +4,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 5 Alpha 4 - 2020-12-04
 
+- Ultraschall 5 setzt nun REAPER Version 6.18 voraus (https://www.reaper.fm/download.php)
 - Die Ultracklock wurde umbenannt in Dashboard und zeigt nun im unteren Bereich immer den aktuellen Status der Soundchecks an (Passed, Ignored, Warning). Ein klick darauf startet das Soundcheck-Fenster. Eine Time Selection wird im Dashboard standardmäßig angezeigt, aber nur wenn es auch eine gibt. 
 - In den Settings sind zwei neue Komfort-Funktionen aktiv: automatische Spureinfärbung und automatische Fensterhöhe
 - Die automatische Spureinfärbung funktioniert ähnlich wie der bekannte Sonic Rainboom, aber automagisch im Hintergrund. Normale Spuren erhalten Farben aus dem blauen Spektrum, Remote-Spuren (StudioLink) startet bei Orange. Das Soundboard wird orange.
