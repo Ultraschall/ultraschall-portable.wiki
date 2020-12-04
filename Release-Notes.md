@@ -2,6 +2,14 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
+## 5 Alpha 4 - 2020-12-04
+
+- Die Ultracklock wurde umbenannt in Dashboard und zeigt nun im unteren Bereich immer den aktuellen Status der Soundchecks an (Passed, Ignored, Warning). Ein klick darauf startet das Soundcheck-Fenster.
+- In den Settings sind zwei neue Komfort-Funktionen aktiv: automatische Spureinfärbung und automatische Fensterhöhe
+- Die automatische Spureinfärbung funktioniert ähnlich wie der bekannte Sonic Rainboom, aber automagisch im Hintergrund. Normale Spuren erhalten Farben aus dem blauen Spektrum, Remote-Spuren (StudioLink) startet bei Orange. Das Soundboard wird orange.
+- Die automatische Spurhöhenanpassung passt die Höhe aller Spuren so an, dass immer alle Spuren sichtbar sind.
+
+
 ## 5 Alpha 3 - 2020-11-16
 
 - GUI Engine komplett durchoptimiert: Grafikfenster benötigen keine zusätzliche Performance mehr, Lüfter sollten nicht mehr hochdrehen (drauf achten)
