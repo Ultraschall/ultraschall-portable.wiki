@@ -9,9 +9,10 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Theme: Buttons erhalten nun ein Flat-Design
 - Theme: Gelbe Buttons sind nun den äußeren Kontrollflächen vorbehalten. Die FX-Buttons leuchten nun Blau.
 - Die Ultracklock wurde umbenannt in Dashboard und zeigt nun im unteren Bereich immer den aktuellen Status der Soundchecks an (Passed, Ignored, Warning). Ein klick darauf startet das Soundcheck-Fenster. Eine Time Selection wird im Dashboard standardmäßig angezeigt, aber nur wenn es auch eine gibt. 
-- In den Settings sind zwei neue Komfort-Funktionen aktiv: automatische Spureinfärbung und automatische Fensterhöhe
-- Die automatische Spureinfärbung funktioniert ähnlich wie der bekannte Sonic Rainboom, aber automagisch im Hintergrund. Normale Spuren erhalten Farben aus dem blauen Spektrum, Remote-Spuren (StudioLink) startet bei Orange. Das Soundboard wird orange.
-- Die automatische Spurhöhenanpassung passt die Höhe aller Spuren so an, dass immer alle Spuren sichtbar sind.
+- In den Settings sind zwei neue Komfort-Funktionen aktiv: automatische Spureinfärbung und automatische Trackhöhe
+- Die automatische Spureinfärbung funktioniert ähnlich wie der bekannte Sonic Rainboom, aber automagisch im Hintergrund. Normale Spuren erhalten Farben aus dem blauen Spektrum, Remote-Spuren (StudioLink) startet bei Orange. Das Soundboard wird Grau.
+- Die automatische Trackhöhenanpassung passt die Höhe aller Spuren so an, dass immer alle Spuren sichtbar sind.
+- Der Soundcheck zu doppelt belegten Inputs schlägt nur an, wenn der entsprechende Track auf auch recArm geschaltet ist
 
 
 ## 5 Alpha 3 - 2020-11-16
