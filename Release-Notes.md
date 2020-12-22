@@ -2,7 +2,7 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 5 Alpha 4 - 2020-12-04
+## 5 Alpha 4 - 2020-12-23
 
 - Ultraschall 5 setzt nun REAPER Version 6.19 voraus (https://www.reaper.fm/download.php)
 - Theme: aus dem Mixer wurden Mute- und Solo-Buttons entfernt. Diese sind redundant zu denen in den Spuren und machen dort mehr Sinn nahe der Hüllkurve.
