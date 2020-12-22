@@ -4,15 +4,20 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 5 Alpha 4 - 2020-12-04
 
-- Ultraschall 5 setzt nun REAPER Version 6.18 voraus (https://www.reaper.fm/download.php)
+- Ultraschall 5 setzt nun REAPER Version 6.19 voraus (https://www.reaper.fm/download.php)
 - Theme: aus dem Mixer wurden Mute- und Solo-Buttons entfernt. Diese sind redundant zu denen in den Spuren und machen dort mehr Sinn nahe der Hüllkurve.
 - Theme: Buttons erhalten nun ein Flat-Design
 - Theme: Gelbe Buttons sind nun den äußeren Kontrollflächen vorbehalten. Die FX-Buttons leuchten nun Blau.
+- Theme: nur echt mit der gelben Ecke!
 - Die Ultracklock wurde umbenannt in Dashboard und zeigt nun im unteren Bereich immer den aktuellen Status der Soundchecks an (Passed, Ignored, Warning). Ein klick darauf startet das Soundcheck-Fenster. Eine Time Selection wird im Dashboard standardmäßig angezeigt, aber nur wenn es auch eine gibt. 
 - In den Settings sind zwei neue Komfort-Funktionen aktiv: automatische Spureinfärbung und automatische Trackhöhe
 - Die automatische Spureinfärbung funktioniert ähnlich wie der bekannte Sonic Rainboom, aber automagisch im Hintergrund. Normale Spuren erhalten Farben aus dem blauen Spektrum, Remote-Spuren (StudioLink) startet bei Orange. Das Soundboard wird Grau.
 - Die automatische Trackhöhenanpassung passt die Höhe aller Spuren so an, dass immer alle Spuren sichtbar sind.
 - Der Soundcheck zu doppelt belegten Inputs schlägt nur an, wenn der entsprechende Track auf auch recArm geschaltet ist
+- Consolidate Backups läuft nun immer im Hintergrund und räumt auf
+- Bereinigung der Buttons in der Export-Leiste: der oberste startet nun das Marker Dashboard (hat auch das Icon)
+- Der Listen-Button startet den Export-Assistent
+- Die Funktion "Speichere Marker in Textdatei" ist in das Marker Dashboard gewandert
 
 
 ## 5 Alpha 3 - 2020-11-16
