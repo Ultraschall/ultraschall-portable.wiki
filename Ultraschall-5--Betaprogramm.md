@@ -21,7 +21,9 @@ https://files.rstockm.de/index.php/s/jyFk9RPcaLoDcbY
 laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht funktionieren sollte, verschiedene Browser probieren.
 
 ### 2. REAPER laden
-Das aktuelle REAPER 6.19 laden und die REAPER.app in das entpackte Verzeichnis aus 1. legen, ebenso die eigene Lizenzdatei (`reaper-license.rk` so vorhanden).
+- Das aktuelle REAPER 6.19 laden: https://www.reaper.fm/download.php
+- NICHT die ARM Beta (siehe oben) sondern die notarized für Catalina/Big Sur
+- das .dmg öffnen und die REAPER.app in das entpackte Verzeichnis aus 1. legen, ebenso die eigene Lizenzdatei (`reaper-license.rk` so vorhanden).
 
 ### 3. Was ist neu/zu testen
 Das Changelog durchgehen und vor allem die neuen Funktionen testen:
