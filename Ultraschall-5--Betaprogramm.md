@@ -9,6 +9,7 @@
 - Nach erfolgreichem Taggen von MP3s erscheint eine leere Meldung, das Tagging sollte aber funktionieren
 - Texte im Soundcheck sind noch nicht final
 - Ansonsten würde ich es als produktionsreif bezeichnen
+- Auf M1-Rechnern läuft Ultraschall 5 derzeit nur in der Rosetta-Emulation, das aber sehr gut. Ausnahme: der Export ist sehr langsam, wenn man Dynamics 2 oder andere JS-Effekte nutzt. Wir arbeiten daran.
 
 ## Installation
 Die Installation erfolgt noch nicht über den Installer, sondern über das Entpacken einer .zip Datei. Das hat aber den Vorteil, dass man die Beta gut neben einer bestehenden 4er Version betreiben kann.
@@ -22,10 +23,14 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
 ### 2. REAPER laden
 Das aktuelle REAPER 6.19 laden und die REAPER.app in das entpackte Verzeichnis aus 1. legen, ebenso die eigene Lizenzdatei (`reaper-license.rk` so vorhanden).
 
-3.
-Das Changelog durchgehen und die neuen Funktionen testen:
+### 3. Was ist neu/zu testen
+Das Changelog durchgehen und vor allem die neuen Funktionen testen:
 https://github.com/Ultraschall/ultraschall-portable/wiki/Release-Notes
+Wer es noch nicht gesehen hat: auch die Keynote sollte man vorher einmal gesehen haben:
+https://media.ccc.de/v/rc3-700718-ultraschall_5_eine_einfuehrung
 
-4.
-Spaß haben
+### 4. Feedback geben
+Beobachtungen, Fehlermeldungen und gern auch Lob im RockjetChat abwerfen im Kanal #closedbeta
+
+
 
