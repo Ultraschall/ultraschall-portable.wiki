@@ -34,5 +34,5 @@ https://media.ccc.de/v/rc3-700718-ultraschall_5_eine_einfuehrung
 ### 4. Feedback geben
 Beobachtungen, Fehlermeldungen und gern auch Lob im RockjetChat abwerfen im Kanal #closedbeta
 
-
+### 5. Spaß haben!
 
