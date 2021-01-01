@@ -25,14 +25,22 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
 - NICHT die ARM Beta (siehe oben) sondern die notarized für Catalina/Big Sur
 - das .dmg öffnen und die REAPER.app in das entpackte Verzeichnis aus 1. legen, ebenso die eigene Lizenzdatei (`reaper-license.rk` so vorhanden).
 
-### 3. Was ist neu/zu testen
+### 3. Ultraschall starten
+- ab MacOS Catalina sind sehr restriktive Sicherheitseinstellungen aktiv. Das führt dazu, dass unserer (noch) nicht signierten Beta erst mal nicht vertraut wird. Das lässt sich aber beheben, indem ihr
+  - Beim ersten Mal die reaper.app mit der _rechten_ Maustaste anwählt und "öffnen/open" auswählt
+  - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS in den Sicherheitseinstellungen der MacOS Settings erlaubt/freigebt.
+
+
+
+
+### 4. Was ist neu/zu testen
 Das Changelog durchgehen und vor allem die neuen Funktionen testen:
 https://github.com/Ultraschall/ultraschall-portable/wiki/Release-Notes
 Wer es noch nicht gesehen hat: auch die Keynote sollte man vorher einmal gesehen haben:
 https://media.ccc.de/v/rc3-700718-ultraschall_5_eine_einfuehrung
 
-### 4. Feedback geben
+### 5. Feedback geben
 Beobachtungen, Fehlermeldungen und gern auch Lob im RockjetChat abwerfen im Kanal #closedbeta
 
-### 5. Spaß haben!
+### 6. Spaß haben!
 
