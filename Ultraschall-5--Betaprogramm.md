@@ -10,6 +10,7 @@
 - Texte im Soundcheck sind noch nicht final
 - Ansonsten würde ich es als produktionsreif bezeichnen
 - Auf M1-Rechnern läuft Ultraschall 5 derzeit nur in der Rosetta-Emulation, das aber sehr gut. Ausnahme: der Export ist sehr langsam, wenn man Dynamics 2 oder andere JS-Effekte nutzt. Wir arbeiten daran.
+- Grundsätzlich läuft Ultraschall 5 auf Multimonitor-Setups, es kann aber zu sonderbaren Effekten beim Verschieben von Fenstern zwischen Monitoren kommen (wie bei allen bisherigen Versionen auch).
 
 ## Installation
 Die Installation erfolgt noch nicht über den Installer, sondern über das Entpacken einer .zip Datei. Das hat aber den Vorteil, dass man die Beta gut neben einer bestehenden 4er Version betreiben kann.
