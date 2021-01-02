@@ -34,7 +34,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Followmode: jegliche intelligente Logik ist testweise deaktiviert - der Followmode sollte nun sehr robust immer an bleiben
 - Mit dem Shortcut `cmd`+`shift`+`h` kann nun eine Sprektralansicht der Wellenform umgeschaltet werden. Diese ist ebenso im Podcastmenü (Untermenü "View") sowie im Kontextmenü von Items zu finden. Diese Ansicht hilft dabei, störende Laute wie Poppen, Atmen oder Zischen farblich zu erkennen.
 - Auch StudioLink Spuren haben jetzt die ganze Effektkette
-- Prepare all tracks... setzt nun den neuen Limiter-Effekt (deaktiviert) auf dem Master für das Tuning auf -16 LUFS
+- Prepare all tracks... setzt nun den neuen Limiter-Effekt (deaktiviert) auf dem Master für das Tuning auf -16 LUFS und fordert ferner zum Speichern auf, sollte dies noch nicht erfolgt sein.
 - Theme: in der Retina-Version ist der Playrate-Slider jetzt sauber gezeichnet und die Schrift besser lesbar
 - Kapitelbilder werden in das Projektverzeichnis kopiert, Umbenennen/Verschieben der Quellen hat also keine Auswirkungen mehr
 - Neuer Menüpunkt "Help and Documentation" im Podcast-Menü mit vielen Einträgen
