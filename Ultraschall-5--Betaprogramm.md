@@ -29,7 +29,8 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
 ### 3. Ultraschall starten
 - ab MacOS Catalina sind sehr restriktive Sicherheitseinstellungen aktiv. Das führt dazu, dass unserer (noch) nicht signierten Beta erst mal nicht vertraut wird. Das lässt sich aber beheben, indem ihr
   - Beim ersten Mal die reaper.app mit der _rechten_ Maustaste anwählt und "öffnen/open" auswählt
-  - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS in den Sicherheitseinstellungen der MacOS Settings erlaubt/freigebt.
+  - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings erlaubt/freigebt.
+  - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x)
 
 
 
