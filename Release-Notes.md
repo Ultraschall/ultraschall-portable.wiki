@@ -2,6 +2,11 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
+## 5 Beta 2 - 2021-01-xx
+- Neue Shortcuts: `opt`+`shift`+`n` normalisiert selektierte Items auf -23 LUFS. Mit `cmd` + `shift` + `n` wird jegliche Normalisierung aufgehoben.
+- Theme: ausgewählte Reiter im Dock haben nun auch die gelbe Signalfarbe
+
+
 ## 5 Beta 1 - 2020-12-31
 
 - Ultraschall 5 setzt nun REAPER Version 6.19 voraus (https://www.reaper.fm/download.php)
