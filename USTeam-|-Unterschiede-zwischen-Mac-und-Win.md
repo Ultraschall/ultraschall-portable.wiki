@@ -2,3 +2,10 @@
     * Mac: AU
     * Win: VST
     * _in Projektvorgaben standardmäßig Mac-Plugins hinterlegt_
+
+* Track templates
+  * 
+* Project templates
+## Shortcuts
+- shift + . Settings
+- # 
