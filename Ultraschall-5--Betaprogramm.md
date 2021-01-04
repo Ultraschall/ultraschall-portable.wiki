@@ -35,9 +35,8 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
   - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x)
 
 ## Installation Windows 10
-
 - die Standalone-Release hier laden und in einem Ordner mit ausreichenden Rechnen entpacken:
-
+  - https://files.rstockm.de/index.php/s/fYGHtwPRwswDPCJ
 - Fertig - einfach aus dem entpackten Ordner die REAPER.EXE starten.
 
 
