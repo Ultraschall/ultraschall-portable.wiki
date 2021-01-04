@@ -1,4 +1,4 @@
-# Ultraschall 5 Beta 1 - MacOS
+# Ultraschall 5 Beta 1
 31.12.2020
 
 ## Bekannte Einschränkungen
