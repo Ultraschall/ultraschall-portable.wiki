@@ -44,6 +44,7 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
 Das Changelog durchgehen und vor allem die neuen Funktionen testen:
 https://github.com/Ultraschall/ultraschall-portable/wiki/Release-Notes
 Wer es noch nicht gesehen hat: auch die Keynote sollte man vorher einmal gesehen haben:
+
 https://media.ccc.de/v/rc3-700718-ultraschall_5_eine_einfuehrung
 
 ### 5. Feedback geben
