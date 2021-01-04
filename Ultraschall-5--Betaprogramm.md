@@ -3,16 +3,18 @@
 
 ## Bekannte Einschränkungen
 - Noch kein Installer sondern manuelle Installation, siehe unten
-- läuft derzeit nur unter MacOS, Windows kommt wenn es fertig ist
+- Die Windows Version ist bisher kaum getestet. Es kann hier vermehrt zu Problemen kommen, diese bitte alle melden.
 - Die Tutuorial Screens sind noch nicht angepasst
 - Neue Versionen von StudioLink (OnAir) sind noch nicht mit dabei
 - Nach erfolgreichem Taggen von MP3s erscheint eine leere Meldung, das Tagging sollte aber funktionieren
 - Texte im Soundcheck sind noch nicht final
 - Ansonsten würde ich es als produktionsreif bezeichnen
-- Auf M1-Rechnern läuft Ultraschall 5 derzeit nur in der Rosetta-Emulation, das aber sehr gut. Ausnahme: der Export ist sehr langsam, wenn man Dynamics 2 oder andere JS-Effekte nutzt. Wir arbeiten daran.
+- MacOS: Auf M1-Rechnern läuft Ultraschall 5 derzeit nur in der Rosetta-Emulation, das aber sehr gut. Ausnahme: der Export ist sehr langsam, wenn man Dynamics 2 oder andere JS-Effekte nutzt. Wir arbeiten daran.
 - Grundsätzlich läuft Ultraschall 5 auf Multimonitor-Setups, es kann aber zu sonderbaren Effekten beim Verschieben von Fenstern zwischen Monitoren kommen (wie bei allen bisherigen Versionen auch).
 
-## Installation
+# Installation 
+
+## Installation MacOS 
 Die Installation erfolgt noch nicht über den Installer, sondern über das Entpacken einer .zip Datei. Das hat aber den Vorteil, dass man die Beta gut neben einer bestehenden 4er Version betreiben kann.
 
 Folgende Schritte sind unbedingt achtsam umzusetzen:
@@ -32,10 +34,14 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
   - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings erlaubt/freigebt.
   - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x)
 
+## Installation Windows 10
+
+- die Standalone-Release hier laden und in einem Ordner mit ausreichenden Rechnen entpacken:
+
+- Fertig - einfach aus dem entpackten Ordner die REAPER.EXE starten.
 
 
-
-### 4. Was ist neu/zu testen
+# Was ist neu/zu testen
 Das Changelog durchgehen und vor allem die neuen Funktionen testen:
 https://github.com/Ultraschall/ultraschall-portable/wiki/Release-Notes
 Wer es noch nicht gesehen hat: auch die Keynote sollte man vorher einmal gesehen haben:
