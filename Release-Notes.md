@@ -5,6 +5,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 5 Beta 2 - 2021-01-xx
 - Neue Shortcuts: `opt`+`shift`+`n` normalisiert selektierte Items auf -23 LUFS. Mit `cmd` + `shift` + `n` wird jegliche Normalisierung aufgehoben.
 - Theme: ausgewählte Reiter im Dock haben nun auch die gelbe Signalfarbe
+- Export Assistant: es wird nun korrekt geprüft, ob eine $projekttitel.mp3 im Projektverzeichnis liegt. 
 
 
 ## 5 Beta 1 - 2020-12-31
