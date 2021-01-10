@@ -8,6 +8,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Export Assistant: es wird nun korrekt geprüft, ob eine $projekttitel.mp3 im Projektverzeichnis liegt.
 - Die automagische Spureinfärbung funktioniert nun auch unter Windows
 - Einige Edgecases bei der Spureinfärbung wurden behoben (nach einer grauen Soundboardspur wird korrekt weitergefärbt etc.)
+- Flackerfehler des Soundcheck unter Windows behoben
 
 
 
