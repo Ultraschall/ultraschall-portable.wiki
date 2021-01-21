@@ -1,15 +1,14 @@
-# Ultraschall 5 Beta 1
-31.12.2020
+# Ultraschall 5 Beta 2
+22.1.2021
 
 ## Bekannte Einschränkungen
 - Noch kein Installer sondern manuelle Installation, siehe unten
-- Die Windows Version ist bisher kaum getestet. Es kann hier vermehrt zu Problemen kommen, diese bitte alle melden.
-- Die Tutuorial Screens sind noch nicht angepasst
+- Die Windows Version kommt erst morgen
+- Die Tutuorial Screens sind überarbeitet, aber noch nicht angepasst
 - Neue Versionen von StudioLink (OnAir) sind noch nicht mit dabei
 - Nach erfolgreichem Taggen von MP3s erscheint eine leere Meldung, das Tagging sollte aber funktionieren
 - Texte im Soundcheck sind noch nicht final
 - Ansonsten würde ich es als produktionsreif bezeichnen
-- MacOS: Auf M1-Rechnern läuft Ultraschall 5 derzeit nur in der Rosetta-Emulation, das aber sehr gut. Ausnahme: der Export ist sehr langsam, wenn man Dynamics 2 oder andere JS-Effekte nutzt. Wir arbeiten daran.
 - Grundsätzlich läuft Ultraschall 5 auf Multimonitor-Setups, es kann aber zu sonderbaren Effekten beim Verschieben von Fenstern zwischen Monitoren kommen (wie bei allen bisherigen Versionen auch).
 
 # Installation 
@@ -20,12 +19,12 @@ Die Installation erfolgt noch nicht über den Installer, sondern über das Entpa
 Folgende Schritte sind unbedingt achtsam umzusetzen:
 
 ### 1. Ultraschall 5 Beta 1 laden
-https://files.rstockm.de/index.php/s/jyFk9RPcaLoDcbY
+https://files.rstockm.de/index.php/s/ax8qCbQxS3nrmay
 laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht funktionieren sollte, verschiedene Browser probieren.
 
-### 2. REAPER laden
-- Das aktuelle REAPER 6.19 laden: https://www.reaper.fm/download.php
-- NICHT die ARM Beta (siehe oben) sondern die notarized für Catalina/Big Sur
+### 2. REAPER laden - Für M1 oder Intel
+- Das aktuelle REAPER 6.20 laden: https://www.reaper.fm/download.php
+- Jeweils die passende Version: macOS ARM64 Beta für M1 Macs, die 10.15+ für alle Intel Macs.
 - das .dmg öffnen und die REAPER.app in das entpackte Verzeichnis aus 1. legen, ebenso die eigene Lizenzdatei (`reaper-license.rk` so vorhanden).
 
 ### 3. Ultraschall starten
@@ -34,7 +33,7 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
   - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings erlaubt/freigebt.
   - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x)
 
-## Installation Windows 10
+## Installation Windows 10 (noch Beta 1)
 - die Standalone-Release hier laden und in einem Ordner mit ausreichenden Rechnen entpacken:
   - https://files.rstockm.de/index.php/s/fYGHtwPRwswDPCJ
 - Fertig - einfach aus dem entpackten Ordner die REAPER.EXE starten.
