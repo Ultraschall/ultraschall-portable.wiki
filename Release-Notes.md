@@ -2,14 +2,24 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 5 Beta 2 - 2021-01-xx
+## 5 Beta 2 - 2021-01-21
+- Unterstützt REAPER 6.20
+- Erste Version, die auf Apple Silicon M1 Rechnern nativ läuft
 - Neue Shortcuts: `opt`+`shift`+`n` normalisiert selektierte Items auf -23 LUFS. Mit `cmd` + `shift` + `n` wird jegliche Normalisierung aufgehoben.
-- Theme: ausgewählte Reiter im Dock haben nun auch die gelbe Signalfarbe
+- Theme: ausgewählte Reiter im Dock haben nun auch die gelbe Signalfarbe, Logo prägnanter überarbeitet für kleine Darstellungen
 - Export Assistant: es wird nun korrekt geprüft, ob eine $projekttitel.mp3 im Projektverzeichnis liegt.
 - Die automagische Spureinfärbung funktioniert nun auch unter Windows
 - Einige Edgecases bei der Spureinfärbung wurden behoben (nach einer grauen Soundboardspur wird korrekt weitergefärbt etc.)
 - Flackerfehler des Soundcheck unter Windows behoben
-
+- Texte in den Ultraschall Settings optimiert
+- Slider in den Ultraschall Settings zeigen nun sinnvolle Werte an
+- Tutorial: Umstellung auf neues Design in den Screenshots, etliche Texte aktualisiert
+- Dashboard: Anzeige optimiert, Ampel für Soundboard markanter
+- Bugs in der Ansteuerung der Export-Settings (MP3, M4A, Auphonic) behoben
+- Effektkette optimiert durch einen zusätzlichen -20 LUFS Dynamics 2 Limiter auf dem Master (noch nicht final)
+- Verwendung von (Global) für einige Shortcuts zurückgebaut die Probleme im REAPER Marker Manager produzierten (Löschen von Einträgen etc.)
+- Auf Nummer Sicher: das Verschieben von .rpback Files passiert nur, wenn keine Aufnahme läuft
+- Diverse Optimierungen für das non-retina Theme (ausgewählte Tracks nicht mehr zu hell etc.)
 
 
 ## 5 Beta 1 - 2020-12-31
