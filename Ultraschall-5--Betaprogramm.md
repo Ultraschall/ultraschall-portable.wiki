@@ -18,7 +18,7 @@ Die Installation erfolgt noch nicht über den Installer, sondern über das Entpa
 
 Folgende Schritte sind unbedingt achtsam umzusetzen:
 
-### 1. Ultraschall 5 Beta 1 laden
+### 1. Ultraschall 5 Beta 2 laden
 https://files.rstockm.de/index.php/s/ax8qCbQxS3nrmay
 laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht funktionieren sollte, verschiedene Browser probieren.
 
