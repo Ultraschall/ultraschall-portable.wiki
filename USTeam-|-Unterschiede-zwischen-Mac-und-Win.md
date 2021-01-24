@@ -8,5 +8,5 @@
 * Project templates
 ## Shortcuts
 shift + , Settings  
-# toggle Mouse Selection
+(#) toggle Mouse Selection  
 ^ go to edit cursor 
