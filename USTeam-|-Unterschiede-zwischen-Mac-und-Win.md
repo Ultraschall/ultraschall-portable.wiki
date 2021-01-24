@@ -7,5 +7,6 @@
   * 
 * Project templates
 ## Shortcuts
-- shift + . Settings
-- # 
+- shift + , Settings
+- # toggle Mouse Selection
+- 
