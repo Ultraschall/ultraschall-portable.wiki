@@ -33,9 +33,9 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
   - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings erlaubt/freigebt.
   - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x)
 
-## Installation Windows 10 (noch Beta 1)
+## Installation Windows 10 
 - die Standalone-Release hier laden und in einem Ordner mit ausreichenden Rechnen entpacken:
-  - https://files.rstockm.de/index.php/s/fYGHtwPRwswDPCJ
+  - https://files.rstockm.de/index.php/s/Q4EZmTYxTXwBCoE
 - Fertig - einfach aus dem entpackten Ordner die REAPER.EXE starten.
 
 
