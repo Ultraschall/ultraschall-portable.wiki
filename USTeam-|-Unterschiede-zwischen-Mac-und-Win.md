@@ -7,6 +7,6 @@
   * 
 * Project templates
 ## Shortcuts
-- shift + , Settings
-- # toggle Mouse Selection
-- 
+shift + , Settings  
+# toggle Mouse Selection
+^ go to edit cursor 
