@@ -1,3 +1,7 @@
+# Ultraschall 5 RC1
+xx.2.2021
+- Font-Probleme des Dashboard unter Windows behoben
+
 # Ultraschall 5 Beta 2
 22.1.2021
 
