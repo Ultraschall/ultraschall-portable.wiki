@@ -6,7 +6,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Anzeigefehler unter Windows behoben beim Löschen von Interfaces
 - REAPER Version 6.21 wird unterstützt
 - Anzeigen des Dashboards unter Windows optimiert
--  
+- Die Meter in JS-Effekten sowie dem Render-Fenster wurden einheitlich zum Rest auf Blau gesetzt
 
 ## 5 Beta 2 - 2021-01-21
 - Unterstützt REAPER 6.20
