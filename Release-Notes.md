@@ -7,6 +7,8 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - REAPER Version 6.21 wird unterstützt
 - Anzeigen des Dashboards unter Windows optimiert
 - Die Meter in JS-Effekten sowie dem Render-Fenster wurden einheitlich zum Rest auf Blau gesetzt
+- Settings: mit der Option "Large marker manager" wird der marker manager im View recording groß an der rechten Fensterseite angezeigt.
+- Schnitt: neuer Menüpunkt "Double-ender", der einen Workflow enthält wie man automatisiert die Remote-Spur eines Double-enders granular auf die lokale Spur mappen kann - auch wenn sie unregelmäßig auseinander laufen und Stretch-Marker nicht helfen.
 
 ## 5 Beta 2 - 2021-01-21
 - Unterstützt REAPER 6.20
