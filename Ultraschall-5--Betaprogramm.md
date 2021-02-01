@@ -1,9 +1,5 @@
-# Ultraschall 5 RC1
-xx.2.2021
-- Font-Probleme des Dashboard unter Windows behoben
-
-# Ultraschall 5 Beta 2
-22.1.2021
+# Ultraschall 5 Beta 3
+1.2.2021
 
 ## Bekannte Einschränkungen
 - Noch kein Installer sondern manuelle Installation, siehe unten
@@ -22,22 +18,25 @@ Die Installation erfolgt noch nicht über den Installer, sondern über das Entpa
 
 Folgende Schritte sind unbedingt achtsam umzusetzen:
 
-### 1. Ultraschall 5 Beta 2 laden
-https://files.rstockm.de/index.php/s/GFbnbFnRyKYoLDK
+### 1. Ultraschall 5 Beta 3 laden
+https://files.rstockm.de/index.php/s/DeBSqY7nxNSRoWX
 laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht funktionieren sollte, verschiedene Browser probieren.
 
 ### 2. REAPER laden - Für M1 oder Intel
-- Das aktuelle REAPER 6.20 laden: https://www.reaper.fm/download.php
+- Das aktuelle REAPER 6.21 laden: https://www.reaper.fm/download.php
 - Jeweils die passende Version: macOS ARM64 Beta für M1 Macs, die 10.15+ für alle Intel Macs.
 - das .dmg öffnen und die REAPER.app in das entpackte Verzeichnis aus 1. legen, ebenso die eigene Lizenzdatei (`reaper-license.rk` so vorhanden).
 
-### 3. Ultraschall starten
+### 3. StudioLink aktualisieren
+- von der Seite https://doku.studio-link.de/plugin/installation-plugin-neu.html die passende Version (normal oder ARM für M1) und entsprechend der Anleitung auf der Seite nach ~/Library/Audio/Plug-Ins/Components kopieren - die dort befindliche Datei überschreiben.
+
+### 4. Ultraschall starten
 - ab MacOS Catalina sind sehr restriktive Sicherheitseinstellungen aktiv. Das führt dazu, dass unserer (noch) nicht signierten Beta erst mal nicht vertraut wird. Das lässt sich aber beheben, indem ihr
   - Beim ersten Mal die reaper.app mit der _rechten_ Maustaste anwählt und "öffnen/open" auswählt
-  - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings erlaubt/freigebt.
-  - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x)
+  - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings (Bereich `Sicherheit`, Reiter `Allgemein`, dann erscheinen die Komponenten jeweils unten) erlaubt/freigebt.
+  - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x).
 
-## Installation Windows 10 
+## Installation Windows 10 (noch Beta 2)
 - die Standalone-Release hier laden und in einem Ordner mit ausreichenden Rechnen entpacken:
   - https://files.rstockm.de/index.php/s/Q4EZmTYxTXwBCoE
 - Fertig - einfach aus dem entpackten Ordner die REAPER.EXE starten.
