@@ -2,7 +2,7 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 5 Beta 3 - 2021-02-xx
+## 5 Beta 3 - 2021-02-01
 - REAPER Version 6.21 wird unterstützt
 - Anzeigefehler unter Windows behoben beim Löschen von Interfaces
 - Anzeigen des Dashboards unter Windows optimiert
