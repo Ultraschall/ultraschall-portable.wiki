@@ -3,12 +3,16 @@
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
 ## 5 Beta 3 - 2021-02-xx
-- Anzeigefehler unter Windows behoben beim Löschen von Interfaces
 - REAPER Version 6.21 wird unterstützt
+- Anzeigefehler unter Windows behoben beim Löschen von Interfaces
 - Anzeigen des Dashboards unter Windows optimiert
 - Die Meter in JS-Effekten sowie dem Render-Fenster wurden einheitlich zum Rest auf Blau gesetzt
 - Settings: mit der Option "Large marker manager" wird der marker manager im View recording groß an der rechten Fensterseite angezeigt.
 - Schnitt: neuer Menüpunkt "Double-ender", der einen Workflow enthält wie man automatisiert die Remote-Spur eines Double-enders granular auf die lokale Spur mappen kann - auch wenn sie unregelmäßig auseinander laufen und Stretch-Marker nicht helfen.
+- Der Master-Mixer zeigt nun auch bei hohen Auflösungen und hoher Größe keine überflüssigen FX-Slots an
+- Open Project Folder öffnet unter MacOS nicht mehr auch das Oberverzeichnis
+- Prepare all tracks for editing... legt nun keine doppelten Einträge mehr für Limiter und Dynamics an
+- Richtige Version des Ultraschall-Plugins für M1 Macs
 
 ## 5 Beta 2 - 2021-01-21
 - Unterstützt REAPER 6.20
