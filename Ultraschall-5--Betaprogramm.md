@@ -3,9 +3,7 @@
 
 ## Bekannte Einschränkungen
 - Noch kein Installer sondern manuelle Installation, siehe unten
-- Die Windows Version kommt erst morgen
 - Die Tutuorial Screens sind überarbeitet, aber noch nicht angepasst
-- Neue Versionen von StudioLink (OnAir) sind noch nicht mit dabei
 - Nach erfolgreichem Taggen von MP3s erscheint eine leere Meldung, das Tagging sollte aber funktionieren
 - Texte im Soundcheck sind noch nicht final
 - Ansonsten würde ich es als produktionsreif bezeichnen
@@ -36,9 +34,9 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
   - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings (Bereich `Sicherheit`, Reiter `Allgemein`, dann erscheinen die Komponenten jeweils unten) erlaubt/freigebt.
   - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x).
 
-## Installation Windows 10 (noch Beta 2)
+## Installation Windows 10 
 - die Standalone-Release hier laden und in einem Ordner mit ausreichenden Rechnen entpacken:
-  - https://files.rstockm.de/index.php/s/Q4EZmTYxTXwBCoE
+  - https://files.rstockm.de/index.php/s/iFQAM7iq9nqfKLP
 - Fertig - einfach aus dem entpackten Ordner die REAPER.EXE starten.
 
 
