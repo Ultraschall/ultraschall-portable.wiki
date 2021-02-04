@@ -4,6 +4,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 5 RC 1 - 2021-02-xx
 - Export: die Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet
 - Editing: `Backspace` löst nun einen Ripple-Cut aus, wenn eine Zeitselektion vorliegt. `Del` löscht die Inhalte aus deiner Zeitselektion.
+- Editing: `opt`+`command`+`x` macht einen Ripple-Cut mit nachgelagertem Preview des Schnittes.
 
 
 ## 5 Beta 3 - 2021-02-01
