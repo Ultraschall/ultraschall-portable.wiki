@@ -1,6 +1,10 @@
 # Release Notes
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
+## 5 RC 1 - 2021-02-xx
+- Export: die Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet
+- Editing: `Backspace` löst nun einen Ripple-Cut aus, wenn eine Zeitselektion vorliegt. `Del` löscht die Inhalte aus deiner Zeitselektion.
+
 
 ## 5 Beta 3 - 2021-02-01
 - REAPER Version 6.21 wird unterstützt
