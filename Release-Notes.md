@@ -5,6 +5,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Export: die Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet
 - Editing: `Backspace` löst nun einen Ripple-Cut aus, wenn eine Zeitselektion vorliegt. `Del` löscht die Inhalte aus deiner Zeitselektion.
 - Editing: `opt`+`command`+`x` macht einen Ripple-Cut mit nachgelagertem Preview des Schnittes.
+- Auch die Anzeige von Envelope-Spuren führt nun wieder zu einer Neuberechnung der Track-Höhen.
 
 
 ## 5 Beta 3 - 2021-02-01
