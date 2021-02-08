@@ -2,6 +2,8 @@
 1.2.2021
 
 ## Bekannte Einschränkungen
+- Bug: bei vielen Spuren und/oder kleinen Monitoren kann es passieren, dass die automagische Berechnung der Trackhöhen in einer Endlosschleife landet. Daher bis zur Beta 4 besser dieses Feature abschalten in den Ultraschall-Settings
+- Bug: StudioLink-Spuren werden auf dem PC nicht verschieden eingefärbt
 - Noch kein Installer sondern manuelle Installation, siehe unten
 - Die Tutuorial Screens sind überarbeitet, aber noch nicht angepasst
 - Nach erfolgreichem Taggen von MP3s erscheint eine leere Meldung, das Tagging sollte aber funktionieren
