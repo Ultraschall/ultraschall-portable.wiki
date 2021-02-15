@@ -29,6 +29,7 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
 
 ### 3. StudioLink aktualisieren
 - von der Seite https://doku.studio-link.de/plugin/installation-plugin-neu.html die passende Version (normal oder ARM für M1) und entsprechend der Anleitung auf der Seite nach ~/Library/Audio/Plug-Ins/Components kopieren - die dort befindliche Datei überschreiben.
+- Ebenso verfahren für StudioLink OnAir: https://doku.studio-link.de/plugin/installation-plugin-onair.html
 
 ### 4. Ultraschall starten
 - ab MacOS Catalina sind sehr restriktive Sicherheitseinstellungen aktiv. Das führt dazu, dass unserer (noch) nicht signierten Beta erst mal nicht vertraut wird. Das lässt sich aber beheben, indem ihr
