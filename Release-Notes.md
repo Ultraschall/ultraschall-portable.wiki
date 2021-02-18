@@ -11,7 +11,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Bugfix: Farben von StudioLink Spuren werden auch unter Windows korrekt gesetzt
 - Settings: für den Rendering-Buffer wird der Wert 4096 gesetzt, was insbesondere auf Apple Silicon Macs die Rendergeschwindigkeit deutlich anhebt
 - Export: neues Modul zurMessung und Tuning der Lautheit des Podcasts in LUFS als Effekt auf dem Master-Kanal
-- Anzeige der integrated LUFS im Dashboard (anstatt des Datums)
+- Anzeige der integrated LUFS im Dashboard (anstatt des Datums) mit Einfärbung entsprechend des eingestellten Targets im Mastereffekt
 
 
 ## 5 Beta 3 - 2021-02-01
