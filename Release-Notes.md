@@ -3,6 +3,7 @@
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 ## 5 Beta 4 - 2021-02-xx
 - REAPER Version 6.23 wird unterstützt
+- Update der Ultraschall API auf Version 4.2.003
 - Export: die Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet
 - Editing: `Backspace` löst nun einen Ripple-Cut aus, wenn eine Zeitselektion vorliegt. `Del` löscht die Inhalte aus deiner Zeitselektion.
 - Editing: `opt`+`command`+`x` macht einen Ripple-Cut mit nachgelagertem Preview des Schnittes.
@@ -11,7 +12,8 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Bugfix: Farben von StudioLink Spuren werden auch unter Windows korrekt gesetzt
 - Settings: für den Rendering-Buffer wird der Wert 4096 gesetzt, was insbesondere auf Apple Silicon Macs die Rendergeschwindigkeit deutlich anhebt
 - Export: neues Modul zurMessung und Tuning der Lautheit des Podcasts in LUFS als Effekt auf dem Master-Kanal
-- Anzeige der integrated LUFS im Dashboard (anstatt des Datums) mit Einfärbung entsprechend des eingestellten Targets im Mastereffekt
+- Anzeige der integrated LUFS im Dashboard (anstatt des Datums) mit Einfärbung entsprechend des eingestellten Targets im Mastereffekt. Ein Klick auf den Eintrag zeigt das LUFS-Meter an bzw. fügt den Effekt auf dem Master hinzu, wenn noch keiner drauf ist (erst mal inaktiv)
+- Prepare all tracks for editing... kümmert sich nicht mehr um Dynamics- oder Limiter-Effekte auf dem Master Kanal, sondern nur noch um den neuen LUFS-Effekt. 
 
 
 ## 5 Beta 3 - 2021-02-01
