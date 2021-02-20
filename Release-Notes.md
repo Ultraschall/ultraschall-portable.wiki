@@ -6,7 +6,8 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Update der Ultraschall API auf Version 4.2.003
 - Export: die Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet
 - Editing: `Backspace` löst nun einen Ripple-Cut aus, wenn eine Zeitselektion vorliegt. `Del` löscht die Inhalte aus deiner Zeitselektion.
-- Editing: `opt`+`command`+`x` macht einen Ripple-Cut mit nachgelagertem Preview des Schnittes.
+- Editing: `alt`+`cmd`+`x` macht einen Ripple-Cut mit nachgelagertem Preview des Schnittes.
+- Transport: `alt`+`cmd`+`left` und `alt`+`cmd`+`right` springen zur nächsten Itemkante (bei ausgewählten racks nur auf ebendiesen), springen um den in den US-Settings angegebenen Wert des Previews zurück und spielen den Schnitt ab. Perfekt zum schnellen Kontrollieren aller Schnitte in einem Projekt.
 - Marker: Wenn mit `shift`+`m` Kapitelmarken mit Namen eingefügt werden, hat man deutlich mehr Platz den Namen zu editieren.
 - Bugfix: Auch die Anzeige von Envelope-Spuren führt nun wieder zu einer Neuberechnung der Track-Höhen.
 - Bugfix: Die Berechnung von Spurhöhen landet nun bei vielen Spuren und/oder kleinen Monitoren nicht mehr in einer Endlosschleife
