@@ -11,9 +11,9 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Bugfix: Die Berechnung von Spurhöhen landet nun bei vielen Spuren und/oder kleinen Monitoren nicht mehr in einer Endlosschleife
 - Bugfix: Farben von StudioLink Spuren werden auch unter Windows korrekt gesetzt
 - Settings: für den Rendering-Buffer wird der Wert 4096 gesetzt, was insbesondere auf Apple Silicon Macs die Rendergeschwindigkeit deutlich anhebt
-- Export: neues Modul zurMessung und Tuning der Lautheit des Podcasts in LUFS als Effekt auf dem Master-Kanal
-- Anzeige der integrated LUFS im Dashboard (anstatt des Datums) mit Einfärbung entsprechend des eingestellten Targets im Mastereffekt. Ein Klick auf den Eintrag zeigt das LUFS-Meter an bzw. fügt den Effekt auf dem Master hinzu, wenn noch keiner drauf ist (erst mal inaktiv)
-- Prepare all tracks for editing... kümmert sich nicht mehr um Dynamics- oder Limiter-Effekte auf dem Master Kanal, sondern nur noch um den neuen LUFS-Effekt. 
+- Export: neues Modul zur Messung und Tuning der Lautheit des Podcasts in LUFS als Effekt auf dem Master-Kanal
+  - Anzeige der integrated LUFS im Dashboard (anstatt des Datums) mit Einfärbung entsprechend des eingestellten Targets im Mastereffekt. Ein Klick auf den Eintrag zeigt das LUFS-Meter an bzw. fügt den Effekt auf dem Master hinzu, wenn noch keiner drauf ist (erst mal inaktiv)
+  - Prepare all tracks for editing... kümmert sich nicht mehr um Dynamics- oder Limiter-Effekte auf dem Master Kanal, sondern nur noch um den neuen LUFS-Effekt. 
 
 
 ## 5 Beta 3 - 2021-02-01
