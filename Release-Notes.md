@@ -28,7 +28,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Prepare all tracks for editing... legt nun keine doppelten Einträge mehr für Limiter und Dynamics an
 - Richtige Version des Ultraschall-Plugins für M1 Macs
 - Blätteranzeige im Tutorial optimiert
-- Aktuelle Versionen von StudioLink
+- Aktuelle Versionen von StudioLink und StudioLink OnAir
 
 ## 5 Beta 2 - 2021-01-21
 - Unterstützt REAPER 6.20
