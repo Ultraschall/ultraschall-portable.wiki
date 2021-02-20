@@ -7,6 +7,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Export: die Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet
 - Editing: `Backspace` löst nun einen Ripple-Cut aus, wenn eine Zeitselektion vorliegt. `Del` löscht die Inhalte aus deiner Zeitselektion.
 - Editing: `opt`+`command`+`x` macht einen Ripple-Cut mit nachgelagertem Preview des Schnittes.
+- Marker: Wenn mit `shift`+`m` Kapitelmarken mit Namen eingefügt werden, hat man deutlich mehr Platz den Namen zu editieren.
 - Bugfix: Auch die Anzeige von Envelope-Spuren führt nun wieder zu einer Neuberechnung der Track-Höhen.
 - Bugfix: Die Berechnung von Spurhöhen landet nun bei vielen Spuren und/oder kleinen Monitoren nicht mehr in einer Endlosschleife
 - Bugfix: Farben von StudioLink Spuren werden auch unter Windows korrekt gesetzt
