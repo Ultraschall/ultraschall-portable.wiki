@@ -17,7 +17,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
   - Prepare all tracks for editing... kümmert sich nicht mehr um Dynamics- oder Limiter-Effekte auf dem Master Kanal, sondern nur noch um den neuen LUFS-Effekt.
 - Export Assistant: wenn noch Edit-Marker im Projekt sind, wird dies mit einer gelben Warnlampe bei den Markern quittiert. Um das klarer zu machen, wird nun die Anzahl an Edit-Markern mit angegeben.
 - Render Dialog: Presets überarbeitet. 
-  - Auphonic Multichannel erhält das Namensschema $project-$tracknumber-$track, MP3 und M4A $project. 
+  - Auphonic Multichannel erhält das Namensschema `$project-$tracknumber-$track`, MP3 und M4A `$project`. 
   - Mono-Tracks werden immer als Mono gerendert. 
   - Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet.
 
