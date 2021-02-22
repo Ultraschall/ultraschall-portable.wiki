@@ -6,6 +6,7 @@
 * Track templates
   * 
 * Project templates
+* Pfeile in Slidshow
 ## Shortcuts
 shift + , Settings  
 (#) toggle Mouse Selection  
