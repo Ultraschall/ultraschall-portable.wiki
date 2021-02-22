@@ -4,7 +4,6 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 5 Beta 4 - 2021-02-22
 - REAPER Version 6.23 wird unterstützt
 - Update der Ultraschall API auf Version 4.2.003
-- Export: die Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet
 - Editing: `Backspace` löst nun einen Ripple-Cut aus, wenn eine Zeitselektion vorliegt. `Del` löscht die Inhalte aus deiner Zeitselektion.
 - Editing: `alt`+`cmd`+`x` macht einen Ripple-Cut mit nachgelagertem Preview des Schnittes.
 - Transport: `alt`+`cmd`+`left` und `alt`+`cmd`+`right` springen zur nächsten Itemkante (bei ausgewählten Tracks nur auf ebendiesen), springen um den in den US-Settings angegebenen Wert des Previews zurück und spielen den Schnitt ab. Perfekt zum schnellen Kontrollieren aller Schnitte in einem Projekt.
@@ -17,7 +16,10 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
   - Anzeige der integrated LUFS im Dashboard (anstatt des Datums) mit Einfärbung entsprechend des eingestellten Targets im Mastereffekt. Ein Klick auf den Eintrag zeigt das LUFS-Meter an bzw. fügt den Effekt auf dem Master hinzu, wenn noch keiner drauf ist (erst mal inaktiv)
   - Prepare all tracks for editing... kümmert sich nicht mehr um Dynamics- oder Limiter-Effekte auf dem Master Kanal, sondern nur noch um den neuen LUFS-Effekt.
 - Export Assistant: wenn noch Edit-Marker im Projekt sind, wird dies mit einer gelben Warnlampe bei den Markern quittiert. Um das klarer zu machen, wird nun die Anzahl an Edit-Markern mit angegeben.
-
+- Render Dialog: Presets überarbeitet. 
+  - Auphonic Multichannel erhält das Namensschema $project-$tracknumber-$track, MP3 und M4A $project. 
+  - Mono-Tracks werden immer als Mono gerendert. 
+  - Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet.
 
 ## 5 Beta 3 - 2021-02-01
 - REAPER Version 6.21 wird unterstützt
