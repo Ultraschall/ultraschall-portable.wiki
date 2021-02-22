@@ -1,7 +1,7 @@
 # Release Notes
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
-## 5 Beta 4 - 2021-02-xx
+## 5 Beta 4 - 2021-02-22
 - REAPER Version 6.23 wird unterstützt
 - Update der Ultraschall API auf Version 4.2.003
 - Export: die Option `SilentlyIncrementFilename` ist nun standardmäßig ausgeschaltet
