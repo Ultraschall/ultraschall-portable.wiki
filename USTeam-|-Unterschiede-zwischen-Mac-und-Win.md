@@ -4,7 +4,7 @@
     * _in Projektvorgaben standardmäßig Mac-Plugins hinterlegt_
 
 * Track templates
-  * 
+  * Farbe abschalten nicht vergessen
 * Project templates
 * Pfeile in Slidshow
 ## Shortcuts
