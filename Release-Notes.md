@@ -1,6 +1,12 @@
 # Release Notes
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
+## 5 Beta 5 - 2021-02-xx
+- Die Automagische Spurhöhenberechnung ist robuster bei hohen Auflösungen, alle Tracks sollten jetzt (bis zu ihrer Minimalhöhe) immer zu sehen sein
+- Tracks werden jetzt auch neu eingefärbt, wenn sie mit Cut&Paste angelegt werden von bestehenden
+- Performance von Höhenanpassung und Einfärbung erhöht
+
+
 ## 5 Beta 4 - 2021-02-22
 - REAPER Version 6.23 wird unterstützt
 - Update der Ultraschall API auf Version 4.2.003
