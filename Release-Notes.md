@@ -12,6 +12,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Zur besseren Verständlichkeit wurde "local Monitoring" in "Direct Monitoring" umbenannt
 - Effekte: in einem neuen Ordner "Best of Breed" werden einige herausragende, freie Effekte angeboten: ReEQ (Equalizer der an Fabfilter angelehnt ist), Smooth Limiter (Limiter der sehr anschaulich den Grad des Eingreifens visualisiert), Spectrum Matcher (EQ mit Lernfunktion, um den Klang von Mikros aneinander anzupassen), TriLeveler2 (Alternative zu unserem Dynamics 2 Effekt), ReaXcomp (Grafischer Multiband-Kompressor der Spitzenklasse)
 - "Split Items at time selection" `shift`+`s` deselektiert nun die Zeitauswahl nach dem Schnitt, das führt zu mehr Klarheit was als ausgewählt ist
+- Der Edit-Cursor zeigt nun mit einer Klammer an, wohin ein Item eingefügt würde aus der Zwischenablage (zuletzt selektierter Track)
 
 
 ## 5 Beta 4 - 2021-02-22
