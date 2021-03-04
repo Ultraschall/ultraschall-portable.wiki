@@ -7,6 +7,8 @@
   * Farbe abschalten nicht vergessen
 * Project templates
 * Pfeile in Slidshow
+* Effekt-Folder Best of Breed - ReaxComp
+
 ## Shortcuts
 shift + , Settings  
 (#) toggle Mouse Selection  
