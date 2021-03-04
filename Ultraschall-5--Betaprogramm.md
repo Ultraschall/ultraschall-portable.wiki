@@ -1,12 +1,9 @@
-# Ultraschall 5 Beta 4
-22.2.2021
+# Ultraschall 5 Beta 5
+4.3.2021
 
 ## Bekannte Einschränkungen
-- Bug: bei vielen Spuren und/oder kleinen Monitoren kann es passieren, dass die automagische Berechnung der Trackhöhen in einer Endlosschleife landet. Daher bis zur Beta 4 besser dieses Feature abschalten in den Ultraschall-Settings
-- Bug: StudioLink-Spuren werden auf dem PC nicht verschieden eingefärbt
 - Noch kein Installer sondern manuelle Installation, siehe unten
 - Die Tutuorial Screens sind überarbeitet, aber noch nicht angepasst
-- Nach erfolgreichem Taggen von MP3s erscheint eine leere Meldung, das Tagging sollte aber funktionieren
 - Texte im Soundcheck sind noch nicht final
 - Ansonsten würde ich es als produktionsreif bezeichnen
 - Grundsätzlich läuft Ultraschall 5 auf Multimonitor-Setups, es kann aber zu sonderbaren Effekten beim Verschieben von Fenstern zwischen Monitoren kommen (wie bei allen bisherigen Versionen auch).
@@ -18,12 +15,12 @@ Die Installation erfolgt noch nicht über den Installer, sondern über das Entpa
 
 Folgende Schritte sind unbedingt achtsam umzusetzen:
 
-### 1. Ultraschall 5 Beta 4 laden
-https://files.rstockm.de/index.php/s/W65EPrAoN4EWZMb
+### 1. Ultraschall 5 Beta 5 laden
+https://files.rstockm.de/index.php/s/qpRSCqPEGbTRfHZ
 laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht funktionieren sollte, verschiedene Browser probieren.
 
 ### 2. REAPER laden - Für M1 oder Intel
-- Das aktuelle REAPER 6.23 laden: https://www.reaper.fm/download.php
+- Das aktuelle REAPER 6.24 laden: https://www.reaper.fm/download.php
 - Jeweils die passende Version: macOS ARM64 Beta für M1 Macs, die 10.15+ für alle Intel Macs.
 - das .dmg öffnen und die REAPER.app in das entpackte Verzeichnis aus 1. legen, ebenso die eigene Lizenzdatei (`reaper-license.rk` so vorhanden).
 
@@ -37,7 +34,7 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
   - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings (Bereich `Sicherheit`, Reiter `Allgemein`, dann erscheinen die Komponenten jeweils unten) erlaubt/freigebt.
   - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x).
 
-## Installation Windows 10
+## Installation Windows 10 (noch Beta 4)
 - die Standalone-Release hier laden und in einem Ordner mit ausreichenden Rechnen entpacken:
   - https://files.rstockm.de/index.php/s/5yGT4yHM3AJL4z6
 - Fertig - einfach aus dem entpackten Ordner die REAPER.EXE starten.
