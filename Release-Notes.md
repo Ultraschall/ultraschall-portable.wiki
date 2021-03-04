@@ -7,7 +7,8 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Die Automagische Spurhöhenberechnung ist robuster bei hohen Auflösungen, alle Tracks sollten jetzt (bis zu ihrer Minimalhöhe) immer zu sehen sein
 - Tracks werden jetzt auch neu eingefärbt, wenn sie mit Cut&Paste angelegt werden von bestehenden
 - Performance von Höhenanpassung und Einfärbung erhöht
-- Workflows: Zu verschiedenen, nicht selbsterklärenden, schrittweisen Abläufen gibt es im Podcast-Menü einen neuen Abschnitt "Workflows" der als Erinnerungsstütze dienen kann. Derzeit eingestellt: die neue Mastering-Pipeline sowie der Umgang mit Double-Endern.
+- Workflows: Zu verschiedenen, nicht selbsterklärenden, schrittweisen Abläufen gibt es im Podcast-Menü einen neuen Abschnitt "Workflows" der als Erinnerungsstütze dienen kann. Derzeit eingestellt: die neue Ultraschall AMP - Automated Mixing Pipeline, sowie der Umgang mit Double-Endern.
+- Neue Aktion, um die benötigten Effekte für Ultraschall AMP auf ausgewählten Spuren zu setzen und/oder zu aktiviren (im Menü-Zweig Workflows)
 
 
 ## 5 Beta 4 - 2021-02-22
