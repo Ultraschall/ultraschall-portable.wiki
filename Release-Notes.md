@@ -9,6 +9,8 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Performance von Höhenanpassung und Einfärbung erhöht
 - Workflows: Zu verschiedenen, nicht selbsterklärenden, schrittweisen Abläufen gibt es im Podcast-Menü einen neuen Abschnitt "Workflows" der als Erinnerungsstütze dienen kann. Derzeit eingestellt: die neue Ultraschall AMP - Automated Mixing Pipeline, sowie der Umgang mit Double-Endern.
 - Neue Aktion, um die benötigten Effekte für Ultraschall AMP auf ausgewählten Spuren zu setzen und/oder zu aktiviren (im Menü-Zweig Workflows)
+- Zur besseren Verständlichkeit wurde "local Monitoring" in "Direct Monitoring" umbenannt
+- Effekte: in einem neuen Ordner "Best of Breed" werden einige herausragende, freie Effekte angeboten: ReEQ (Equalizer der an Fabfilter angelehnt ist), Smooth Limiter (Limiter der sehr anschaulich den Grad des Eingreifens visualisiert), Spectrum Matcher (EQ mit Lernfunktion, um den Klang von Mikros aneinander anzupassen), TriLeveler2 (Alternative zu unserem Dynamics 2 Effekt), ReaXcomp (Grafischer Multiband-Kompressor der Spitzenklasse)
 
 
 ## 5 Beta 4 - 2021-02-22
