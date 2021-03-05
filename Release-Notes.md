@@ -4,6 +4,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 5 RC1 - 2021-03-xx
 - Der Shortcut `shift`+`z` zoomt den Arrangeview auf eine Zeitauswahl oder auf selektierte Items. Die Auswahl wird dann aufgehoben. Bei nochmaligem Drücken wird auf die ursprüngliche Zoomstufe zurück gesprungen.
+- Der Shortcut `alt`+`z` löst die automatische Spurhöhenanpassung manuell aus, sofern diese in den Settings aktiviert ist.
 
 ## 5 Beta 5 - 2021-03-04
 - REAPER Version 6.24 wird unterstützt
