@@ -20,7 +20,7 @@ https://files.rstockm.de/index.php/s/qpRSCqPEGbTRfHZ
 laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht funktionieren sollte, verschiedene Browser probieren.
 
 ### 2. REAPER laden - Für M1 oder Intel
-- Das aktuelle REAPER 6.24 laden: https://www.reaper.fm/download.php
+- Das aktuelle REAPER 6.25 laden: https://www.reaper.fm/download.php
 - Jeweils die passende Version: macOS ARM64 Beta für M1 Macs, die 10.15+ für alle Intel Macs.
 - das .dmg öffnen und die REAPER.app in das entpackte Verzeichnis aus 1. legen, ebenso die eigene Lizenzdatei (`reaper-license.rk` so vorhanden).
 
