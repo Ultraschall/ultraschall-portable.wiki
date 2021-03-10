@@ -6,7 +6,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Der Shortcut `shift`+`z` zoomt den Arrangeview auf eine Zeitauswahl oder auf selektierte Items. Die Auswahl wird dann aufgehoben. Bei nochmaligem Drücken wird auf die ursprüngliche Zoomstufe zurück gesprungen.
 - Der Shortcut `alt`+`z` löst die automatische Spurhöhenanpassung manuell aus, sofern diese in den Settings aktiviert ist.
 - MacOS: deutlich flüssigeres Scroll- und Zoomverhalten der Timeline
-- Ultraschall AMP: der Limiter-Effekt für den Masterkanal wurde durch einen deutlich leistungsstärkeren ersetzt, der sich auch von extremen Korrekturen nicht aus der Ruhe bringen lässt
+- Ultraschall AMP: der Limiter-Effekt für den Masterkanal wurde durch einen deutlich leistungsstärkeren ersetzt, der sich auch von extremen Korrekturen nicht aus der Ruhe bringen lässt. Keine Verzerrung oder Knacksen irgendwo, pures Audio-Gold (von 9 Kandidaten auserwählt)
 - Weitere Optimierung von Ultraschall AMP durch weniger aggressiven Limiter auf den Ultraschall Dynamics 2 Effekten der Einzelspuren
 - LU-Meter auf 30Hz verdoppelt für flüssigere Animationen
 - Bei der Projektvorlage `StudioLink` wird die Reihenfolge von lokaler Spur und StudioLink Spur umgedreht (letztere jetzt unten)
