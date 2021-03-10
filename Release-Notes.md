@@ -2,7 +2,7 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
-## 5 RC1 - 2021-03-11
+## 5 Beta 6 - 2021-03-11
 - Der Shortcut `shift`+`z` zoomt den Arrangeview auf eine Zeitauswahl oder auf selektierte Items. Die Auswahl wird dann aufgehoben. Bei nochmaligem Drücken wird auf die ursprüngliche Zoomstufe zurück gesprungen.
 - Der Shortcut `alt`+`z` löst die automatische Spurhöhenanpassung manuell aus, sofern diese in den Settings aktiviert ist.
 - MacOS: deutlich flüssigeres Scroll- und Zoomverhalten der Timeline
