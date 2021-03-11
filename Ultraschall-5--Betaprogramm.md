@@ -33,6 +33,8 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
   - Beim ersten Mal die reaper.app mit der _rechten_ Maustaste anwählt und "öffnen/open" auswählt
   - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings (Bereich `Sicherheit`, Reiter `Allgemein`, dann erscheinen die Komponenten jeweils unten) erlaubt/freigebt.
   - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x).
+- Sonderfall M1: hier hat man häufig den Fall, dass bei der ersten Aufnahme _nicht_ von Big Sur nach einer Freigabe des Mikros für REAPER gefragt wird. Das führt dazu, dass alles richtig eingestellt ist, aber dennoch kein Ton in Ultraschall ankommt. Die Lösung dafür geht derzeit so:
+> Install non-arm version of Reaper. Start it, add track, start recording. Mac will ask for mic permission, choose yes. Then install latest beta arm-reaper and check that in Applications > Reaper.app name is same as it is in System settings > Privacy > Microphone > [Reaper64.app]
 
 ## Installation Windows 10
 - die Standalone-Release hier laden und in einem Ordner mit ausreichenden Rechten entpacken:
