@@ -11,6 +11,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - LU-Meter auf 30Hz verdoppelt für flüssigere Animationen
 - Bei der Projektvorlage `StudioLink` wird die Reihenfolge von lokaler Spur und StudioLink Spur umgedreht (letztere jetzt unten)
 - Neue Projektvorlage `StudioLink und Soundboard`
+- Prepare all tracks for editing: Wenn noch Tracks im Projekt sind mit aktivem StudioLink Plugin wird darauf hingewiesen, unbedingt als erstes im Webbrowser Interface die Verbindungen zu beenden um Abstürzen vorzubeugen
 
 
 ## 5 Beta 5 - 2021-03-04
