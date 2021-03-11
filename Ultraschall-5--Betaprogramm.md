@@ -1,5 +1,5 @@
-# Ultraschall 5 Beta 5
-4.3.2021
+# Ultraschall 5 Beta 6
+11.3.2021
 
 ## Bekannte Einschränkungen
 - Noch kein Installer sondern manuelle Installation, siehe unten
@@ -16,7 +16,7 @@ Die Installation erfolgt noch nicht über den Installer, sondern über das Entpa
 Folgende Schritte sind unbedingt achtsam umzusetzen:
 
 ### 1. Ultraschall 5 Beta 5 laden
-https://files.rstockm.de/index.php/s/qpRSCqPEGbTRfHZ
+https://files.rstockm.de/index.php/s/eM3yZZMNANaGidt
 laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht funktionieren sollte, verschiedene Browser probieren.
 
 ### 2. REAPER laden - Für M1 oder Intel
@@ -34,7 +34,7 @@ laden und irgendwo mit ausreichend Rechten entpacken. Falls der Download nicht f
   - Dann bei Warnungen Fehlermeldungen die weiteren komponenten Plugin, SWS, JS jeweils in den Sicherheitseinstellungen der MacOS Settings (Bereich `Sicherheit`, Reiter `Allgemein`, dann erscheinen die Komponenten jeweils unten) erlaubt/freigebt.
   - REAPER dafür so oft neu starten und die jeweiligen Rechte in den Settings erteilen, bis es ohne Warnung/Fehler startet (vermutlich 3x).
 
-## Installation Windows 10
+## Installation Windows 10 (noch Beta 5)
 - die Standalone-Release hier laden und in einem Ordner mit ausreichenden Rechten entpacken:
   - https://files.rstockm.de/index.php/s/SX3aN6TYLcbr3Yw
 - Fertig - einfach aus dem entpackten Ordner die REAPER.EXE starten.
