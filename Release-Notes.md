@@ -2,6 +2,10 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
+## 5 RC1 - 2021-03-1x
+- Für die Neuberechnung von temporären Audiofiles durch Glue, Freeze etc. wird nun WavPack 32Bit Float eingesetzt, um Headroom für die AMP-Effektkette auch nach Editing zu haben. 
+- Nach all den Jahren: endlich konsistente magnetische Snap-Settings für alle Itemkanten, Marker, Regionen.
+
 ## 5 Beta 6 - 2021-03-11
 - Der Shortcut `shift`+`z` zoomt den Arrangeview auf eine Zeitauswahl oder auf selektierte Items. Die Auswahl wird dann aufgehoben. Bei nochmaligem Drücken wird auf die ursprüngliche Zoomstufe zurück gesprungen.
 - Der Shortcut `alt`+`z` löst die automatische Spurhöhenanpassung manuell aus, sofern diese in den Settings aktiviert ist.
