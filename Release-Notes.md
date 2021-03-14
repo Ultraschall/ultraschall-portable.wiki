@@ -3,7 +3,7 @@
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
 ## 5 RC1 - 2021-03-1x
-- Für die Neuberechnung von temporären Audiofiles durch Glue, Freeze etc. wird nun WavPack 32Bit Float eingesetzt, um Headroom für die AMP-Effektkette auch nach Editing zu haben. 
+- Für die Neuberechnung von temporären Audiofiles durch Glue, Freeze etc. wird nun WavPack 32Bit Float eingesetzt, um verzerrungsfreien Headroom für die AMP-Effektkette auch nach Editing zu haben. 
 - Nach all den Jahren: endlich konsistente magnetische Snap-Settings für alle Itemkanten, Marker, Regionen.
 
 ## 5 Beta 6 - 2021-03-11
