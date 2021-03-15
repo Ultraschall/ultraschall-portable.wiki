@@ -5,6 +5,11 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 ## 5 RC1 - 2021-03-1x
 - Für die Neuberechnung von temporären Audiofiles durch Glue, Freeze etc. wird nun WavPack 32Bit Float eingesetzt, um verzerrungsfreien Headroom für die AMP-Effektkette auch nach Editing zu haben. 
 - Nach all den Jahren: endlich konsistente magnetische Snap-Settings für alle Itemkanten, Marker, Regionen.
+- Vereinfachte Schnittfunktionen mit Mausklick:
+  - `shift`+`cmd`+Linksklick auf Item: Kürze Item unter Mousecursor am Ende
+  - `shift`+`alt`+Linksklick auf Item: Kürze Item unter Mousecursor am Anfang
+  - `cmd`+ Doppelklick: Normalisiere selektierte Items auf -23 LUFS
+  - `cmd`+`alt`+ Doppelklick: setze alle Normalisierungen wieder zurück
 
 ## 5 Beta 6 - 2021-03-11
 - Der Shortcut `shift`+`z` zoomt den Arrangeview auf eine Zeitauswahl oder auf selektierte Items. Die Auswahl wird dann aufgehoben. Bei nochmaligem Drücken wird auf die ursprüngliche Zoomstufe zurück gesprungen.
