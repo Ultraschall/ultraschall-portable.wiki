@@ -1,6 +1,9 @@
 # Release Notes
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
+## 5 Final - 2021-03-1x
+- Pattern für Speichernamen des MP3 Presets korrigiert
+
 
 ## 5 RC1 - 2021-03-1x
 - Für die Neuberechnung von temporären Audiofiles durch Glue, Freeze etc. wird nun WavPack 32Bit Float eingesetzt, um verzerrungsfreien Headroom für die AMP-Effektkette auch nach Editing zu haben. 
