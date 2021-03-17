@@ -6,7 +6,6 @@
 * Track templates
   * Farbe abschalten nicht vergessen
 * Project templates
-* Pfeile in Slidshow
 * Effekt-Folder Best of Breed - ReaxComp
 
 ## Shortcuts
