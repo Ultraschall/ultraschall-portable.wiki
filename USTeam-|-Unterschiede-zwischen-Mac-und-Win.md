@@ -20,12 +20,12 @@ https://github.com/Ultraschall/ultraschall-portable/tree/master/osFiles/Win
 
 Die Ordner 
 - `TrackTemplates` samt Inhalt
-- ProjectTemplates samt Inhalt
+- `ProjectTemplates` samt Inhalt
 
 ersetzen die Ordner im Wurzelverzeichnis.
 
 Die Datei
 
-- reaper-kb.ini
+- `reaper-kb.ini`
 
 ersetzt die Datei im Wurzelverzeichnis
