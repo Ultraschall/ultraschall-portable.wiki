@@ -173,6 +173,9 @@ _Je nach Tastaturfokus konnte es sein, dass Tastaturshortcuts nicht reagiert hab
 - **Übersicht sämtlicher Shortcuts**  
 _Im neuen Menüpunkt "Help and Documentation" im Podcast-Menü ist eine automatisch generierte, durchsortierte Liste sämtlicher (!) aktiver Shortcuts und Maus-Modifier zu finden_
 
+- **Aktualisierte Tastaturschablone**  
+_alle relevanten Shortcuts sind wieder auf unserem praktischen PDF zu finden: [http://url.ultraschall-podcast.de/keymap5](http://url.ultraschall-podcast.de/keymap5)_
+
 - **Aktuelles Projekttab schließen**  
 _ist auf dem Mac nun mit `cmd`+`w` möglich._
 
