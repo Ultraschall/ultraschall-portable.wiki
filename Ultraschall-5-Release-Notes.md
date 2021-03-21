@@ -11,6 +11,13 @@ Ultraschall 5 ist bis in die Haarspitzen optimiert für die M1 Prozessoren von A
 - API: **Update der Ultraschall API auf Version 4.2.003**  
 mit 1.385 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können.
 
+&nbsp;
+## Installer
+- **1Klick Installer**  
+_Der bisherige Schritt, die Theme-Datei in ein geöffnetes REAPER-Fenster fallen zu lassen, entfällt._
+
+- **Sicherung von Profilen**  
+_Während des Setups werden die alten Einstellungen gesichert - es ist damit grundsätzlich möglich, den Zustand einer vorherigen Installation wiederherzustellen oder auch nachträglich etwa Projektvorlagen zu kopieren. Unter MacOS sind sie in `~/Library/Application Support/Ultraschall/Backups` und unter Windows unter `%APPDATA%\Roaming\Ultraschall\Backups`_
 
 &nbsp;
 ## Theme
@@ -265,14 +272,6 @@ _Die Ultraschall-Settings werden nun in drei Tabs organisiert: `General`, `Sound
 
 - **Slider mit Werten**  
 _Die Schieberegler in den Ultraschall Settings zeigen nun sinnvolle Werte - etwa Sekunden - an._
-
-&nbsp;
-## Installer
-
-- **Windows-Installer**  
-_Statt eines Links auf das Ultraschall Theme wird jetzt während der Installation das Theme selber auf den Desktop kopiert._
-- **MacOS-Installer**  
-_Der bisherige Schritt, die Theme-Datei in ein geöffnetes REAPER-Fenster fallen zu lassen, entfällt._
 
 &nbsp;
 ## Interfaces
