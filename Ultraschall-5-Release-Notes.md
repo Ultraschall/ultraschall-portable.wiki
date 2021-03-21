@@ -24,7 +24,7 @@ _Der Dark Mode von MacOS wird nun unterstützt. Dies muss in den REAPER Settings
 - Buttons: **Bereinigung der Buttons in der Export-Leiste**  
 _Der oberste Button startet nun das Marker Dashboard , der Listen-Button startet den Export-Assistent._
 
-- Buttons: **Konsistentz**  
+- Buttons: **Konsistenz**  
 _Gelbe Buttons sind nun den äußeren Kontrollflächen vorbehalten. Die FX-Buttons der Kanäle leuchten nun Blau. Aus den Mixer Control Panels (MCP) wurden die redundanten Solo- und Mute-Buttons entfernt._
 
 
