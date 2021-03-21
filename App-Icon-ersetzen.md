@@ -11,6 +11,6 @@ Um in MacOS (nicht: Windows) das Icon von REAPER durch das Ultraschall-Icon zu e
 - Drücke `cmd`+`v`
 
 # 3. Optional: Namen ändern
-- Benenne die REAPER64.app um in "Ultraschall 4.app"
+- Benenne die REAPER64.app um in "Ultraschall 5.app"
 
 
