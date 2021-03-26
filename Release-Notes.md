@@ -6,7 +6,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - Installer robuster in diversen Edge-Cases
 - Bugfix Ultraschall Dashboard wenn keine LUFS-Anzeige ausgewählt ist (Danke an @shiller79)
 - Typos im AMP-Workflow korrigiert
-- Shortcut `Insert empty item` auf `cmd`+`alt`+`shift`+t verschoben und nicht mehr global gesetzt um unerwünschte Effekte in der Timeline zu unterbinden beim Danebengreifen
+- Shortcut `Insert empty item` auf `cmd`+`alt`+`shift`+`t` verschoben und nicht mehr global gesetzt um unerwünschte Effekte in der Timeline zu unterbinden beim Danebengreifen
 
 ## 5 RC2 - 2021-03-17
 - Pattern für Speichernamen des MP3 Presets korrigiert
