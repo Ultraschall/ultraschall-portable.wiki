@@ -1,17 +1,17 @@
 # Release Notes
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
-## 5 RC2 - 2021-03-17
-- Pattern für Speichernamen des MP3 Presets korrigiert
-- Etwas robustere Anzeige der Soundboard GUI wenn dieses mit `tab` frisch angelegt wurde. Es besteht aber immer noch die Möglichkeit, dass das Laden der Soundboard-GUI mal länger dauert, obwohl der FX schon eingetragen ist - gegen diese Race Condition gibt es kein wirkliches Mittel. Müssen die Leute dann nochmal `tab` drücken oder den FX-Slot selber anwählen.
-- OS-spezifische Dateien für Installer angelegt (Projekt tempaltes, track Templates, reaper-kb.ini
 
 ## 5.0.2 - 2021-03-26
 - Installer robuster in diversen Edge-Cases
 - Bugfix Ultraschall Dashboard wenn keine LUFS-Anzeige ausgewählt ist (Danke an @shiller79)
 - Typos im AMP-Workflow korrigiert
 - Shortcut `Insert empty item` auf `cmd`+`alt`+`shift`+t verschoben und nicht mehr global gesetzt um unerwünschte Effekte in der Timeline zu unterbinden beim Danebengreifen
- 
+
+## 5 RC2 - 2021-03-17
+- Pattern für Speichernamen des MP3 Presets korrigiert
+- Etwas robustere Anzeige der Soundboard GUI wenn dieses mit `tab` frisch angelegt wurde. Es besteht aber immer noch die Möglichkeit, dass das Laden der Soundboard-GUI mal länger dauert, obwohl der FX schon eingetragen ist - gegen diese Race Condition gibt es kein wirkliches Mittel. Müssen die Leute dann nochmal `tab` drücken oder den FX-Slot selber anwählen.
+- OS-spezifische Dateien für Installer angelegt (Projekt tempaltes, track Templates, reaper-kb.ini
 
 ## 5 RC1 - 2021-03-1x
 - Für die Neuberechnung von temporären Audiofiles durch Glue, Freeze etc. wird nun WavPack 32Bit Float eingesetzt, um verzerrungsfreien Headroom für die AMP-Effektkette auch nach Editing zu haben. 
