@@ -4,10 +4,12 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 5.0.2 - 2021-03-26
 - Installer robuster in diversen Edge-Cases
-- Bugfix Ultraschall Dashboard wenn keine LUFS-Anzeige ausgewählt ist (Danke an @shiller79)
 - Typos im AMP-Workflow korrigiert
 - Shortcut `Insert empty item` auf `cmd`+`alt`+`shift`+`t` verschoben und nicht mehr global gesetzt um unerwünschte Effekte in der Timeline zu unterbinden beim Danebengreifen
-- Die Ausgabe bei Align Items gibt nun auch dann den richtigen Wert aus, wenn sich unter den beiden Spuren noch weitere befinden (Danke an @derphilipp)
+- Bugfix: Verhindert Ultraschall Dashboard Klick-Fehler wenn keine LUFS-Anzeige ausgewählt ist (Danke an @shiller79)
+- Bugfix: In seltenen Fällen konnte der Auto-Trackheight Mechanismus in einer Endlosschleife landen (Danke an @C_Bruegmann)
+- Bugfix: Die Ausgabe bei Align Items gibt nun auch dann den richtigen Wert aus, wenn sich unter den beiden Spuren noch weitere befinden (Danke an @derphilipp)
+
 
 ## 5 RC2 - 2021-03-17
 - Pattern für Speichernamen des MP3 Presets korrigiert
