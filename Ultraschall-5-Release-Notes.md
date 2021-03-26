@@ -23,7 +23,7 @@ _Während des Setups werden die alten Einstellungen gesichert - es ist damit gru
 ## Theme
 
 - Design: **Ultra Gray**  
-_Die Ultraschall-Fenster Settings, Soundcheck, Marker-Dashboard und Export-Assistent folgen nun einer einheitlichen Bedien- und Formensprache. Noch grauer als Space Gray: ULTRA GRAY! (danke an @twittlik). Gleichzeitig wurde der Ressourcenverbrauch aller Fenster auf 10% des bisherigen Wertes reduziert - die Lüfter eurer Laptops bleiben nun aus._
+_Die Ultraschall-Fenster Settings, Soundcheck, Marker-Dashboard und Export-Assistent folgen nun einer einheitlichen Bedien- und Formensprache. Noch grauer als Space Gray: ULTRA GRAY! (danke an [@twittlik](https://www.twitter.com/twittlik)). Gleichzeitig wurde der Ressourcenverbrauch aller Fenster auf 10% des bisherigen Wertes reduziert - die Lüfter eurer Laptops bleiben nun aus._
 
 - Theme: **Dark Mode für MacOS**  
 _Der Dark Mode von MacOS wird nun unterstützt. Dies muss in den REAPER Settings unter `General/Advanced UI` aktiviviert werden. Achtung: ein Mischbetrieb ist leider nicht möglich, bei einem Wechsel zum Light-Theme muss das Setting wieder deaktiviert werden._
