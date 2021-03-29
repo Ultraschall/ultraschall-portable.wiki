@@ -2,6 +2,9 @@
 
 Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren Ultraschall-Tutorial-Videos erklärt: [http://ultraschall.fm/tutorials/](http://ultraschall.fm/tutorials/)
 
+## 5.0.3 - 2021-03-xx
+- Edit: Funktion der `DEL` taste optimiert. Genauere Beschreibung kommt ins Sendegate
+
 ## 5.0.2 - 2021-03-26
 - Installer robuster in diversen Edge-Cases
 - Typos im AMP-Workflow korrigiert
