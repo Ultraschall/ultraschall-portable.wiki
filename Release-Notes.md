@@ -6,7 +6,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 - REAPER Version 6.26 wird unterstützt, dadurch wird hoffentlich auf MacOS Big Sur ARM-Rechnern der verwirrende Mikrofon-Rechtebug behoben
 - Editing: Funktion der <kbd>Del</kbd> Taste optimiert und mit <kbd>Backspace</kbd> abgeglichen. Die Funktionsweise beider Tasten sowie ihrer Modifier-Tasten im Überblick:
   - <kbd>Backspace</kbd>
-    - Ist eine Zeitauswahl gesetzt (Time Selection ist auch im Dashboard sichtbar), wird diese über alle Spuren gelöscht und die entstehende Lücke über alle Spuren durch anrücken der rechts liegenden Inhalte geschlossen (`Ripple Cut`). Auch Marker, Envelopes etc.  werden mit verschoben. Entspricht <kbd>cmd</kbd>+<kbd>x<(kbd>
+    - Ist eine Zeitauswahl gesetzt (Time Selection ist auch im Dashboard sichtbar), wird diese über alle Spuren gelöscht und die entstehende Lücke über alle Spuren durch anrücken der rechts liegenden Inhalte geschlossen (`Ripple Cut`). Auch Marker, Envelopes etc.  werden mit verschoben. Entspricht <kbd>cmd</kbd> + <kbd>x</kbd>
     - Ist eine Zeitauswahl gesetzt und gleichzeitig ein oder mehrere Items ausgewählt, setzt sich immer die Zeitauswahl durch
     - Sind ein oder mehrere Items ausgewählt, werden diese gelöscht und es entsteht an der ehemaligen Position der Items eine Lücke
     - Sind weder Items ausgewählt noch eine Zeitauswahl gesetzt, aber einer oder mehrere Tracks ausgewählt, werden diese gelöscht (nach Sicherheitsfrage)
