@@ -4,6 +4,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 5.0.3 - 2021-03-xx
 - Edit: Funktion der `DEL` taste optimiert. Genauere Beschreibung kommt ins Sendegate
+- Edge case im Playlist Feature des Soundbards korrigiert, danke an @tomtjes
 
 ## 5.0.2 - 2021-03-26
 - Installer robuster in diversen Edge-Cases
