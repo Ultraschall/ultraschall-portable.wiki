@@ -10,10 +10,10 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
     - Ist eine Zeitauswahl gesetzt und gleichzeitig ein oder mehrere Items ausgewählt, setzt sich immer die Zeitauswahl durch
     - Sind ein oder mehrere Items ausgewählt, werden diese gelöscht und es entsteht an der ehemaligen Position der Items eine Lücke
     - Sind weder Items ausgewählt noch eine Zeitauswahl gesetzt, aber einer oder mehrere Tracks ausgewählt, werden diese gelöscht (nach Sicherheitsfrage)
-  - <kbd>cmd</kbd>+<kbd>Backspace</kbd>
+  - <kbd>cmd</kbd> + <kbd>Backspace</kbd>
     - Eine eventuell gesetzte Zeitauswahl wird immer ignoriert, ebenso eine Trackauswahl
     - Sind ein oder mehrere Items ausgewählt, werden diese über ihre Länge hinweg über alle Spuren gelöscht und nachfolgende Elemente herangerückt (Ripple Cut)
-  - <kbd>opt</kbd>+<kbd>Backspace</kbd> sowie <kbd>Del</kbd> (diese Kombinationen sind mit den gleichen Funktionen belegt)
+  - <kbd>opt</kbd> + <kbd>Backspace</kbd> sowie <kbd>Del</kbd> (diese Kombinationen sind mit den gleichen Funktionen belegt)
     - Ist eine Zeitauswahl gesetzt, werden ausgewählte Items unter der Zeitauswahl entlang der Zeitauswahl zerschnitten und der Inhalt gelöscht. Die entstehende Lücke wird nicht aufgefüllt. Mit `Left-Drag`-Ziehen von Maus oder Trackpad kann eine Zeitauswahl über mehrere Spuren gezogen werden um über Spuren hinweg in einer einzigen Bewegung auch gleich die gewünschten Items mit zu selektieren
     - Ist eine Zeitauswahl gesetzt und gleichzeitig ein oder mehrere Items ausgewählt, setzt sich immer die Zeitauswahl durch
     - Sind ein oder mehrere Items ausgewählt, werden diese gelöscht und es entsteht an der ehemaligen Position der Items eine Lücke (entspricht hier dem Verhalten von <kbd>Backspace</kbd>)
