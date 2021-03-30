@@ -16,10 +16,10 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
   - <kbd>opt</kbd>+<kbd>Backspace</kbd> sowie <kbd>Del</kbd> (diese Kombinationen sind mit den gleichen Funktionen belegt)
     - Ist eine Zeitauswahl gesetzt, werden ausgewählte Items unter der Zeitauswahl entlang der Zeitauswahl zerschnitten und der Inhalt gelöscht. Die entstehende Lücke wird nicht aufgefüllt. Mit `Left-Drag`-Ziehen von Maus oder Trackpad kann eine Zeitauswahl über mehrere Spuren gezogen werden um über Spuren hinweg in einer einzigen Bewegung auch gleich die gewünschten Items mit zu selektieren
     - Ist eine Zeitauswahl gesetzt und gleichzeitig ein oder mehrere Items ausgewählt, setzt sich immer die Zeitauswahl durch
-    - Sind ein oder mehrere Items ausgewählt, werden diese gelöscht und es entsteht an der ehemaligen Position der Items eine Lücke (entspricht hier dem Verhalten von `Backspace`)
-    - Sind weder Items ausgewählt noch eine Zeitauswahl gesetzt, aber einer oder mehrere Tracks ausgewählt, werden diese gelöscht (nach Sicherheitsfrage, entspricht hier dem Verhalten von `Backspace`)
+    - Sind ein oder mehrere Items ausgewählt, werden diese gelöscht und es entsteht an der ehemaligen Position der Items eine Lücke (entspricht hier dem Verhalten von <kbd>Backspace</kbd>)
+    - Sind weder Items ausgewählt noch eine Zeitauswahl gesetzt, aber einer oder mehrere Tracks ausgewählt, werden diese gelöscht (nach Sicherheitsfrage, entspricht hier dem Verhalten von <kbd>Backspace</kbd>)
 - Edge case im Playlist Feature des Soundbards korrigiert, danke an @tomtjes
-- Soundboard: Das Ducking des Soundboards kann nun auch in der Phase des Editings aktiviert werden. Dies ermöglich es, Fehler die Live passiert sind auszugleichen oder das Ducking auch in gebauten Beiträgen einzusetzen. Die Funktion muss über die `Ultraschall-Settings` aktiviert werden und funktioniert nur zusammen mit dem `MagicRouting` im Preset `Schnitt`.
+- Soundboard: Das Ducking des Soundboards kann nun auch in der Phase des Editings aktiviert werden. Dies ermöglich es, Fehler die Live passiert sind auszugleichen oder das Ducking auch in gebauten Beiträgen einzusetzen. Die Funktion muss über die `Ultraschall-Settings` aktiviert werden und funktioniert nur zusammen mit dem `MagicRouting` im Preset <kbd>Schnitt</kbd>.
 
 ## 5.0.2 - 2021-03-26
 - Installer robuster in diversen Edge-Cases
