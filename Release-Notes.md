@@ -4,16 +4,16 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
 
 ## 5.0.3 - 2021-03-xx
 - REAPER Version 6.26 wird unterstützt, dadurch wird hoffentlich auf MacOS Big Sur ARM-Rechnern der verwirrende Mikrofon-Rechtebug behoben
-- Editing: Funktion der <kbd>Del</kbd> Taste optimiert und mit <kbd>Backspace</> abgeglichen. Die Funktionsweise beider Tasten sowie ihrer Modifier-Tasten im Überblick:
-  - `Backspace`
-    - Ist eine Zeitauswahl gesetzt (Time Selection ist auch im Dashboard sichtbar), wird diese über alle Spuren gelöscht und die entstehende Lücke über alle Spuren durch anrücken der rechts liegenden Inhalte geschlossen (Ripple Cut). Auch Marker, Envelopes etc.  werden mit verschoben. Entspricht `cmd`+`x`
+- Editing: Funktion der <kbd>Del</kbd> Taste optimiert und mit <kbd>Backspace</kbd> abgeglichen. Die Funktionsweise beider Tasten sowie ihrer Modifier-Tasten im Überblick:
+  - <kbd>Backspace</kbd>
+    - Ist eine Zeitauswahl gesetzt (Time Selection ist auch im Dashboard sichtbar), wird diese über alle Spuren gelöscht und die entstehende Lücke über alle Spuren durch anrücken der rechts liegenden Inhalte geschlossen (`Ripple Cut`). Auch Marker, Envelopes etc.  werden mit verschoben. Entspricht <kbd>cmd</kbd>+<kbd>x<(kbd>
     - Ist eine Zeitauswahl gesetzt und gleichzeitig ein oder mehrere Items ausgewählt, setzt sich immer die Zeitauswahl durch
     - Sind ein oder mehrere Items ausgewählt, werden diese gelöscht und es entsteht an der ehemaligen Position der Items eine Lücke
     - Sind weder Items ausgewählt noch eine Zeitauswahl gesetzt, aber einer oder mehrere Tracks ausgewählt, werden diese gelöscht (nach Sicherheitsfrage)
-  - `cmd`+`Backspace`
+  - <kbd>cmd</kbd>+<kbd>Backspace</kbd>
     - Eine eventuell gesetzte Zeitauswahl wird immer ignoriert, ebenso eine Trackauswahl
     - Sind ein oder mehrere Items ausgewählt, werden diese über ihre Länge hinweg über alle Spuren gelöscht und nachfolgende Elemente herangerückt (Ripple Cut)
-  - `opt`+`Backspace` sowie `Del` (diese Kombinationen sind mit den gleichen Funktionen belegt)
+  - <kbd>opt</kbd>+<kbd>Backspace</kbd> sowie <kbd>Del</kbd> (diese Kombinationen sind mit den gleichen Funktionen belegt)
     - Ist eine Zeitauswahl gesetzt, werden ausgewählte Items unter der Zeitauswahl entlang der Zeitauswahl zerschnitten und der Inhalt gelöscht. Die entstehende Lücke wird nicht aufgefüllt. Mit `Left-Drag`-Ziehen von Maus oder Trackpad kann eine Zeitauswahl über mehrere Spuren gezogen werden um über Spuren hinweg in einer einzigen Bewegung auch gleich die gewünschten Items mit zu selektieren
     - Ist eine Zeitauswahl gesetzt und gleichzeitig ein oder mehrere Items ausgewählt, setzt sich immer die Zeitauswahl durch
     - Sind ein oder mehrere Items ausgewählt, werden diese gelöscht und es entsteht an der ehemaligen Position der Items eine Lücke (entspricht hier dem Verhalten von `Backspace`)
