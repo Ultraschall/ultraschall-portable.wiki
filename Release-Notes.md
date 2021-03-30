@@ -19,7 +19,7 @@ Die nachfolgenden Features werden zur Veröffentlichung ausführlich in unseren 
     - Sind ein oder mehrere Items ausgewählt, werden diese gelöscht und es entsteht an der ehemaligen Position der Items eine Lücke (entspricht hier dem Verhalten von <kbd>Backspace</kbd>)
     - Sind weder Items ausgewählt noch eine Zeitauswahl gesetzt, aber einer oder mehrere Tracks ausgewählt, werden diese gelöscht (nach Sicherheitsfrage, entspricht hier dem Verhalten von <kbd>Backspace</kbd>)
 - Edge case im Playlist Feature des Soundbards korrigiert, danke an @tomtjes
-- Soundboard: Das Ducking des Soundboards kann nun auch in der Phase des Editings aktiviert werden. Dies ermöglich es, Fehler die Live passiert sind auszugleichen oder das Ducking auch in gebauten Beiträgen einzusetzen. Die Funktion muss über die `Ultraschall-Settings` aktiviert werden und funktioniert nur zusammen mit dem `MagicRouting` im Preset <kbd>Schnitt</kbd>.
+- Soundboard: Das Ducking des Soundboards kann nun auch in der Phase des Editings aktiviert werden. Dies ermöglich es, Fehler die Live passiert sind auszugleichen oder das Ducking auch in gebauten Beiträgen einzusetzen. Die Funktion muss über die `Ultraschall-Settings` aktiviert werden und funktioniert nur zusammen mit dem `MagicRouting` im Preset `Schnitt`.
 
 ## 5.0.2 - 2021-03-26
 - Installer robuster in diversen Edge-Cases
