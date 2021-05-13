@@ -4,9 +4,11 @@
 - Hercules DJ Control Inpulse 200 (Ralf)
 
 ## Streamdeck
+- Tim
 
 ## OSC
 - TouchOSC (Ralf)
+- Wiimote (Tim)
 
 ## Sonstige
 - Apple Touchbar (Ralf)
