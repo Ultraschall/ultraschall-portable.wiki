@@ -11,7 +11,7 @@
 ## Sonstige
 - Apple Touchbar (Ralf)
 
-# Einrichtung der MIDI-Strecke# 
+# Einrichtung der MIDI-Strecke
 tbd
 
 # Kommandos
