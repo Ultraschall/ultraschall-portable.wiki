@@ -8,6 +8,16 @@
 - KORG MicroX usb Synthesizer (Raumwelle)
 - Beh­ringer X-TOUCH ONE usb Trancsport Controller (Raumwelle)
 - Novation Launchkey Mini 25-Tasten MK2 Version (Richard)
+- Denon DJ MC7000 (ceelight)
+- Vestax VCM-600 (Danlin)
+- Machine Studio (Danlin)
+- Maschine Jam (Danlin)
+- Numark Orbit (Danlin)
+- pioneer wego3 (Danlin) 
+- Denon dj prime go (Danlin)
+- DJ-Tech imix (Udo)
+- Ergophone 24 (Udo)
+- Sony BKDS -7060 (Udo)
 
 ## Streamdeck
 - Tim, Richard, Malik
