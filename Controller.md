@@ -18,9 +18,12 @@
 - DJ-Tech imix (Udo)
 - Ergophone 24 (Udo)
 - Sony BKDS -7060 (Udo)
+- Ableton Push 2 (Thomas)
+- AKAI APC 40 (Thomas)
+- AKAI LPD8 (Thomas)
 
 ## Streamdeck
-- Tim, Richard, Malik
+- Tim, Richard, Malik, Thomas
 
 ## OSC
 - TouchOSC (Ralf)
