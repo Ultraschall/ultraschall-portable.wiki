@@ -5,20 +5,23 @@ New Features
 
 Changes and Bugfixes
 ===
-- **Ultraschall-API**  
-Update auf Ultraschall-API 4.75
-- **Ripple Insert Recording**  
-Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben.
-- **Render Presets**  
-Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein.
-- **Chaptermarker Import**  
-Es können nun mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir nun auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben.
-- **Go to Next Marker**  
-Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen.
-- **Warnung vor gemuteten Tracks**  
-Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist.
-- **Ultraclock**  
-Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
- öffnet nun das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen.
-- **LUFS-Monitoring**  
-Kosmetische Veränderungen für Non-Retina Auflösungen.
+- Ultraschall-API   
+_Update auf Ultraschall-API 4.75_
+- Ripple Insert Recording  
+_Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben._
+- Render Presets  
+_Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein._
+- Chaptermarker Import  
+_Es können nun mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir nun auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben._
+- Go to Next Marker  
+_Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen._
+- Warnung vor gemuteten Tracks  
+_Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist._
+- Ultraclock  
+_Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
+ öffnet nun das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._
+- LUFS-Monitoring  
+_Kosmetische Veränderungen für Non-Retina Auflösungen._
+- Mute Actions  
+_Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte.
+Das ist nun behoben_
