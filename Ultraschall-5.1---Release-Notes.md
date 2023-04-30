@@ -1,27 +1,47 @@
-New Features
-===
-- Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint nun ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen.
-- Unter Windows kann man nun auch m4a als Audioformat exportieren.
+## System
 
-Changes and Bugfixes
-===
-- Ultraschall-API   
-_Update auf Ultraschall-API 4.75_
-- Ripple Insert Recording  
-_Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben._
-- Render Presets  
-_Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein._
-- Chaptermarker Import  
-_Es können nun mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir nun auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben._
-- Go to Next Marker  
-_Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen._
-- Warnung vor gemuteten Tracks  
-_Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist._
+- API: Update der Ultraschall-API auf Version 4.75 
+mit 1.385 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können.
+
+## User Interface und Dialoge
+
 - Ultraclock  
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
  öffnet nun das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._
 - LUFS-Monitoring  
 _Kosmetische Veränderungen für Non-Retina Auflösungen._
+- Warnung vor gemuteten Tracks  
+_Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist._
+Das ist nun behoben_
+
+## Export
+
+- Render Preset Auswahl  
+_Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint nun ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
+- M4A-Export
+_Unter Windows kann man nun auch m4a als Audioformat exportieren._
+- Render Presets  
+_Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein._
+
+## Recording
+
+- Ripple Insert Recording  
+_Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben._
+
+## Post Produktion
+
 - Mute Actions  
 _Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte.
-Das ist nun behoben_
+
+
+## Marker Management
+
+- Chaptermarker Import  
+_Es können nun mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir nun auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben._
+- Go to Next Marker  
+_Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen._
+
+## Soundboard
+
+- Playlist-Feature
+Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist nun behoben, dank tomtjes
