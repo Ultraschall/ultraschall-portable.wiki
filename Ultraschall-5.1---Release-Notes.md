@@ -1,7 +1,7 @@
 ## System
 
-- API: Update der Ultraschall-API auf Version 4.75 
-mit 1.615 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können.
+- API: Update der Ultraschall-API auf Version 4.75   
+_mit 1.615 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können._
 
 ## User Interface und Dialoge
 
@@ -18,7 +18,7 @@ Das ist nun behoben_
 
 - Render Preset Auswahl  
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint nun ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
-- M4A-Export
+- M4A-Export  
 _Unter Windows kann man nun auch m4a als Audioformat exportieren._
 - Render Presets  
 _Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein._
