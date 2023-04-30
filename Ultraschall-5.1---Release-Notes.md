@@ -11,7 +11,7 @@ _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde n
 - LUFS-Monitoring  
 _Kosmetische Veränderungen für Non-Retina Auflösungen._
 - Warnung vor gemuteten Tracks  
-_Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist._
+_Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist.
 Das ist nun behoben_
 
 ## Export
@@ -43,5 +43,5 @@ _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist,
 
 ## Soundboard
 
-- Playlist-Feature
+- Playlist-Feature  
 _Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist nun behoben, dank tomtjes._
