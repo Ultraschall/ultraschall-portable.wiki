@@ -31,7 +31,7 @@ _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Di
 ## Post Produktion
 
 - Mute Actions  
-_Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte.
+_Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte._
 
 
 ## Marker Management
@@ -44,4 +44,4 @@ _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist,
 ## Soundboard
 
 - Playlist-Feature
-Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist nun behoben, dank tomtjes
+_Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist nun behoben, dank tomtjes._
