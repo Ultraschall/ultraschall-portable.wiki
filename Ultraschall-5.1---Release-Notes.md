@@ -11,8 +11,7 @@ _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde n
 - LUFS-Monitoring  
 _Kosmetische Veränderungen für Non-Retina Auflösungen._
 - Warnung vor gemuteten Tracks  
-_Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist.
-Das ist nun behoben_
+_Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist._
 
 ## Export
 
