@@ -1,4 +1,4 @@
-Es existiert eine Anleitung, wie man sich die Linux-Experimentalversion von Ultraschall installieren kann, ohne irgendwelche Sachen kompilieren zu müssen.
+Es existiert eine Anleitung von Thomas Ritter, wie man sich die Linux-Experimentalversion von Ultraschall installieren kann, ohne irgendwelche Sachen kompilieren zu müssen.
 
 Die Anleitung findet Ihr im Sendegate unter diesem Link:
 https://sendegate.de/t/anleitung-ultraschall-unter-linux-ubuntu-21-10-installieren-ohne-ultraschall-zu-kompilieren/14877
