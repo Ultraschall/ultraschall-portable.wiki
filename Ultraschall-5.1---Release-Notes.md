@@ -1,6 +1,6 @@
 ## System
 
-- API: Update der Ultraschall-API auf Version 4.75   
+- API: Update der Ultraschall-API auf Version 4.9   
 _mit 1.615 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können._
 
 ## User Interface und Dialoge
