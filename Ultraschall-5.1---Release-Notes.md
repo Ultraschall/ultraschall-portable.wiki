@@ -12,7 +12,7 @@ _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde n
 _Kosmetische Veränderungen für Non-Retina Auflösungen._
 - Warnung vor gemuteten Tracks  
 _Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist._
--Sanfter ZoomOut  
+- Sanfter ZoomOut  
 _Wenn man bisher herausgezoomt hat, so sprangen die Zoomstufen in großen Schritten von einer Stunde zu zwei Stunden zu vier Stunden, etc.
 Zoomen ist nun sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht mehr so groß sind. gewünscht von Simon_
 
