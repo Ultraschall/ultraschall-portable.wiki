@@ -24,6 +24,9 @@ _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint nun ein M
 _Unter Windows kann man nun auch m4a als Audioformat exportieren._
 - Render Presets  
 _Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein._
+- Quick Snippet Render
+_Es gibt nun eine Action, die es schnell einem erlaubt die Time-Selection als Flac rauszurendern. Man wählt eine Time-Selection, startet die Action, gibt einen Namen ein und dann wird die Projektstelle rausgerendert. Das Ergebnis wird im Projektordner/RenderedSnippets gespeichert.
+Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgerendert hat.
 
 ## Recording
 
