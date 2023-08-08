@@ -12,11 +12,9 @@ _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde n
 _Kosmetische Veränderungen für Non-Retina Auflösungen._
 - Warnung vor gemuteten Tracks  
 _Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist._
-
-# Navigation
-
-- Wenn man bisher herausgezoomt hat, so sprangen die Zoomstufen in großen Schritten von einer Stunde zu zwei Stunden zu vier Stunden, etc.
-Zoomen ist nun sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht mehr so groß sind.
+-Sanfter ZoomOut  
+_Wenn man bisher herausgezoomt hat, so sprangen die Zoomstufen in großen Schritten von einer Stunde zu zwei Stunden zu vier Stunden, etc.
+Zoomen ist nun sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht mehr so groß sind. gewünscht von Simon_
 
 ## Export
 
@@ -51,4 +49,5 @@ _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist,
 _Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist nun behoben, dank tomtjes._
 
 ## Moonlander
-- Eure Highscores vom Podstock sind nun Teil dieser Release. Schafft Ihr diese zu schlagen?
+- Highscores  
+_Eure Highscores vom Podstock sind nun Teil dieser Release. Schafft Ihr diese zu schlagen?_
