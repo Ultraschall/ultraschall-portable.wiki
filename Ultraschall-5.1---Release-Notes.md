@@ -33,7 +33,7 @@ _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Di
 ## Post Produktion
 
 - Mute Actions  
-_Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte._
+_Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte. Das ist nun behoben._
 
 
 ## Marker Management
