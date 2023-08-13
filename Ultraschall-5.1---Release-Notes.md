@@ -28,6 +28,8 @@ _Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine 
 - Quick Snippet Render
 _Es gibt nun eine Action, die es schnell einem erlaubt die Time-Selection als Flac rauszurendern. Man wählt eine Time-Selection, startet die Action, gibt einen Namen ein und dann wird die Projektstelle rausgerendert. Das Ergebnis wird im Projektordner/RenderedSnippets gespeichert.
 Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgerendert hat.
+- Youtube-Chapters
+_Im Menü Podcast > Chapter markers gibt es nun einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._
 
 ## Recording
 
