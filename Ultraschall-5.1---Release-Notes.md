@@ -33,7 +33,7 @@ _Im Menü Podcast > Chapter markers gibt es nun einen Menüpunkt namens "Export 
 
 ## Navigation
 - Skip Loop Playback, retain view when Follow Mode is off
-_Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausgeführt. Das kann unerwünscht sein wenn man das Ende der Time-Selection passend zurecht schieben möchte, nicht den Anfang. Daher gibt es nun weitere Versionen der Action, die den eingestellten View erhalten, wenn der Follow-Mode ausgeschaltet ist. Diese haben "retain view" im Namen._
+_Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausgeführt. Das kann unerwünscht sein wenn man das Ende der Time-Selection passend zurecht schieben möchte, nicht den Anfang. Daher gibt es nun weitere Versionen der Action, die den eingestellten View erhalten, wenn der Follow-Mode ausgeschaltet ist. Diese haben "retain view" im Namen. gewünscht von Tim Pritlove_
 
 ## Recording
 
