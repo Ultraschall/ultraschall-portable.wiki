@@ -1,7 +1,12 @@
 ## System
 
 - API: Update der Ultraschall-API auf Version 4.9   
-_mit 1.663 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können._
+_mit 1.663 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können._  
+- SWS  
+_Update auf Version v2.13.2.0_  
+- JS-Extension  
+_Update auf 1.3.10.0_  
+
 
 ## User Interface und Dialoge
 
