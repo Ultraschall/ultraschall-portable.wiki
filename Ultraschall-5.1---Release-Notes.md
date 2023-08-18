@@ -30,6 +30,8 @@ _Es gibt nun eine Action, die es schnell einem erlaubt die Time-Selection als Fl
 Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgerendert hat.
 - Youtube-Chapters
 _Im Menü Podcast > Chapter markers gibt es nun einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._
+- Kapitelmarken URLs  
+_Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt nun eingegebene Kapitelmarken-URLs. Somit ist der Import von Kapitelmarken mit Urls etwas leichter für PodLove_
 
 ## Navigation
 - Skip Loop Playback, retain view when Follow Mode is off
