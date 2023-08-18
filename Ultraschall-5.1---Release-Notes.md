@@ -4,6 +4,7 @@
 _mit 1.663 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können._
 
 ## User Interface und Dialoge
+
 - Hilfe und Anleitung
 _Alle Dialoge von uns haben nun einen Hilfe-Button, der direkt zur passenden Seite im Ultraschall Handbuch führt. Das Handbuch ist nun auch verlinkt im Podcast-Menü > Help and Documentation > Open Ultraschall User Guide._
 - Ultraclock  
@@ -34,6 +35,7 @@ _Im Menü Podcast > Chapter markers gibt es nun einen Menüpunkt namens "Export 
 _Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt nun eingegebene Kapitelmarken-URLs. Somit ist der Import von Kapitelmarken mit Urls etwas leichter für PodLove. gewünscht von d33pjs_
 
 ## Navigation
+
 - Skip Loop Playback, retain view when Follow Mode is off
 _Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausgeführt. Das kann unerwünscht sein wenn man das Ende der Time-Selection passend zurecht schieben möchte, nicht den Anfang. Daher gibt es nun weitere Versionen der Action, die den eingestellten View erhalten, wenn der Follow-Mode ausgeschaltet ist. Diese haben "retain view" im Namen. gewünscht von Tim Pritlove_
 
@@ -46,6 +48,9 @@ _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Di
 
 - Mute Actions  
 _Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte. Das ist nun behoben._
+- Manuelles Ducking von Tracks
+_Es gibt nun eine neue Action, die manuelles Ducking von Tracks in der Post-Produktion erlaubt. Hierzu wählt man die Tracks aus, die geduckt werden sollen, wählt eine Time-Selection und dann führt man die Action "Manual ducking of selected tracks within time-selection(Volume pre fx-envelope)" aus.
+In die Volume-Automationsspuren der gewähtlten Tracks werden nun Lautstärkepunkte eingezeichnet und der ausgewählte Zeitbereich herabgesenkt um 8dB. gewünscht von tomtjes_
 
 
 ## Marker Management
