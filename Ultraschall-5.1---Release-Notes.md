@@ -27,7 +27,7 @@ _Unter Windows kann man nun auch m4a als Audioformat exportieren._
 - Render Presets  
 _Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein._
 - Quick Snippet Render
-_Es gibt nun eine Action, die es schnell einem erlaubt die Time-Selection als Flac rauszurendern. Man wählt eine Time-Selection, startet die Action, gibt einen Namen ein und dann wird die Projektstelle rausgerendert. Das Ergebnis wird im Projektordner/RenderedSnippets gespeichert.
+_Es gibt eine neue Action, die es schnell einem erlaubt die Time-Selection als Flac rauszurendern. Man wählt eine Time-Selection, startet die Action, gibt einen Namen ein und dann wird die Projektstelle rausgerendert. Das Ergebnis wird im Projektordner/RenderedSnippets gespeichert.
 Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgerendert hat.
 - Youtube-Chapters
 _Im Menü Podcast > Chapter markers gibt es nun einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._
@@ -49,7 +49,7 @@ _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Di
 - Mute Actions  
 _Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte. Das ist nun behoben._
 - Manuelles Ducking von Tracks
-_Es gibt nun eine neue Action, die manuelles Ducking von Tracks in der Post-Produktion erlaubt. Hierzu wählt man die Tracks aus, die geduckt werden sollen, wählt eine Time-Selection und dann führt man die Action "Manual ducking of selected tracks within time-selection(Volume pre fx-envelope)" aus.
+_Es gibt eine neue Action, die manuelles Ducking von Tracks in der Post-Produktion erlaubt. Hierzu wählt man die Tracks aus, die geduckt werden sollen, wählt eine Time-Selection und dann führt man die Action "Manual ducking of selected tracks within time-selection(Volume pre fx-envelope)" aus.
 In die Volume-Automationsspuren der gewähtlten Tracks werden nun Lautstärkepunkte eingezeichnet und der ausgewählte Zeitbereich herabgesenkt um 8dB. gewünscht von tomtjes_
 
 
