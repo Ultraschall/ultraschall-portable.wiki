@@ -61,7 +61,7 @@ In die Volume-Automationsspuren der gewähtlten Tracks werden nun Lautstärkepun
 - Outtakes  
 _Stellen, die per Ripple Cut herausgeschnitten werden, sammelt Ultraschall nun im Hintergrund. Diese können dann mit der Action "Outtakes: Insert Outtakes into new project (Ultraschall)" in ein neues Projekt eingefügt werden um so die gesammelten Outtakes eines Projekts zu haben._
 - Ignorieren von Locked Tracks  
-_Es gibt nun die Möglichkeit zu verhindern, dass Tracks, die auf "Lock track controls" gestellt sind, mit geschnitten werden. Damit kann man verhindern, dass Musikbetten mit geschnitten werden. Die Action "Settings: Toggle ignoring of locked tracks with Ripple Cut (Ultraschall)" schaltet diesen Modus ein/aus. gewpnscht von nitramred_
+_Es gibt nun die Möglichkeit zu verhindern, dass Tracks, die auf "Lock track controls" gestellt sind, mit geschnitten werden. Damit kann man verhindern, dass Musikbetten mit geschnitten werden. Die Action "Settings: Toggle ignoring of locked tracks with Ripple Cut (Ultraschall)" schaltet diesen Modus ein/aus. gewünscht von nitramred_
 - Crossfades  
 _Bislang erzeugt ein Ripple Cut auschließlich einen FadeOut/FadeIn. In manchen Situationen kann es jedoch gewünscht sein stattdessen einen CrossFade zu haben. Das ist nun möglich und einschaltbar mit der Action "Settings: Toggle obeying of crossfade with Ripple Cut (Ultraschall)". Die Crossfade-Länge kann man in den Reaper-Preferences auf der Seite "Media Item Defaults" im Punkt "Overlap und crossfade items when splitting:" einstellen. gewünscht von NiklasM_
 - Reviewing Edit  
