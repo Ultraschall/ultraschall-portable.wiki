@@ -86,7 +86,7 @@ _Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist
 
 ## Stream Deck  
 - Fehlermeldung  
-_Wenn die Stream Deck-Software nicht installiert war und die Stream Deck-Action aufrief, so erschien eine für Normalsterbliche nicht nachvollziehbare System-Fehlermeldung. Die wurde durch eine richtige Fehlermeldung ersetzt._
+_Wenn die Stream Deck-Software nicht installiert war und man die Stream Deck-Action aufrief, so erschien eine für Normalsterbliche nicht nachvollziehbare System-Fehlermeldung. Die wurde durch eine richtige Fehlermeldung ersetzt._
 
 ## Moonlander
 - Highscores  
