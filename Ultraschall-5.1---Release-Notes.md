@@ -57,6 +57,17 @@ _Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute
 _Es gibt eine neue Action, die manuelles Ducking von Tracks in der Post-Produktion erlaubt. Hierzu wählt man die Tracks aus, die geduckt werden sollen, wählt eine Time-Selection und dann führt man die Action "Manual ducking of selected tracks within time-selection(Volume pre fx-envelope)" aus.
 In die Volume-Automationsspuren der gewähtlten Tracks werden nun Lautstärkepunkte eingezeichnet und der ausgewählte Zeitbereich herabgesenkt um 8dB. gewünscht von tomtjes_
 
+## Ripple Cut und Outtakes
+- Outtakes  
+_Stellen, die per Ripple Cut herausgeschnitten werden, sammelt Ultraschall nun im Hintergrund. Diese können dann mit der Action "Outtakes: Insert Outtakes into new project (Ultraschall)" in ein neues Projekt eingefügt werden um so die gesammelten Outtakes eines Projekts zu haben._
+- Ignorieren von Locked Tracks  
+_Es gibt nun die Möglichkeit zu verhindern, dass Tracks, die auf "Lock track controls" gestellt sind, mit geschnitten werden. Damit kann man verhindern, dass Musikbetten mit geschnitten werden. Die Action "Settings: Toggle ignoring of locked tracks with Ripple Cut (Ultraschall)" schaltet diesen Modus ein/aus. gewpnscht von nitramred_
+- Crossfades  
+_Bislang erzeugt ein Ripple Cut auschließlich einen FadeOut/FadeIn. In manchen Situationen kann es jedoch gewünscht sein stattdessen einen CrossFade zu haben. Das ist nun möglich und einschaltbar mit der Action "Settings: Toggle obeying of crossfade with Ripple Cut (Ultraschall)". Die Crossfade-Länge kann man in den Reaper-Preferences auf der Seite "Media Item Defaults" im Punkt "Overlap und crossfade items when splitting:" einstellen. gewünscht von NiklasM_
+- Reviewing Edit  
+_Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde die Abspielposition im Audio beibehalten um ein unterbrechungsfreies weiters Abhören zu ermöglichen. Hinzugekommen ist ein neuer Modus, der immer nochmal ein paar Sekungen vor dem grad gemachten Schnitt zurück springt, so dass man ihn nochmal anhören kann. Dieser Modus kann mit der Action "Settings: Toggle reviewing of edits with Ripple Cut (Ultraschall)" ein/aus geschaltet werden. Es wird die "Preroll time preview" aus den Ultraschall-Settings verwendet für die Anzahl Sekunden, die vor den Schnitt gesprungen wird. gewünscht von nitramred_
+- View bleibt erhalten, wenn Follow Mode aus ist  
+_Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nun nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
 
 ## Marker Management
 
@@ -72,6 +83,10 @@ Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über ein
 
 - Playlist-Feature  
 _Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist nun behoben, dank tomtjes._
+
+## Stream Deck  
+- Fehlermeldung  
+_Wenn die Stream Deck-Software nicht installiert war und die Stream Deck-Action aufrief, so erschien eine für Normalsterbliche nicht nachvollziehbare System-Fehlermeldung. Die wurde durch eine richtige Fehlermeldung ersetzt._
 
 ## Moonlander
 - Highscores  
