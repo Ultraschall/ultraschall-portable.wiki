@@ -75,6 +75,8 @@ _Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum 
 _Es können nun mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir nun auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben._
 - Go to Next Marker  
 _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen._
+- Edit Marker  
+_Mit Shift+E kann man nun einen Edit-Marker anlegen, dem man eine Kurzbeschreibung hinzufügen kann. Dadurch weiß man sofort, weshalb man den Marker angelegt hat._
 - Markersounds
 _Wenn man zwischen Projekt-Tabs hin und her gewechselt hat, so konnte es sein, dass der Marker-Sound abgespielt wurde, wenn diese Option aktiviert war.
 Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über einen Marker wandert. Dies ist nun behoben._
