@@ -10,7 +10,7 @@ _Update auf 1.3.10.0_
 
 ## User Interface und Dialoge
 
-- Hilfe und Anleitung
+- Hilfe und Anleitung  
 _Alle Dialoge von uns haben nun einen Hilfe-Button, der direkt zur passenden Seite im Ultraschall Handbuch führt. Das Handbuch ist nun auch verlinkt im Podcast-Menü > Help and Documentation > Open Ultraschall User Guide._
 - Ultraclock  
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
@@ -25,23 +25,23 @@ Zoomen ist nun sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht 
 
 ## Export
 
-- Render Preset Auswahl  
+- Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint nun ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 - M4A-Export  
 _Unter Windows kann man nun auch m4a als Audioformat exportieren._
 - Render Presets  
 _Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein._
-- Quick Snippet Render
+- Quick Snippet Render  
 _Es gibt eine neue Action, die es schnell einem erlaubt die Time-Selection als Flac rauszurendern. Man wählt eine Time-Selection, startet die Action "Quick render of the snippet in time selection as Flac", gibt einen Namen ein und dann wird die Projektstelle rausgerendert. Das Ergebnis wird im Projektordner/RenderedSnippets gespeichert.
 Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgerendert hat.
-- Youtube-Chapters
+- Youtube-Chapters  
 _Im Menü Podcast > Chapter markers gibt es nun einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._
-- Kapitelmarken URLs  
+- Kapitelmarken URLs    
 _Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt nun eingegebene Kapitelmarken-URLs. Somit ist der Import von Kapitelmarken mit Urls etwas leichter für PodLove. gewünscht von d33pjs_
 
 ## Navigation
 
-- Skip Loop Playback, retain view when Follow Mode is off
+- Skip Loop Playback, retain view when Follow Mode is off  
 _Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausgeführt. Das kann unerwünscht sein wenn man das Ende der Time-Selection passend zurecht schieben möchte, nicht den Anfang. Daher gibt es nun weitere Versionen der Action, die den eingestellten View erhalten, wenn der Follow-Mode ausgeschaltet ist. Diese haben "retain view" im Namen. gewünscht von Tim Pritlove_
 
 ## Recording
@@ -51,11 +51,11 @@ _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Di
 
 ## Post Produktion
 
-- Mute Actions  
-_Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte. Das ist nun behoben._
-- Manuelles Ducking von Tracks
+- Manuelles Ducking von Tracks  
 _Es gibt eine neue Action, die manuelles Ducking von Tracks in der Post-Produktion erlaubt. Hierzu wählt man die Tracks aus, die geduckt werden sollen, wählt eine Time-Selection und dann führt man die Action "Manual ducking of selected tracks within time-selection(Volume pre fx-envelope)" aus.
 In die Volume-Automationsspuren der gewähtlten Tracks werden nun Lautstärkepunkte eingezeichnet und der ausgewählte Zeitbereich herabgesenkt um 8dB. gewünscht von tomtjes_
+- Mute Actions  
+_Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte. Das ist nun behoben._
 
 ## Ripple Cut und Outtakes
 - Outtakes  
@@ -77,7 +77,7 @@ _Es können nun mit der Action "Markers: Import chapters from file as markers(Ul
 _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen._
 - Edit Marker  
 _Mit Shift+E kann man nun einen Edit-Marker anlegen, dem man eine Kurzbeschreibung hinzufügen kann. Dadurch weiß man sofort, weshalb man den Marker angelegt hat._
-- Markersounds
+- Markersounds  
 _Wenn man zwischen Projekt-Tabs hin und her gewechselt hat, so konnte es sein, dass der Marker-Sound abgespielt wurde, wenn diese Option aktiviert war.
 Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über einen Marker wandert. Dies ist nun behoben._
 
