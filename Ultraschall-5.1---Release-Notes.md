@@ -50,7 +50,7 @@ _Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausge
 ## Recording
 
 - Ripple Insert Recording  
-_Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben._
+_Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_
 
 ## Post Produktion
 
