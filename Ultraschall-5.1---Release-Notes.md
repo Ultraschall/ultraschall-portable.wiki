@@ -22,7 +22,7 @@ _Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn
 - Sanfter ZoomOut  
 _Wenn man bisher herausgezoomt hat, so sprangen die Zoomstufen in großen Schritten von einer Stunde zu zwei Stunden zu vier Stunden, etc.
 Zoomen ist nun sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht mehr so groß sind. gewünscht von Simon_
-- Gui refresh
+- Gui refresh  
 _Wenn man die Fenstergröße von unseren Dialogen geändert hat, so wurde der Inhalt nicht neu gezeichnet. Das ist nun behoben, so dass die Fenster verkleinern/vergrößern kein Problem mehr darstellt._
 
 ## Export
