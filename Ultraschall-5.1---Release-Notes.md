@@ -26,7 +26,8 @@ Zoomen ist nun sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht 
 _Wenn man die Fenstergröße von unseren Dialogen geändert hat, so wurde der Inhalt nicht neu gezeichnet. Das ist nun behoben, so dass die Fenster verkleinern/vergrößern kein Problem mehr darstellt._
 
 ## Export
-
+- AudioGram  
+_Man kann nun eine Stelle des Podcasts als kleines Video exportieren für Social Media, etc. Dazu eine Zeitselektion machen und im Export-Assistant die MP3-Metadaten eingeben, ein Cover hinzufügen und den "Export MP4 Audiogram"-Button klicken._
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint nun ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 - M4A-Export  
