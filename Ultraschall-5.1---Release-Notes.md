@@ -64,9 +64,9 @@ _Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute
 - Outtakes  
 _Stellen, die per Ripple Cut herausgeschnitten werden, sammelt Ultraschall nun im Hintergrund. Diese können dann mit der Action "Outtakes: Insert Outtakes into new project (Ultraschall)" in ein neues Projekt eingefügt werden um so die gesammelten Outtakes eines Projekts zu haben._
 - Ignorieren von Locked Tracks  
-_Es gibt nun die Möglichkeit zu verhindern, dass Tracks, die auf "Lock track controls" gestellt sind, mit geschnitten werden. Damit kann man verhindern, dass Musikbetten mit geschnitten werden. Die Action "Settings: Toggle ignoring of locked tracks with Ripple Cut (Ultraschall)" schaltet diesen Modus ein/aus. gewünscht von nitramred_
+_Es gibt jetzt die Möglichkeit zu verhindern, dass Tracks, die auf "Lock track controls" gestellt sind, mit geschnitten werden. Damit kann man verhindern, dass z.B. Musikbetten geschnitten werden. Dieser Modus kann in den Settings ein/ausgeschaltet werden. gewünscht von nitramred_
 - Reviewing Edit  
-_Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde die Abspielposition im Audio beibehalten um ein unterbrechungsfreies weiters Abhören zu ermöglichen. Hinzugekommen ist ein neuer Modus, der immer nochmal ein paar Sekungen vor dem grad gemachten Schnitt zurück springt, so dass man ihn nochmal anhören kann. Dieser Modus kann mit der Action "Settings: Toggle reviewing of edits with Ripple Cut (Ultraschall)" ein/aus geschaltet werden. Es wird die "Preroll time preview" aus den Ultraschall-Settings verwendet für die Anzahl Sekunden, die vor den Schnitt gesprungen wird. gewünscht von nitramred_
+_Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde die Abspielposition im Audio beibehalten um ein unterbrechungsfreies, weiteres Abhören zu ermöglichen. Hinzugekommen ist ein neuer Modus, der immer nochmal ein paar Sekunden vor dem grad gemachten Schnitt zurück springt, so dass man ihn nochmal anhören kann. Dieser Modus kann in den Settings ein/aus geschaltet werden. Es wird die "Preroll time preview" aus den Ultraschall-Settings verwendet für die Anzahl Sekunden, die vor den Schnitt gesprungen wird. gewünscht von nitramred_
 - View bleibt erhalten, wenn Follow Mode aus ist  
 _Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nun nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
 
@@ -81,9 +81,9 @@ _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist,
 _Mit Shift+E kann man nun einen Edit-Marker anlegen, dem man eine Kurzbeschreibung hinzufügen kann. Dadurch weiß man sofort, weshalb man den Marker angelegt hat._
 - Markersounds  
 _Wenn man zwischen Projekt-Tabs hin und her gewechselt hat, so konnte es sein, dass der Marker-Sound abgespielt wurde, wenn diese Option aktiviert war.
-Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über einen Marker wandert. Dies ist nun behoben._
+Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über einen Marker wandert. Dies ist nun behoben. gemeldet von Philipp Weißmann_
 - Marker Dashboard   
-_Wenn man als Kapitelmarkenbild ein anderes Format genutzt hat als die unterstützten .png oder .jpg, dann erschien eine kryptische Fehlermeldung. Das ist nun behoben._
+_Wenn man als Kapitelmarkenbild ein anderes Format genutzt hat als die unterstützten .png oder .jpg, dann erschien eine kryptische Fehlermeldung. Das ist nun behoben. gemeldet von Malik Aziz_
 
 ## Soundboard
 
