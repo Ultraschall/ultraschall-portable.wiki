@@ -11,36 +11,36 @@ _Update auf 1.3.10.0_
 ## User Interface und Dialoge
 
 - Hilfe und Anleitung  
-_Alle Dialoge von uns haben nun einen Hilfe-Button, der direkt zur passenden Seite im Ultraschall Handbuch führt. Das Handbuch ist nun auch verlinkt im Podcast-Menü > Help and Documentation > Open Ultraschall User Guide._
+_Alle Dialoge von uns haben nun einen Hilfe-Button, der direkt zur passenden Seite im Ultraschall Handbuch führt. Das Handbuch ist jetzt auch verlinkt im Podcast-Menü > Help and Documentation > Open Ultraschall User Guide._
 - Ultraclock  
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
- öffnet nun das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._
+ öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._
 - LUFS-Monitoring  
 _Kosmetische Veränderungen für Non-Retina Auflösungen._
 - Warnung vor gemuteten Tracks  
 _Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn der Master-Track gemutet ist._
 - Sanfter ZoomOut  
 _Wenn man bisher herausgezoomt hat, so sprangen die Zoomstufen in großen Schritten von einer Stunde zu zwei Stunden zu vier Stunden, etc.
-Zoomen ist nun sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht mehr so groß sind. gewünscht von Simon_
+Zoomen ist jetzt sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht mehr so groß sind. Die Feinheit des Zoom-Out kann in den Settings eingestellt werden. gewünscht von Simon_
 - Gui refresh  
 _Wenn man die Fenstergröße von unseren Dialogen geändert hat, so wurde der Inhalt nicht neu gezeichnet. Das ist nun behoben, so dass die Fenster verkleinern/vergrößern kein Problem mehr darstellt._
 
 ## Export
 - AudioGram  
-_Man kann nun eine Stelle des Podcasts als kleines Video exportieren für Social Media, etc. Dazu eine Zeitselektion machen und im Export-Assistant die MP3-Metadaten eingeben, ein Cover hinzufügen und den "Export MP4 Audiogram"-Button klicken._
+_Man kann neu eine Stelle des Podcasts als kleines Video exportieren für Social Media, etc. Dazu eine Zeitselektion machen und im Export-Assistant die MP3-Metadaten eingeben, ein Cover hinzufügen und den "Export MP4 Audiogram"-Button klicken._
 - Render Preset Auswahl    
-_Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint nun ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
+_Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 - M4A-Export  
-_Unter Windows kann man nun auch m4a als Audioformat exportieren._
+_Unter Windows kann man jetzt auch m4a als Audioformat exportieren._
 - Render Presets  
 _Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein._
 - Quick Snippet Render  
 _Es gibt eine neue Action, die es schnell einem erlaubt die Time-Selection als Flac rauszurendern. Man wählt eine Time-Selection, startet die Action "Quick render of the snippet in time selection as Flac", gibt einen Namen ein und dann wird die Projektstelle rausgerendert. Das Ergebnis wird im Projektordner/RenderedSnippets gespeichert.
 Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgerendert hat._
 - Youtube-Chapters  
-_Im Menü Podcast > Chapter markers gibt es nun einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._
+_Im Menü Podcast > Chapter markers gibt es jetzt einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._
 - Kapitelmarken URLs    
-_Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt nun eingegebene Kapitelmarken-URLs. Somit ist der Import von Kapitelmarken mit Urls etwas leichter für PodLove. gewünscht von d33pjs_
+_Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt neu eingegebene Kapitelmarken-URLs. Somit ist der Import von Kapitelmarken mit Urls etwas leichter für PodLove. gewünscht von d33pjs_
 
 ## Navigation
 
@@ -49,7 +49,7 @@ _Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausge
 
 ## Recording
 - Muting von Tracks während der Aufnahme  
-_Es ist nun möglich Huster oder Ähnliches schon während der Aufnahme zu muten. Dazu eine Zeitselektion machen, die Maus über den Track bewegen wo gemutet werden soll und dann Alt+Y, was die Action "Time Selection: Mute track under mouse within time-selection(Ultraschall)" auslöst. So kann man Arbeit aus der Post-Produktion schon während der Aufnahme erledigen.   
+_Es ist jetzt möglich Huster oder Ähnliches schon während der Aufnahme zu muten. Dazu eine Zeitselektion machen, die Maus über den Track bewegen wo gemutet werden soll und dann Alt+Y, was die Action "Time Selection: Mute track under mouse within time-selection(Ultraschall)" auslöst. So kann man Arbeit aus der Post-Produktion schon während der Aufnahme erledigen.   
 Es gibt auch eine Action namens "Time Selection: Mute selected tracks within time-selection(Ultraschall)", die das Muten der Time-Selektion auf ausgewählten Tracks macht als Alternative, die man sich auch auf einen Shortcut setzen kann. gewünscht von Malik Aziz_
 - Ripple Insert Recording  
 _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_
@@ -64,33 +64,34 @@ _Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute
 
 ## Ripple Cut und Outtakes
 - Outtakes  
-_Stellen, die per Ripple Cut herausgeschnitten werden, sammelt Ultraschall nun im Hintergrund. Diese können dann mit der Action "Outtakes: Insert Outtakes into new project (Ultraschall)" in ein neues Projekt eingefügt werden um so die gesammelten Outtakes eines Projekts zu haben._
+_Stellen, die per Ripple Cut herausgeschnitten werden, sammelt Ultraschall im Hintergrund. Diese können dann mit der Action "Outtakes: Insert Outtakes into new project (Ultraschall)" in ein neues Projekt eingefügt werden um so die gesammelten Outtakes eines Projekts zu haben._
 - Ignorieren von Locked Tracks  
 _Es gibt jetzt die Möglichkeit zu verhindern, dass Tracks, die auf "Lock track controls" gestellt sind, mit geschnitten werden. Damit kann man verhindern, dass z.B. Musikbetten geschnitten werden. Dieser Modus kann in den Settings ein/ausgeschaltet werden. gewünscht von nitramred_
 - Reviewing Edit  
 _Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde die Abspielposition im Audio beibehalten um ein unterbrechungsfreies, weiteres Abhören zu ermöglichen. Hinzugekommen ist ein neuer Modus, der immer nochmal ein paar Sekunden vor dem grad gemachten Schnitt zurück springt, so dass man ihn nochmal anhören kann. Dieser Modus kann in den Settings ein/aus geschaltet werden. Es wird die "Preroll time preview" aus den Ultraschall-Settings verwendet für die Anzahl Sekunden, die vor den Schnitt gesprungen wird. gewünscht von nitramred_
 - View bleibt erhalten, wenn Follow Mode aus ist  
-_Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nun nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
+_Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
 
 ## Marker Management
 
 - Chaptermarker Import  
-_Es können nun mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir nun auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben.
-Mit der Action "Markers: Import edit-markers from mediafile as markers(Ultraschall)" erzeugt der Import Edit-Marker._
+_Es können jetzt mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben.
+Mit der Action "Markers: Import edit-markers from mediafile as markers(Ultraschall)" erzeugt der Import Edit-Marker.
+Beide Actions sind auch im Podcast-Menü verfügbar._
 - Go to Next Marker  
 _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen._
 - Edit Marker  
-_Mit Shift+E kann man nun einen Edit-Marker anlegen, dem man eine Kurzbeschreibung hinzufügen kann. Dadurch weiß man sofort, weshalb man den Marker angelegt hat._
+_Mit Shift+E kann man jetzt einen Edit-Marker anlegen, dem man eine Kurzbeschreibung hinzufügen kann. Dadurch weiß man sofort, weshalb man den Marker angelegt hat._
 - Markersounds  
 _Wenn man zwischen Projekt-Tabs hin und her gewechselt hat, so konnte es sein, dass der Marker-Sound abgespielt wurde, wenn diese Option aktiviert war.
-Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über einen Marker wandert. Dies ist nun behoben. gemeldet von Philipp Weißmann_
+Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über einen Marker wandert. Dies ist behoben. gemeldet von Philipp Weißmann_
 - Marker Dashboard   
 _Wenn man als Kapitelmarkenbild ein anderes Format genutzt hat als die unterstützten .png oder .jpg, dann erschien eine kryptische Fehlermeldung. Das ist nun behoben. gemeldet von Malik Aziz_
 
 ## Soundboard
 
 - Playlist-Feature  
-_Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist nun behoben, dank tomtjes._
+_Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist jetzt behoben, dank tomtjes._
 
 ## Stream Deck  
 - Fehlermeldung  
