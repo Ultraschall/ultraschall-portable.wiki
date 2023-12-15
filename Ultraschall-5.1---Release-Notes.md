@@ -49,7 +49,7 @@ _Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausge
 
 ## Recording
 - Muting von Tracks während der Aufnahme  
-_Es ist nun möglich Huster oder Ähnliches schon während der Aufnahme zu muten. Dazu eine Zeitselektion machen, die Maus über den Track bewegen wo gemutet werden soll und dann Alt+Y, was die Action "Time Selection: Mute track under mouse within time-selection(Ultraschall)" auslöst. So kann man Arbeit aus der Post-Produktion schon währen der Aufnahme erledigen.   
+_Es ist nun möglich Huster oder Ähnliches schon während der Aufnahme zu muten. Dazu eine Zeitselektion machen, die Maus über den Track bewegen wo gemutet werden soll und dann Alt+Y, was die Action "Time Selection: Mute track under mouse within time-selection(Ultraschall)" auslöst. So kann man Arbeit aus der Post-Produktion schon während der Aufnahme erledigen.   
 Es gibt auch eine Action namens "Time Selection: Mute selected tracks within time-selection(Ultraschall)", die das Muten der Time-Selektion auf ausgewählten Tracks macht als Alternative, die man sich auch auf einen Shortcut setzen kann. gewünscht von Malik Aziz_
 - Ripple Insert Recording  
 _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_
