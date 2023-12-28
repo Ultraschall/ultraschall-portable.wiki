@@ -26,6 +26,8 @@ Zoomen ist jetzt sanfter, wenn man weiter herauszoomt, so dass die Sprünge nich
 _Wenn man die Fenstergröße von unseren Dialogen geändert hat, so wurde der Inhalt nicht neu gezeichnet. Das ist nun behoben, so dass die Fenster verkleinern/vergrößern kein Problem mehr darstellt._
 - Anpassung der Skalierung  
 _Beim Einstellen eines Skalierungsfaktors>2, wurden die Guis wieder in 1-facher Größe angezeigt. Jetzt wird die Größe auf 2-fach angepasst._
+- Typo in Prepare all tracks for editing-dialog  
+_Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shure" soll, obwohl es "make sure" heißen sollte. gefixt von phako_
 
 ## Export
 - AudioGram  
