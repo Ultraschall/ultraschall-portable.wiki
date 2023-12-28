@@ -24,7 +24,7 @@ _Wenn man bisher herausgezoomt hat, so sprangen die Zoomstufen in großen Schrit
 Zoomen ist jetzt sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht mehr so groß sind. Die Feinheit des Zoom-Out kann in den Settings eingestellt werden. gewünscht von Simon_
 - Gui refresh  
 _Wenn man die Fenstergröße von unseren Dialogen geändert hat, so wurde der Inhalt nicht neu gezeichnet. Das ist nun behoben, so dass die Fenster verkleinern/vergrößern kein Problem mehr darstellt._
-- Anpassung der Skalierung
+- Anpassung der Skalierung  
 _Beim Einstellen eines Skalierungsfaktors>2, wurden die Guis wieder in 1-facher Größe angezeigt. Jetzt wird die Größe auf 2-fach angepasst._
 
 ## Export
