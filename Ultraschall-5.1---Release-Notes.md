@@ -45,6 +45,8 @@ Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgeren
 _Im Menü Podcast > Chapter markers gibt es jetzt einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._
 - Kapitelmarken URLs    
 _Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt neu eingegebene Kapitelmarken-URLs. Somit ist der Import von Kapitelmarken mit Urls etwas leichter für PodLove. gewünscht von d33pjs_
+- Render Fertig-Ping  
+_Es gibt jetzt die Möglichkeit einen Sound abspielen zu lassen, wenn das Rendering fertig ist/abgebrochen wird. Dazu in den Settings den Punkt "Ping sound when render is finished/aborted" anwählen. gewünscht von Einigen über die Jahre_
 
 ## Navigation
 
