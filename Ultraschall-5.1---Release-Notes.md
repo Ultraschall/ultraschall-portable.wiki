@@ -7,6 +7,8 @@ _Update auf Version v2.13.2.0_
 - JS-Extension  
 _Update auf 1.3.10.0_  
 
+## Linux Version  
+_Es gibt nun eine Version für Linux. Unterstützt werden die Distributionen NixOS, ???, ???_
 
 ## User Interface und Dialoge
 
