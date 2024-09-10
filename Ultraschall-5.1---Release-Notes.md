@@ -16,7 +16,8 @@ _Es gibt nun eine Version für Linux. Unterstützt werden die Distribution Ubunt
 _Alle Dialoge von uns haben nun einen Hilfe-Button, der direkt zur passenden Seite im Ultraschall Handbuch führt. Das Handbuch ist jetzt auch verlinkt im Podcast-Menü > Help and Documentation > Open Ultraschall User Guide._
 - Ultraclock  
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
- öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._
+ öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._  
+_Wenn man auf die Projektzeit klickt, kann man nun toggeln zwischen aktueller und noch restlicher Projektzeit._
 - LUFS-Monitoring  
 _Kosmetische Veränderungen für Non-Retina Auflösungen._
 - Warnung vor gemuteten Tracks  
@@ -33,7 +34,7 @@ _Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shur
 
 ## Export
 - AudioGram  
-_Man kann neu eine Stelle des Podcasts als kleines Video exportieren für Social Media, etc. Dazu eine Zeitselektion machen und im Export-Assistant die MP3-Metadaten eingeben, ein Cover hinzufügen und den "Export MP4 Audiogram"-Button klicken._
+_Man kann neu eine Stelle des Podcasts als kleines Video exportieren für Social Media, etc. Dazu eine Zeitselektion machen und im Export-Assistant ein Cover hinzufügen, dort den "Export MP4 Audiogram"-Button klicken und den Anweisungen folgen._
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 - M4A-Export  
