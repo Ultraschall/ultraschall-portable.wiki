@@ -14,11 +14,6 @@ _Es gibt nun eine Version für Linux. Unterstützt werden die Distribution Ubunt
 
 - Hilfe und Anleitung  
 _Alle Dialoge von uns haben nun einen Hilfe-Button, der direkt zur passenden Seite im Ultraschall Handbuch führt. Das Handbuch ist jetzt auch verlinkt im Podcast-Menü > Help and Documentation > Open Ultraschall User Guide._
-- Ultraclock  
-_Für die LUFS-Messung wird man nun aufgefordert in die Clock reinzuklicken um die Messung zu aktivieren. Das erspart zusätzliche, manuelle Schritte, die bislang notwendig waren._
-_Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
- öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._  
-_Wenn man auf die Projektzeit klickt, kann man nun toggeln zwischen aktueller und noch restlicher Projektzeit._
 - LUFS-Monitoring  
 _Kosmetische Veränderungen für Non-Retina Auflösungen._
 - Warnung vor gemuteten Tracks  
@@ -32,6 +27,15 @@ _Wenn man die Fenstergröße von unseren Dialogen geändert hat, so wurde der In
 _Beim Einstellen eines Skalierungsfaktors>2, wurden die Guis wieder in 1-facher Größe angezeigt. Jetzt wird die Größe auf 2-fach angepasst._
 - Typo in Prepare all tracks for editing-dialog  
 _Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shure" soll, obwohl es "make sure" heißen sollte. gefixt von phako_
+
+## Ultraclock  
+- LUFS-Lautheits-Messung
+_Für die LUFS-Messung wird man nun aufgefordert in die Clock reinzuklicken um die Messung zu aktivieren. Das erspart zusätzliche, manuelle Schritte, die bislang notwendig waren._
+- Projektzeit-Toggle
+_Wenn man auf die Projektzeit klickt, kann man nun toggeln zwischen aktueller und noch restlicher Projektzeit._
+- Bugfixes
+_Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
+ öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._  
 
 ## Export
 - AudioGram  
