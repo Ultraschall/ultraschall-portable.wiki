@@ -29,11 +29,11 @@ _Beim Einstellen eines Skalierungsfaktors>2, wurden die Guis wieder in 1-facher 
 _Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shure" soll, obwohl es "make sure" heißen sollte. gefixt von phako_
 
 ## Ultraclock  
-- LUFS-Lautheits-Messung
+- LUFS-Lautheits-Messung  
 _Für die LUFS-Messung wird man nun aufgefordert in die Clock reinzuklicken um die Messung zu aktivieren. Das erspart zusätzliche, manuelle Schritte, die bislang notwendig waren._
-- Projektzeit-Toggle
+- Projektzeit-Toggle  
 _Wenn man auf die Projektzeit klickt, kann man nun toggeln zwischen aktueller und noch restlicher Projektzeit._
-- Bugfixes
+- Bugfixes  
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
  öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._  
 
