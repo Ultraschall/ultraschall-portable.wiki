@@ -8,13 +8,14 @@ _Update auf Version v2.13.2.0_
 _Update auf 1.3.10.0_  
 
 ## Linux Version  
-_Es gibt nun eine Version für Linux. Unterstützt werden die Distribution Ubuntu 22.04. Andere Distributionen funktionieren vielleicht, sind aber von uns mangels Testkapazitäten nicht überprüfbar und daher nicht offiziell unterstützt._
+_Es gibt nun eine Version für Linux. Unterstützt werden die Distribution Ubuntu 22.04. Andere Distributionen funktionieren vielleicht auch, sind aber von uns mangels Testkapazitäten nicht überprüfbar und daher nicht offiziell unterstützt._
 
 ## User Interface und Dialoge
 
 - Hilfe und Anleitung  
 _Alle Dialoge von uns haben nun einen Hilfe-Button, der direkt zur passenden Seite im Ultraschall Handbuch führt. Das Handbuch ist jetzt auch verlinkt im Podcast-Menü > Help and Documentation > Open Ultraschall User Guide._
 - Ultraclock  
+_Für die LUFS-Messung wird man nun aufgefordert in die Clock reinzuklicken um die Messung zu aktivieren. Das erspart zusätzliche, manuelle Schritte, die bislang notwendig waren._
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
  öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._  
 _Wenn man auf die Projektzeit klickt, kann man nun toggeln zwischen aktueller und noch restlicher Projektzeit._
