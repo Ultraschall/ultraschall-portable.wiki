@@ -9,7 +9,8 @@ _Update auf Version v2.13.2.0_
 _Update auf 1.3.10.0_  
 
 ## Linux Version  
-_Es gibt nun eine Version für Linux. Unterstützt werden die Distribution Ubuntu 22.04. Andere Distributionen funktionieren vielleicht auch, sind aber von uns mangels Testkapazitäten nicht überprüfbar und daher nicht offiziell unterstützt._
+- _Es gibt nun eine Version für Linux. Unterstützt werden die Distribution Ubuntu 22.04. Andere Distributionen funktionieren vielleicht auch, sind aber von uns mangels Testkapazitäten nicht überprüfbar und daher nicht offiziell unterstützt._
+- _Support und Linux-Community: [Sendegate Forum](https://sendegate.de/c/ultraschall/ultraschall-auf-linux/86)_
 
 ## User Interface und Dialoge
 
