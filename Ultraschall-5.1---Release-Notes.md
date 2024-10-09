@@ -1,5 +1,6 @@
 ## System
 
+- REAPER: Update auf die Version 6.83
 - API: Update der Ultraschall-API auf Version 4.9   
 _mit 1.663 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können._  
 - SWS  
