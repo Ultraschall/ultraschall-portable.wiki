@@ -72,7 +72,6 @@ Es gibt auch als Alternative eine Action namens "Time Selection: Mute selected t
 _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_
 
 ## Post Produktion
-
 - Manuelles Ducking von Tracks  
 _Es gibt eine neue Action, die manuelles Ducking von Tracks in der Post-Produktion erlaubt. Hierzu wählt man die Tracks aus, die geduckt werden sollen, wählt eine Time-Selection und dann führt man die Action "Manual ducking of selected tracks within time-selection(Volume pre fx-envelope)" aus.
 In die Volume-Automationsspuren der gewähtlten Tracks werden nun Lautstärkepunkte eingezeichnet und der ausgewählte Zeitbereich herabgesenkt um 8dB. gewünscht von tomtjes_
@@ -89,8 +88,7 @@ _Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde di
 - View bleibt erhalten, wenn Follow Mode aus ist  
 _Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
 
-## Marker Management
-
+## Marker Management  
 - Chaptermarker Import  
 _Es können jetzt mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben.
 Mit der Action "Markers: Import edit-markers from mediafile as markers(Ultraschall)" erzeugt der Import Edit-Marker.
@@ -105,8 +103,11 @@ Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über ein
 - Marker Dashboard   
 _Wenn man als Kapitelmarkenbild ein anderes Format genutzt hat als die unterstützten .png oder .jpg, dann erschien eine kryptische Fehlermeldung. Das ist nun behoben. gemeldet von Malik Aziz_
 
-## Soundboard
+## MagicRouting
+_Beim Start wurde MagicRouting automatisch eingeschaltet. Das konnte dazu führen, dass beim Start Routings im zuletzt (wieder)-geöffneten Projekt überschrieben wurden. Es gibt nun eine Einstellung in den Settings, mit der man das automatische Einschalten von MagicRouting ausschalten kann.
+Das bewirkt, dass der zuletzt eingestellte State des MagicRoutings wieder hergestellt wird beim Start von Ultraschall. War es aus, bleibt es beim Neustart aus. War es an, bleibt es beim Neustart an. gemeldet von Einigen_
 
+## Soundboard
 - Playlist-Feature  
 _Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist jetzt behoben, dank tomtjes._
 
