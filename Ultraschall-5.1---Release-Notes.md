@@ -120,7 +120,7 @@ Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über ein
 _Wenn man als Kapitelmarkenbild ein anderes Format genutzt hat als die unterstützten .png oder .jpg, dann erschien eine kryptische Fehlermeldung. Das ist nun behoben. gemeldet von Malik Aziz_
 
 ## MagicRouting
-_Beim Start wurde MagicRouting automatisch eingeschaltet. Das konnte dazu führen, dass beim Start Routings im zuletzt (wieder)-geöffneten Projekt überschrieben wurden. Es gibt nun eine Einstellung in den Settings, mit der man das automatische Einschalten von MagicRouting ausschalten kann.
+_Beim Start wurde MagicRouting automatisch eingeschaltet. Das konnte dazu führen, dass beim Start Routings im zuletzt (wieder)-geöffneten Projekt überschrieben wurden. Es gibt nun eine Einstellung in den Settings, "Always start MagicRouting at startup", mit der man das automatische Einschalten von MagicRouting ausschalten kann.
 Das bewirkt, dass der zuletzt eingestellte State des MagicRoutings wieder hergestellt wird beim Start von Ultraschall. War es aus, bleibt es beim Neustart aus. War es an, bleibt es beim Neustart an. gemeldet von Einigen_
 
 ## Soundboard
