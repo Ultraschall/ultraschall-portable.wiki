@@ -12,6 +12,16 @@ _Update auf 1.3.10.0_
 - Es gibt nun eine Version für Linux.
 _Unterstützt werden die Distribution Ubuntu 22.04. Andere Distributionen funktionieren vielleicht auch, sind aber von uns mangels Testkapazitäten nicht überprüfbar und daher nicht offiziell unterstützt._
 - Support und Linux-Community: [Sendegate Forum](https://sendegate.de/c/ultraschall/ultraschall-auf-linux/86)
+- 5.1.1: StudioLink OnAir  
+_Funktionierte nicht. Ist nun behoben._
+- 5.1.1: Visuelle Anpassungen  
+_Unter Linux war die Anzeige von Ultraschall noch nicht so ganz rund. Jetzt sind viele UI-Elemente im gleichen Farbton und Texte passen nun sauber in Buttons rein._
+
+## Installer
+
+- 5.1.1: Track- und Projecttemplates  
+_Die Templates wurden vom Installer bisher in ein Backup verschoben. Ab der 5.1.1 bleiben diese nun erhalten. - danke an Heiko Panjas_
+
 
 ## User Interface und Dialoge
 
@@ -30,6 +40,8 @@ _Wenn man die Fenstergröße von unseren Dialogen geändert hat, so wurde der In
 _Beim Einstellen eines Skalierungsfaktors>2, wurden die Guis wieder in 1-facher Größe angezeigt. Jetzt wird die Größe auf 2-fach angepasst._
 - Typo in Prepare all tracks for editing-dialog  
 _Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shure" soll, obwohl es "make sure" heißen sollte. gefixt von phako_
+- 5.1.1: Versionscheck  
+_Beim Start von Ultraschall nach der Installation warnen wir nun einmalig, wenn die falsche Reaper-Version installiert wurde, inklusive einem Link, wo die richtige Version von Reaper zu finden ist._
 
 ## Ultraclock  
 - LUFS-Lautheits-Messung  
@@ -42,7 +54,9 @@ _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde n
 
 ## Export
 - AudioGram  
-_Man kann neu eine Stelle des Podcasts als kleines Video exportieren für Social Media, etc. Dazu eine Zeitselektion machen und im Export-Assistant ein Cover hinzufügen, dort den "Export MP4 Audiogram"-Button klicken und den Anweisungen folgen._
+_Man kann neu eine Stelle des Podcasts als kleines Video exportieren für Social Media, etc. Dazu eine Zeitselektion machen und im Export-Assistant ein Cover hinzufügen, dort den "Export MP4 Audiogram"-Button klicken und den Anweisungen folgen._  
+_5.1.1: Audiogramme rendern nun bedeutend schneller_  
+_5.1.1: Der eingegebene Titel hat nun einen Dropshadow, so dass der Text besser auf verschiedenen Untergründen zu sehen sein sollte.
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 - M4A-Export  
@@ -63,6 +77,8 @@ _Es gibt jetzt die Möglichkeit einen Sound abspielen zu lassen, wenn das Render
 
 - Skip Loop Playback, retain view when Follow Mode is off  
 _Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausgeführt. Das kann unerwünscht sein wenn man das Ende der Time-Selection passend zurecht schieben möchte, nicht den Anfang. Daher gibt es nun weitere Versionen der Action, die den eingestellten View erhalten, wenn der Follow-Mode ausgeschaltet ist. Diese haben "retain view" im Namen. gewünscht von Tim Pritlove_
+- 5.1.1: Ctrl+rechts  
+_Während der Wiedergabe sprang nur der Editcursor, nicht der Playcursor weiter, im Gegensatz zu Ctrl+links. Das ist nun gefixt. - danke an Malik Aziz_  
 
 ## Recording
 - Muting von Tracks während der Aufnahme  
