@@ -56,7 +56,7 @@ _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde n
 - AudioGram  
 _Man kann neu eine Stelle des Podcasts als kleines Video exportieren für Social Media, etc. Dazu eine Zeitselektion machen und im Export-Assistant ein Cover hinzufügen, dort den "Export MP4 Audiogram"-Button klicken und den Anweisungen folgen._  
 _5.1.1: Audiogramme rendern nun bedeutend schneller_  
-_5.1.1: Der eingegebene Titel hat nun einen Dropshadow, so dass der Text besser auf verschiedenen Untergründen zu sehen sein sollte.
+_5.1.1: Der eingegebene Titel hat nun einen Dropshadow, so dass der Text besser auf verschiedenen Untergründen zu sehen sein sollte._
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 - M4A-Export  
