@@ -21,7 +21,8 @@ _Unter Linux war die Anzeige von Ultraschall noch nicht so ganz rund. Jetzt sind
 
 - 5.1.1: Track- und Projecttemplates  
 _Die Templates wurden vom Installer bisher in ein Backup verschoben. Ab der 5.1.1 bleiben diese nun erhalten. - danke an Heiko Panjas_
-
+- 5.1.1: Versionscheck  
+_Beim Start von Ultraschall nach der Installation warnen wir nun einmalig, wenn die falsche Reaper-Version installiert wurde, inklusive einem Link, wo die richtige Version von Reaper zu finden ist._
 
 ## User Interface und Dialoge
 
@@ -40,8 +41,6 @@ _Wenn man die Fenstergröße von unseren Dialogen geändert hat, so wurde der In
 _Beim Einstellen eines Skalierungsfaktors>2, wurden die Guis wieder in 1-facher Größe angezeigt. Jetzt wird die Größe auf 2-fach angepasst._
 - Typo in Prepare all tracks for editing-dialog  
 _Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shure" soll, obwohl es "make sure" heißen sollte. gefixt von phako_
-- 5.1.1: Versionscheck  
-_Beim Start von Ultraschall nach der Installation warnen wir nun einmalig, wenn die falsche Reaper-Version installiert wurde, inklusive einem Link, wo die richtige Version von Reaper zu finden ist._
 
 ## Ultraclock  
 - LUFS-Lautheits-Messung  
