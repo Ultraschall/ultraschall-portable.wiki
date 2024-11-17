@@ -26,7 +26,7 @@ _Die Templates wurden vom Installer bisher in ein Backup verschoben. Ab der 5.1.
 ## User Interface und Dialoge
 
 - Hilfe und Anleitung  
-_Alle Dialoge von uns haben nun einen Hilfe-Button, der direkt zur passenden Seite im Ultraschall Handbuch führt. Das Handbuch ist jetzt auch verlinkt im Podcast-Menü > Help and Documentation > Open Ultraschall User Guide._
+_Alle Dialoge von uns haben nun einen Hilfe-Button, der direkt zur passenden Seite im [Ultraschall Handbuch](https://ultraschall.github.io/ultraschall-manual/) führt. Das Handbuch ist jetzt auch verlinkt im Podcast-Menü > Help and Documentation > Open Ultraschall User Guide._
 - LUFS-Monitoring  
 _Kosmetische Veränderungen für Non-Retina Auflösungen._
 - Warnung vor gemuteten Tracks  
