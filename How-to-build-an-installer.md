@@ -20,3 +20,9 @@ https://github.com/Ultraschall/ultraschall-installer/releases
 
 Bei Gefallen bitte das tag v5.1 dran, Assets runterladen und ab auf die Website damit. Fertig!  
 ![c](https://github.com/user-attachments/assets/98080a42-034d-4419-bdbc-5a9c12979ca7)
+
+
+**_Updaten der Versionssnummer:_**
+Im Develop-Branch des Installers durch alle Dateien schauen, wo die alte Versionssnummer vorhanden ist(z.B. 5.1.1) und diese durch die Neue ersetzen.
+Dann nen PR des develop-Branchs für den Main-Branch vorbereiten(der PR kann erste gemerged werden, wenn der PR reviewed wurde!
+Dann mergen und alles ist fertig.
