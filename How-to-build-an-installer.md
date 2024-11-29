@@ -1,16 +1,16 @@
 Auf https://github.com/Ultraschall/ultraschall-installer/actions gehen.
 
-_Pre-release-Installer:_  
+__Pre-release-Installer:__  
 Dort kann man links auf Build klicken. Auf der sich öffnenden Seite klickt man auf Run Workflow rechts.  
 ![image](https://github.com/user-attachments/assets/5f57c340-7bd0-475e-99d6-3b50523175a3)
 
 Dort wählt man entweder develop aus für den develop-Branch des installers(wenn Ihr Änderungen am Installer testen wollt, bevor sie in den Main-Branch des Installers gemerged werden), oder Main-Branch, wenn alle Änderungen des develop-Branches gemerged wurden. Das Builden dauert ca 4-5 Minuten.  
 
 Danach auf Releases gehen um dort herunterzuladen: https://github.com/Ultraschall/ultraschall-installer/releases  
-_!!!WICHTIG!!!:_ Die Installer sind nicht immer alle korrekt sortiert, sprich, der Installer ganz oben kann ein älterer sein, daher nachschauen, von wann der Installer ist. Der der erst ein paar Minuten alt ist, ist der Richtige.  
+_**!!!WICHTIG!!!:**_ Die Installer sind nicht immer alle korrekt sortiert, sprich, der Installer ganz oben kann ein älterer sein, daher nachschauen, von wann der Installer ist. Der der erst ein paar Minuten alt ist, ist der Richtige.  
 
 
-_Final Installer:_  
+__Final Installer:__  
 Auf https://github.com/Ultraschall/ultraschall-installer/actions gehen, dann:  
 ![a](https://github.com/user-attachments/assets/101dd94d-482f-4b66-9899-0322eaf77a01)
 
