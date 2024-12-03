@@ -93,6 +93,8 @@ _Es gibt eine neue Action, die manuelles Ducking von Tracks in der Post-Produkti
 In die Volume-Automationsspuren der gewähtlten Tracks werden nun Lautstärkepunkte eingezeichnet und der ausgewählte Zeitbereich herabgesenkt um 8dB. gewünscht von tomtjes_
 - Mute Actions  
 _Manchmal wurden in der Nachbearbeitung Mute-Punkte nicht ordentlich in die Mute-Spuren gesetzt, was zu kaputten Mute-Spuren führen konnte. Das ist nun behoben._
+- 5.1.1: Ctrl+T stellt Tracks nicht mehr scharf  
+Wenn man Ctrl/Cmd+T auswählt, so werden neue Tracks nur noch scharf gestellt, wenn man noch nicht Prepare all Tracks for Editing gemacht hat. - gewünscht von Max Jacob Ost  
 
 ## Ripple Cut und Outtakes
 - Outtakes  
