@@ -86,7 +86,7 @@ _Während der Wiedergabe sprang nur der Editcursor, nicht der Playcursor weiter,
 _Es ist jetzt möglich Huster oder Ähnliches schon während der Aufnahme zu muten. Dazu eine Zeitselektion machen, die Maus über den Track bewegen wo gemutet werden soll und dann Alt+Y, was die Action "Time Selection: Mute track under mouse within time-selection(Ultraschall)" auslöst. So kann man Arbeit aus der Post-Produktion schon während der Aufnahme erledigen.   
 Es gibt auch als Alternative eine Action namens "Time Selection: Mute selected tracks within time-selection(Ultraschall)", die das Muten der Time-Selektion auf ausgewählten Tracks macht und man sich auch auf einen Shortcut setzen kann. gewünscht von Malik Aziz_
 - Ripple Insert Recording  
-_Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_
+_Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_  
 _5.1.1: Es wurden keine sauberen Undo-Punkte erzeugt, so dass Undo und Redo Marker und Items im Projekt unvorhergesehen verschieben konnte. Das ist nun behoben, so dass mit zweimal Undo die Aufnahme rückgängig und zweimal Redo die Aufnahme wieder hergestellt werden kann._
 
 ## Post Produktion
