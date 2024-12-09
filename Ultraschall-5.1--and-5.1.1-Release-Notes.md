@@ -60,7 +60,7 @@ _5.1.1: Der eingegebene Titel hat nun einen Dropshadow, so dass der Text besser 
 _5.1.1: Es gibt nun die Action "Export: Render regions as audiogram(Ultraschall)", die alle Regions als Audiogramme auf einem Schlag exportiert.
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
-_5.1.1: die Presets erscheinen jetzt direkt im Menü und nicht mehr im UNtermenü. - gewünscht von Malik Aziz_
+_5.1.1: die Presets erscheinen jetzt direkt im Menü und nicht mehr im Untermenü. - gewünscht von Malik Aziz_
 - M4A-Export  
 _Unter Windows kann man jetzt auch m4a als Audioformat exportieren._
 - Render Presets  
