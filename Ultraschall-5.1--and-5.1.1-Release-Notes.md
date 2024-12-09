@@ -49,7 +49,8 @@ _Für die LUFS-Messung wird man nun aufgefordert in die Clock reinzuklicken um d
 _Wenn man auf die Projektzeit klickt, kann man nun toggeln zwischen aktueller und noch restlicher Projektzeit._
 - Bugfixes  
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
- öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._  
+ öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._   
+_5.1.1: Einstellungen wurden nicht gespeichert(Regression aus 5.1) - das ist nun behoben_
 
 ## Export
 - AudioGram  
@@ -86,6 +87,7 @@ _Es ist jetzt möglich Huster oder Ähnliches schon während der Aufnahme zu mut
 Es gibt auch als Alternative eine Action namens "Time Selection: Mute selected tracks within time-selection(Ultraschall)", die das Muten der Time-Selektion auf ausgewählten Tracks macht und man sich auch auf einen Shortcut setzen kann. gewünscht von Malik Aziz_
 - Ripple Insert Recording  
 _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_
+_5.1.1: Es wurden keine sauberen Undo-Punkte erzeugt, so dass Undo und Redo Marker und Items im Projekt unvorhergesehen verschieben konnte. Das ist nun behoben, so dass mit zweimal Undo die Aufnahme rückgängig und zweimal Redo die Aufnahme wieder hergestellt werden kann._
 
 ## Post Produktion
 - Manuelles Ducking von Tracks  
