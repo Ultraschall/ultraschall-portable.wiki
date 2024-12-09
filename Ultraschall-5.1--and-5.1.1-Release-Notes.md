@@ -87,7 +87,7 @@ _Es ist jetzt möglich Huster oder Ähnliches schon während der Aufnahme zu mut
 Es gibt auch als Alternative eine Action namens "Time Selection: Mute selected tracks within time-selection(Ultraschall)", die das Muten der Time-Selektion auf ausgewählten Tracks macht und man sich auch auf einen Shortcut setzen kann. gewünscht von Malik Aziz_
 - Ripple Insert Recording  
 _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_  
-_5.1.1: Es wurden keine sauberen Undo-Punkte erzeugt, so dass Undo und Redo Marker und Items im Projekt unvorhergesehen verschieben konnte. Das ist nun behoben, so dass mit zweimal Undo die Aufnahme rückgängig und zweimal Redo die Aufnahme wieder hergestellt werden kann._
+_5.1.1: Es wurden keine sauberen Undo-Punkte erzeugt, so dass Undo und Redo Marker und Items im Projekt unvorhergesehen verschieben konnte. Das ist nun behoben, so dass mit ein paar Mal Undo die Aufnahme rückgängig und ein paar Mal Redo die Aufnahme wieder hergestellt werden kann._
 
 ## Post Produktion
 - Manuelles Ducking von Tracks  
