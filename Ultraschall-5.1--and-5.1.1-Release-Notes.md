@@ -35,12 +35,14 @@ _Die Warnung vorm Rendern, dass es gemutete Tracks gibt, zeigt nun auch an, wenn
 - Sanfter ZoomOut  
 _Wenn man bisher herausgezoomt hat, so sprangen die Zoomstufen in großen Schritten von einer Stunde zu zwei Stunden zu vier Stunden, etc.
 Zoomen ist jetzt sanfter, wenn man weiter herauszoomt, so dass die Sprünge nicht mehr so groß sind. Die Feinheit des Zoom-Out kann in den Settings eingestellt werden. gewünscht von Simon_
-- Gui refresh  
+- Gui Refresh  
 _Wenn man die Fenstergröße von unseren Dialogen geändert hat, so wurde der Inhalt nicht neu gezeichnet. Das ist nun behoben, so dass die Fenster verkleinern/vergrößern kein Problem mehr darstellt._
 - Anpassung der Skalierung  
 _Beim Einstellen eines Skalierungsfaktors>2, wurden die Guis wieder in 1-facher Größe angezeigt. Jetzt wird die Größe auf 2-fach angepasst._
 - Typo in Prepare all tracks for editing-dialog  
 _Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shure" soll, obwohl es "make sure" heißen sollte. gefixt von phako_
+- Soundcheck  
+_5.1.2: Die Größe des Soundcheck-Fensters wird nicht mehr forciert, da das Verhalten auf Linux zu Problemen geführt hat._
 
 ## Ultraclock  
 - LUFS-Lautheits-Messung  
@@ -58,6 +60,7 @@ _Man kann neu eine Stelle des Podcasts als kleines Video exportieren für Social
 _5.1.1: Audiogramme rendern nun bedeutend schneller_  
 _5.1.1: Der eingegebene Titel hat nun einen Dropshadow, so dass der Text besser auf verschiedenen Untergründen zu sehen sein sollte._  
 _5.1.1: Es gibt nun die Action "Export: Render regions as audiogram(Ultraschall)", die alle Regions als Audiogramme auf einem Schlag exportiert._
+_5.1.2: Kapitelmarkenbilder werden nicht mehr "geisterhaft" in Audiogrammen reingerechnet(Regression aus 5.1.1)
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 _5.1.1: die Presets erscheinen jetzt direkt im Menü und nicht mehr im Untermenü. - gewünscht von Malik Aziz_
@@ -108,6 +111,9 @@ _Es gibt jetzt die Möglichkeit zu verhindern, dass Tracks, die auf "Lock track 
 _Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde die Abspielposition im Audio beibehalten um ein unterbrechungsfreies, weiteres Abhören zu ermöglichen. Hinzugekommen ist ein neuer Modus, der immer nochmal ein paar Sekunden vor dem grad gemachten Schnitt zurück springt, so dass man ihn nochmal anhören kann. Dieser Modus kann in den Settings ein/aus geschaltet werden. Es wird die "Preroll time preview" aus den Ultraschall-Settings verwendet für die Anzahl Sekunden, die vor den Schnitt gesprungen wird. gewünscht von nitramred_
 - View bleibt erhalten, wenn Follow Mode aus ist  
 _Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
+- RippleCut  
+_5.1.2: Ripple Cut konnte Items ohne aktiven Take(z.B. Text-Items) nicht schneiden. Das ist nun behoben. (Regression aus 5.1)_
+
 
 ## Marker Management  
 - Chaptermarker Import  
