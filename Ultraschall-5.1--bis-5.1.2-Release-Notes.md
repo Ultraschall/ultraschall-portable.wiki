@@ -60,7 +60,8 @@ _Man kann neu eine Stelle des Podcasts als kleines Video exportieren für Social
 _5.1.1: Audiogramme rendern nun bedeutend schneller_  
 _5.1.1: Der eingegebene Titel hat nun einen Dropshadow, so dass der Text besser auf verschiedenen Untergründen zu sehen sein sollte._  
 _5.1.1: Es gibt nun die Action "Export: Render regions as audiogram(Ultraschall)", die alle Regions als Audiogramme auf einem Schlag exportiert._  
-_5.1.2: Kapitelmarkenbilder werden nicht mehr "geisterhaft" in Audiogrammen reingerechnet(Regression aus 5.1.1)_
+_5.1.2: Kapitelmarkenbilder werden nicht mehr "geisterhaft" in Audiogrammen reingerechnet(Regression aus 5.1.1)_  
+_5.1.2: Wenn man alle Regions als Audiogramme exportierte und auswählte dass der Exportordner geöffnet werden sollte, erschien eine Fehlermeldung. Dies ist nun behoben._  
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 _5.1.1: die Presets erscheinen jetzt direkt im Menü und nicht mehr im Untermenü. - gewünscht von Malik Aziz_
