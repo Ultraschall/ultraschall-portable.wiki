@@ -121,6 +121,7 @@ _5.1.2: Ripple Cut konnte Items ohne aktiven Take(z.B. Text-Items) nicht schneid
 _Es können jetzt mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben.
 Mit der Action "Markers: Import edit-markers from mediafile as markers(Ultraschall)" erzeugt der Import Edit-Marker.
 Beide Actions sind auch im Podcast-Menü verfügbar._
+_5.1.2: Kapitelmarkenimport setzte die Marker an die Position des nächsten Markers, nicht des aktuellen Markers. Das ist nun behoben. Danke an Joram_
 - Go to Next Marker  
 _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen._
 - Edit Marker  
