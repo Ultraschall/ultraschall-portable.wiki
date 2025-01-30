@@ -83,8 +83,9 @@ _Es gibt jetzt die Möglichkeit einen Sound abspielen zu lassen, wenn das Render
 
 - Skip Loop Playback, retain view when Follow Mode is off  
 _Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausgeführt. Das kann unerwünscht sein wenn man das Ende der Time-Selection passend zurecht schieben möchte, nicht den Anfang. Daher gibt es nun weitere Versionen der Action, die den eingestellten View erhalten, wenn der Follow-Mode ausgeschaltet ist. Diese haben "retain view" im Namen. gewünscht von Tim Pritlove_
-- 5.1.1: Ctrl+rechts  
-_Während der Wiedergabe sprang nur der Editcursor, nicht der Playcursor weiter, im Gegensatz zu Ctrl+links. Das ist nun gefixt. - danke an Malik Aziz_  
+- Ctrl+rechts  
+_5.1.1: Während der Wiedergabe sprang nur der Editcursor, nicht der Playcursor weiter, im Gegensatz zu Ctrl+links. Das ist nun gefixt. - danke an Malik Aziz_    
+_5.1.2: Während Wiedergabe sprang der Playcursor nur zum nächsten Marker rechts vom Edit-Cursor. Jetzt springt es zum nächsten Marker rechts vom Playcursor. Wenn Wiedergabe gestopped ist, springt es weiterhin zum nächsten Cursor rechts vom Edit-Cursor. - danke an Malik Aziz_  
 
 ## Recording
 - Muting von Tracks während der Aufnahme  
