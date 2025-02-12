@@ -42,7 +42,9 @@ _Beim Einstellen eines Skalierungsfaktors>2, wurden die Guis wieder in 1-facher 
 - Typo in Prepare all tracks for editing-dialog  
 _Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shure" soll, obwohl es "make sure" heißen sollte. gefixt von phako_
 - Soundcheck  
-_5.1.2: Die Größe des Soundcheck-Fensters wird nicht mehr forciert, da das Verhalten auf Linux zu Problemen geführt hat._
+_5.1.2: Die Größe des Soundcheck-Fensters wird nicht mehr forciert, da das Verhalten auf Linux zu Problemen geführt hat._  
+- Toolbar Buttons  
+_5.1.2: Follow-Mode und Mouse-Over-Mode-Buttons wurden nicht korrekt umgestellt auf richtigen Modus, wenn man zwischen Tabs hin und her wechselte, das ist nun behoben (gemeldet von nitramred)_  
 
 ## Ultraclock  
 - LUFS-Lautheits-Messung  
