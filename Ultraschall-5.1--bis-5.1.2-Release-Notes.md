@@ -64,6 +64,7 @@ _5.1.1: Der eingegebene Titel hat nun einen Dropshadow, so dass der Text besser 
 _5.1.1: Es gibt nun die Action "Export: Render regions as audiogram(Ultraschall)", die alle Regions als Audiogramme auf einem Schlag exportiert._  
 _5.1.2: Kapitelmarkenbilder werden nicht mehr "geisterhaft" in Audiogrammen reingerechnet(Regression aus 5.1.1)_  
 _5.1.2: Wenn man alle Regions als Audiogramme exportierte und auswählte dass der Exportordner geöffnet werden sollte, erschien eine Fehlermeldung. Dies ist nun behoben._  
+_5.1.2: Unter Umständen konnte eine kryptische Fehlermeldung angezeigt werden wenn es Probleme beim Laden der Covergrafik gab. Es wird jetzt eine sinnvolle Fehlermeldung angezeigt. gemeldet von Karl Urban_
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 _5.1.1: die Presets erscheinen jetzt direkt im Menü und nicht mehr im Untermenü. - gewünscht von Malik Aziz_
@@ -80,6 +81,11 @@ _Im Menü Podcast > Chapter markers gibt es jetzt einen Menüpunkt namens "Expor
 _Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt neu eingegebene Kapitelmarken-URLs. Somit ist der Import von Kapitelmarken mit Urls etwas leichter für PodLove. gewünscht von d33pjs_
 - Render Fertig-Ping  
 _Es gibt jetzt die Möglichkeit einen Sound abspielen zu lassen, wenn das Rendering fertig ist/abgebrochen wird. Dazu in den Settings den Punkt "Ping sound when render is finished/aborted" anwählen. gewünscht von Einigen über die Jahre_
+
+## Aufnahme  
+- Tape Mode  
+_5.1.2: Wenn man eine Aufnahme an einer Stelle gestartet hat, wo bereits Aufnahmen existierten, wurden sogenannte Takes erzeugt, sprich, die Aufnahmen wurden aufgeteilt in die alte und die neue Aufnahme untereinander, so dass man die beste Aufnahme auswählen konnte. Das hat über die Jahre zu vielen Verwirrungen geführt. Wir haben daher nun Tape Mode aktiviert, bei dem die Aufnahme einfach in die bestehende Aufnahme eingefügt wird, als hätte man die vorherige Aufnahme zerschnitten, verschoben und eine neue Aufnahme dazwischen gepackt. Das sollte weitaus intuitiver für die Meisten sein.
+Wer das alte Verhalten haben möchte, startet in der Actionliste einfach die Action "Options: New recording splits existing items and adds takes (default)"_
 
 ## Navigation
 
@@ -134,6 +140,7 @@ _Wenn man zwischen Projekt-Tabs hin und her gewechselt hat, so konnte es sein, d
 Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über einen Marker wandert. Dies ist behoben. gemeldet von Philipp Weißmann_
 - Marker Dashboard   
 _Wenn man als Kapitelmarkenbild ein anderes Format genutzt hat als die unterstützten .png oder .jpg, dann erschien eine kryptische Fehlermeldung. Das ist nun behoben. gemeldet von Malik Aziz_
+_5.1.2: Bei Takes ohne Source-Datei konnte es zu einem Crash kommen. Das ist nun behoben. gemeldet von Thomas Kahle_
 
 ## MagicRouting
 _Beim Start wurde MagicRouting automatisch eingeschaltet. Das konnte dazu führen, dass beim Start Routings im zuletzt (wieder)-geöffneten Projekt überschrieben wurden. Es gibt nun eine Einstellung in den Settings, "Always start MagicRouting at startup", mit der man das automatische Einschalten von MagicRouting ausschalten kann.
