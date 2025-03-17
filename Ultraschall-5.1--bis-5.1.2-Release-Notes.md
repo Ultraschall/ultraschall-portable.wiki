@@ -81,6 +81,8 @@ _Im Menü Podcast > Chapter markers gibt es jetzt einen Menüpunkt namens "Expor
 _Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt neu eingegebene Kapitelmarken-URLs. Somit ist der Import von Kapitelmarken mit Urls etwas leichter für PodLove. gewünscht von d33pjs_
 - Render Fertig-Ping  
 _Es gibt jetzt die Möglichkeit einen Sound abspielen zu lassen, wenn das Rendering fertig ist/abgebrochen wird. Dazu in den Settings den Punkt "Ping sound when render is finished/aborted" anwählen. gewünscht von Einigen über die Jahre_
+- Playrate  
+_5.1.2: vorm Rendern wird nun die Playrate immer auf 1.0-fach zurück gestellt, so dass das gerenderte Audio nicht mehr kaputt ist. Das ging zwar vorher auch schon, war jedoch nicht so stabil und sollte nun immer laufen. Auch beim Rendern von Audiogrammen wird die Playrate zurück gestellt. - gewünscht von Malik Aziz_
 
 ## Aufnahme  
 - Tape Mode  
