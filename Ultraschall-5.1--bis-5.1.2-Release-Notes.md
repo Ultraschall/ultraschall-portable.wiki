@@ -52,7 +52,7 @@ _Für die LUFS-Messung wird man nun aufgefordert in die Clock reinzuklicken um d
 - Projektzeit-Toggle  
 _Wenn man auf die Projektzeit klickt, kann man nun toggeln zwischen aktueller und noch restlicher Projektzeit._
 - Accessibility  
-_5.1.2: Die Uhr ist nun accessible. Einfach die Action "View: Set Keyboardfocus to ULTRASCHALL Clock (helpful for Osara users) (Ultraschall)" ausführen, dann ist die Ultraclock auch per Tastatur steuerbar, bis woanders hingeklickt wird. Die fokussierten Elemente werden auch an Screen Reader gemeldet. Auch das Hovern über Elemente der Uhr wird an Screen Reader gemeldet. Benötigt die Osara-Extension dafür: [Osara](https://osara.reaperaccessibility.com/)_ 
+_5.1.2: Die Uhr ist nun accessible. Einfach die Action "View: Set Keyboardfocus to ULTRASCHALL Clock (helpful for Osara users) (Ultraschall)" ausführen, dann ist die Ultraclock auch per Tastatur steuerbar, bis woanders hingeklickt oder ESC gedrückt wird. Die fokussierten Elemente werden auch an Screen Reader gemeldet. Auch das Hovern über Elemente der Uhr wird an Screen Reader gemeldet. Benötigt die Osara-Extension dafür: [Osara](https://osara.reaperaccessibility.com/)_ 
 - Highlighting  
 _5.1.2: Die anklickbaren Elemente werden nun gehighlighted durch heller werden und durch eine Veränderung des Mauscursors._
 - Bugfixes  
