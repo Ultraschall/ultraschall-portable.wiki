@@ -51,12 +51,12 @@ _5.1.2: Follow-Mode und Mouse-Over-Mode-Buttons wurden nicht korrekt umgestellt 
 _Für die LUFS-Messung wird man nun aufgefordert in die Clock reinzuklicken um die Messung zu aktivieren. Das erspart zusätzliche, manuelle Schritte, die bislang notwendig waren._
 - Projektzeit-Toggle  
 _Wenn man auf die Projektzeit klickt, kann man nun toggeln zwischen aktueller und noch restlicher Projektzeit._
+- _5.1.2: Accessibility: Uhr ist nun accessible. Einfach die Action "View: Set Keyboardfocus to ULTRASCHALL Clock (helpful for Osara users) (Ultraschall)" ausführen, dann ist die Ultraclock auch per Tastatur steuerbar, bis woanders hingeklickt wird. Die fokussierten Elemente werden auch an Screen Reader gemeldet. Auch das Hovern über Elemente der Uhr wird an Screen Reader gemeldet. Benötigt die Osara-Extension dafür: https://osara.reaperaccessibility.com/ _  
+- _5.1.2: Die anklickbaren Elemente werden nun gehighlighted durch heller werden und durch eine Veränderung des Mauscursors._
 - Bugfixes  
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
  öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._   
 _5.1.1: Einstellungen wurden nicht gespeichert(Regression aus 5.1) - das ist nun behoben_
-_5.1.2: Accessibility: Uhr ist nun accessible. Einfach die Action "View: Set Keyboardfocus to ULTRASCHALL Clock (helpful for Osara users) (Ultraschall)" ausführen, dann ist die Ultraclock auch per Tastatur steuerbar, bis woanders hingeklickt wird. Die fokussierten Elemente werden auch an Screen Reader gemeldet. Auch das Hovern über Elemente der Uhr wird an Screen Reader gemeldet. Benötigt die Osara-Extension dafür: https://osara.reaperaccessibility.com/ _  
-_5.1.2: Die anklickbaren Elemente werden nun gehighlighted durch heller werden und durch eine Veränderung des Mauscursors._
 
 ## Export
 - AudioGram  
