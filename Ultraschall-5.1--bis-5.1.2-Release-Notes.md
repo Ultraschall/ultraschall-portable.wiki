@@ -45,6 +45,7 @@ _Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shur
 _5.1.2: Die Größe des Soundcheck-Fensters wird nicht mehr forciert, da das Verhalten auf Linux zu Problemen geführt hat._  
 - Toolbar Buttons  
 _5.1.2: Follow-Mode und Mouse-Over-Mode-Buttons wurden nicht korrekt umgestellt auf richtigen Modus, wenn man zwischen Tabs hin und her wechselte, das ist nun behoben (gemeldet von nitramred)_  
+_5.1.2: Das Reaper-Fenster war nicht maximiert beim Erststart, das ist nun behoben(Regression aus 5.1)_
 
 ## Ultraclock  
 - LUFS-Lautheits-Messung  
@@ -129,6 +130,7 @@ _Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde di
 _Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
 - RippleCut  
 _5.1.2: Ripple Cut konnte Items ohne aktiven Take(z.B. Text-Items) nicht schneiden. Das ist nun behoben. (Regression aus 5.1)_
+_5.1.2: Ripple Cut hat die Item-Auswahl nicht entfernt, was schnelles bearbeiten von Items umständlich gemacht hat. Das ist nun behoben. (Regression aus 5.1)
 
 
 ## Marker Management  
