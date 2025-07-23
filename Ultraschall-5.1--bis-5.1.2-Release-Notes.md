@@ -90,6 +90,8 @@ _Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt neu einge
 _Es gibt jetzt die Möglichkeit einen Sound abspielen zu lassen, wenn das Rendering fertig ist/abgebrochen wird. Dazu in den Settings den Punkt "Ping sound when render is finished/aborted" anwählen. gewünscht von Einigen über die Jahre_
 - Playrate  
 _5.1.2: vorm Rendern wird nun die Playrate immer auf 1.0-fach zurück gestellt, so dass das gerenderte Audio nicht mehr kaputt ist. Das ging zwar vorher auch schon, war jedoch nicht so stabil und sollte nun immer laufen. Auch beim Rendern von Audiogrammen wird die Playrate zurück gestellt. - gewünscht von Malik Aziz_
+- Export von MP3-Metadaten ins Clipboard  
+_5.1.2: es gibt nun eine Action "Export: Get metadata from file and store it into the clipboard(Ultraschall)", die es einem ermöglicht die Metadaten einer MP3-Datei ins Clipboard zu packen. Optional kann man auch die Covergrafik exportieren. Auch verfügbar im Podcast-Menü.
 
 ## Aufnahme  
 - Tape Mode  
