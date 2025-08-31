@@ -25,6 +25,8 @@ _Unter Linux war die Anzeige von Ultraschall noch nicht so ganz rund. Jetzt sind
 _Die Templates wurden vom Installer bisher in ein Backup verschoben. Ab der 5.1.1 bleiben diese nun erhalten. - danke an Heiko Panjas_
 - 5.1.1: Versionscheck  
 _Beim Start von Ultraschall nach der Installation warnen wir nun einmalig, wenn die falsche Reaper-Version installiert wurde, inklusive einem Link, wo die richtige Version von Reaper zu finden ist._
+- 5.1.2: Rosetta
+_Der Installer verlangt auf MacOS nicht mehr eine Rosetta-Installation._  
 
 ## User Interface und Dialoge
 
