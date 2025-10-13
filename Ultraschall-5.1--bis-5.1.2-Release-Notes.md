@@ -73,6 +73,7 @@ _5.1.1: Der eingegebene Titel hat nun einen Dropshadow, so dass der Text besser 
 _5.1.1: Es gibt nun die Action "Export: Render regions as audiogram(Ultraschall)", die alle Regions als Audiogramme auf einem Schlag exportiert._  
 _5.1.2: Kapitelmarkenbilder werden nicht mehr "geisterhaft" in Audiogrammen reingerechnet(Regression aus 5.1.1)_  
 _5.1.2: Wenn man alle Regions als Audiogramme exportierte und auswählte dass der Exportordner geöffnet werden sollte, erschien eine Fehlermeldung. Dies ist nun behoben._  
+_5.1.2: Es gibt nun Portrait(9:16), Landscape(16:9) und Quadratisch(1:1) als Exportmodi._
 _5.1.2: Unter Umständen konnte eine kryptische Fehlermeldung angezeigt werden wenn es Probleme beim Laden der Covergrafik gab. Es wird jetzt eine sinnvolle Fehlermeldung angezeigt. gemeldet von Karl Urban_
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
@@ -115,6 +116,7 @@ Es gibt auch als Alternative eine Action namens "Time Selection: Mute selected t
 - Ripple Insert Recording  
 _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_  
 _5.1.1: Es wurden keine sauberen Undo-Punkte erzeugt, so dass Undo und Redo Marker und Items im Projekt unvorhergesehen verschieben konnte. Das ist nun behoben, so dass mit ein paar Mal Undo die Aufnahme rückgängig und ein paar Mal Redo die Aufnahme wieder hergestellt werden kann._
+_5.1.2: Das muten mit Alt+Y konnte manchmal kaputte Mutespuren erzeugen. Das ist nun gefixt._
 
 ## Post Produktion
 - Manuelles Ducking von Tracks  
