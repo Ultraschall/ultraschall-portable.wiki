@@ -138,7 +138,7 @@ _Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde di
 _Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
 - RippleCut  
 _5.1.2: Ripple Cut konnte Items ohne aktiven Take(z.B. Text-Items) nicht schneiden. Das ist nun behoben. (Regression aus 5.1)_
-_5.1.2: Ripple Cut hat die Item-Auswahl nicht entfernt, was schnelles bearbeiten von Items umständlich gemacht hat. Das ist nun behoben. (Regression aus 5.1)
+_5.1.2: Ripple Cut hat die Item-Auswahl nicht entfernt, was schnelles bearbeiten von Items umständlich gemacht hat. Das ist nun behoben. (Regression aus 5.1)_
 
 
 ## Marker Management  
