@@ -156,7 +156,7 @@ _Mit Shift+E kann man jetzt einen Edit-Marker anlegen, dem man eine Kurzbeschrei
 _Wenn man zwischen Projekt-Tabs hin und her gewechselt hat, so konnte es sein, dass der Marker-Sound abgespielt wurde, wenn diese Option aktiviert war.
 Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über einen Marker wandert. Dies ist behoben. gemeldet von Philipp Weißmann_
 - Marker Dashboard   
-_Wenn man als Kapitelmarkenbild ein anderes Format genutzt hat als die unterstützten .png oder .jpg, dann erschien eine kryptische Fehlermeldung. Das ist nun behoben. gemeldet von Malik Aziz_
+_Wenn man als Kapitelmarkenbild ein anderes Format genutzt hat als die unterstützten .png oder .jpg, dann erschien eine kryptische Fehlermeldung. Das ist nun behoben. gemeldet von Malik Aziz_  
 _5.1.2: Bei Takes ohne Source-Datei konnte es zu einem Crash kommen. Das ist nun behoben. gemeldet von Thomas Kahle_
 
 ## MagicRouting
