@@ -9,6 +9,7 @@ _mit 1.663 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programm
 _Update auf Version v2.13.2.0_  
 - JS-Extension  
 _Update auf 1.3.10.0_  
+- 5.2: Update Reaper-Version auf 7.78
 
 ## Linux Version  
 - Es gibt nun eine Version für Linux.  
@@ -25,7 +26,7 @@ _Unter Linux war die Anzeige von Ultraschall noch nicht so ganz rund. Jetzt sind
 _Die Templates wurden vom Installer bisher in ein Backup verschoben. Ab der 5.1.1 bleiben diese nun erhalten. - danke an Heiko Panjas_
 - 5.1.1: Versionscheck  
 _Beim Start von Ultraschall nach der Installation warnen wir nun einmalig, wenn die falsche Reaper-Version installiert wurde, inklusive einem Link, wo die richtige Version von Reaper zu finden ist._
-- 5.1.2: Rosetta
+- 5.2: Rosetta
 _Der Installer verlangt auf MacOS nicht mehr eine Rosetta-Installation._  
 
 ## User Interface und Dialoge
@@ -46,10 +47,10 @@ _Beim Einstellen eines Skalierungsfaktors>2, wurden die Guis wieder in 1-facher 
 - Typo in Prepare all tracks for editing-dialog  
 _Im Dialog von Prepare all tracks for editing wurde gefragt, dass man "make shure" soll, obwohl es "make sure" heißen sollte. gefixt von phako_
 - Soundcheck  
-_5.1.2: Die Größe des Soundcheck-Fensters wird nicht mehr forciert, da das Verhalten auf Linux zu Problemen geführt hat._  
+_5.2: Die Größe des Soundcheck-Fensters wird nicht mehr forciert, da das Verhalten auf Linux zu Problemen geführt hat._  
 - Toolbar Buttons  
-_5.1.2: Follow-Mode und Mouse-Over-Mode-Buttons wurden nicht korrekt umgestellt auf richtigen Modus, wenn man zwischen Tabs hin und her wechselte, das ist nun behoben (gemeldet von nitramred)_  
-_5.1.2: Das Reaper-Fenster war nicht maximiert beim Erststart, das ist nun behoben(Regression aus 5.1)_
+_5.2: Follow-Mode und Mouse-Over-Mode-Buttons wurden nicht korrekt umgestellt auf richtigen Modus, wenn man zwischen Tabs hin und her wechselte, das ist nun behoben (gemeldet von nitramred)_  
+_5.2: Das Reaper-Fenster war nicht maximiert beim Erststart, das ist nun behoben(Regression aus 5.1)_
 
 ## Ultraclock  
 - LUFS-Lautheits-Messung  
@@ -57,9 +58,9 @@ _Für die LUFS-Messung wird man nun aufgefordert in die Clock reinzuklicken um d
 - Projektzeit-Toggle  
 _Wenn man auf die Projektzeit klickt, kann man nun toggeln zwischen aktueller und noch restlicher Projektzeit._
 - Accessibility  
-_5.1.2: Die Uhr ist nun accessible. Einfach die Action "View: Set Keyboardfocus to ULTRASCHALL Clock (helpful for Osara users) (Ultraschall)" ausführen, dann ist die Ultraclock auch per Tastatur steuerbar, bis woanders hingeklickt oder ESC gedrückt wird. Die fokussierten Elemente werden auch an Screen Reader gemeldet. Auch das Hovern über Elemente der Uhr wird an Screen Reader gemeldet. Benötigt die Osara-Extension dafür: [Osara](https://osara.reaperaccessibility.com/)_ 
+_5.2: Die Uhr ist nun accessible. Einfach die Action "View: Set Keyboardfocus to ULTRASCHALL Clock (helpful for Osara users) (Ultraschall)" ausführen, dann ist die Ultraclock auch per Tastatur steuerbar, bis woanders hingeklickt oder ESC gedrückt wird. Die fokussierten Elemente werden auch an Screen Reader gemeldet. Auch das Hovern über Elemente der Uhr wird an Screen Reader gemeldet. Benötigt die Osara-Extension dafür: [Osara](https://osara.reaperaccessibility.com/)_ 
 - Highlighting  
-_5.1.2: Die anklickbaren Elemente werden nun gehighlighted durch heller werden und durch eine Veränderung des Mauscursors._
+_5.2: Die anklickbaren Elemente werden nun gehighlighted durch heller werden und durch eine Veränderung des Mauscursors._
 - Bugfixes  
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
  öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._   
@@ -71,10 +72,10 @@ _Man kann neu eine Stelle des Podcasts als kleines Video exportieren für Social
 _5.1.1: Audiogramme rendern nun bedeutend schneller_  
 _5.1.1: Der eingegebene Titel hat nun einen Dropshadow, so dass der Text besser auf verschiedenen Untergründen zu sehen sein sollte._  
 _5.1.1: Es gibt nun die Action "Export: Render regions as audiogram(Ultraschall)", die alle Regions als Audiogramme auf einem Schlag exportiert._  
-_5.1.2: Kapitelmarkenbilder werden nicht mehr "geisterhaft" in Audiogrammen reingerechnet(Regression aus 5.1.1)_  
-_5.1.2: Wenn man alle Regions als Audiogramme exportierte und auswählte dass der Exportordner geöffnet werden sollte, erschien eine Fehlermeldung. Dies ist nun behoben._  
-_5.1.2: Es gibt nun Portrait(9:16), Landscape(16:9) und Quadratisch(1:1) als Exportmodi._  
-_5.1.2: Unter Umständen konnte eine kryptische Fehlermeldung angezeigt werden wenn es Probleme beim Laden der Covergrafik gab. Es wird jetzt eine sinnvolle Fehlermeldung angezeigt. gemeldet von Karl Urban_
+_5.2: Kapitelmarkenbilder werden nicht mehr "geisterhaft" in Audiogrammen reingerechnet(Regression aus 5.1.1)_  
+_5.2: Wenn man alle Regions als Audiogramme exportierte und auswählte dass der Exportordner geöffnet werden sollte, erschien eine Fehlermeldung. Dies ist nun behoben._  
+_5.2: Es gibt nun Portrait(9:16), Landscape(16:9) und Quadratisch(1:1) als Exportmodi._  
+_5.2: Unter Umständen konnte eine kryptische Fehlermeldung angezeigt werden wenn es Probleme beim Laden der Covergrafik gab. Es wird jetzt eine sinnvolle Fehlermeldung angezeigt. gemeldet von Karl Urban_
 - Render Preset Auswahl    
 _Wenn man den Render as-Button in der Export-Toolbar klickt, erscheint ein Menü, in welchem man auswählen kann, mit welchem Render-Preset der Render to File-Dialog geöffnet werden soll. Man kann auch das zuletzt verwendete auswählen._
 _5.1.1: die Presets erscheinen jetzt direkt im Menü und nicht mehr im Untermenü. - gewünscht von Malik Aziz_
@@ -92,13 +93,13 @@ _Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt neu einge
 - Render Fertig-Ping  
 _Es gibt jetzt die Möglichkeit einen Sound abspielen zu lassen, wenn das Rendering fertig ist/abgebrochen wird. Dazu in den Settings den Punkt "Ping sound when render is finished/aborted" anwählen. gewünscht von Einigen über die Jahre_
 - Playrate  
-_5.1.2: vorm Rendern wird nun die Playrate immer auf 1.0-fach zurück gestellt, so dass das gerenderte Audio nicht mehr kaputt ist. Das ging zwar vorher auch schon, war jedoch nicht so stabil und sollte nun immer laufen. Auch beim Rendern von Audiogrammen wird die Playrate zurück gestellt. - gewünscht von Malik Aziz_
+_5.2: vorm Rendern wird nun die Playrate immer auf 1.0-fach zurück gestellt, so dass das gerenderte Audio nicht mehr kaputt ist. Das ging zwar vorher auch schon, war jedoch nicht so stabil und sollte nun immer laufen. Auch beim Rendern von Audiogrammen wird die Playrate zurück gestellt. - gewünscht von Malik Aziz_
 - Export von MP3-Metadaten ins Clipboard  
-_5.1.2: es gibt nun eine Action "Export: Get metadata from file and store it into the clipboard(Ultraschall)", die es einem ermöglicht die Metadaten einer MP3-Datei ins Clipboard zu packen. Optional kann man auch die Covergrafik exportieren. Auch verfügbar im Podcast-Menü._
+_5.2: es gibt nun eine Action "Export: Get metadata from file and store it into the clipboard(Ultraschall)", die es einem ermöglicht die Metadaten einer MP3-Datei ins Clipboard zu packen. Optional kann man auch die Covergrafik exportieren. Auch verfügbar im Podcast-Menü._
 
 ## Aufnahme  
 - Tape Mode  
-_5.1.2: Wenn man eine Aufnahme an einer Stelle gestartet hat, wo bereits Aufnahmen existierten, wurden sogenannte Takes erzeugt, sprich, die Aufnahmen wurden aufgeteilt in die alte und die neue Aufnahme untereinander, so dass man die beste Aufnahme auswählen konnte. Das hat über die Jahre zu vielen Verwirrungen geführt. Wir haben daher nun Tape Mode aktiviert, bei dem die Aufnahme einfach in die bestehende Aufnahme eingefügt wird, als hätte man die vorherige Aufnahme zerschnitten, verschoben und eine neue Aufnahme dazwischen gepackt. Das sollte weitaus intuitiver für die Meisten sein.
+_5.2: Wenn man eine Aufnahme an einer Stelle gestartet hat, wo bereits Aufnahmen existierten, wurden sogenannte Takes erzeugt, sprich, die Aufnahmen wurden aufgeteilt in die alte und die neue Aufnahme untereinander, so dass man die beste Aufnahme auswählen konnte. Das hat über die Jahre zu vielen Verwirrungen geführt. Wir haben daher nun Tape Mode aktiviert, bei dem die Aufnahme einfach in die bestehende Aufnahme eingefügt wird, als hätte man die vorherige Aufnahme zerschnitten, verschoben und eine neue Aufnahme dazwischen gepackt. Das sollte weitaus intuitiver für die Meisten sein.
 Wer das alte Verhalten haben möchte, startet in der Actionliste einfach die Action "Options: New recording splits existing items and adds takes (default)"_
 
 ## Navigation
@@ -107,7 +108,7 @@ Wer das alte Verhalten haben möchte, startet in der Actionliste einfach die Act
 _Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausgeführt. Das kann unerwünscht sein wenn man das Ende der Time-Selection passend zurecht schieben möchte, nicht den Anfang. Daher gibt es nun weitere Versionen der Action, die den eingestellten View erhalten, wenn der Follow-Mode ausgeschaltet ist. Diese haben "retain view" im Namen. gewünscht von Tim Pritlove_
 - Ctrl+rechts  
 _5.1.1: Während der Wiedergabe sprang nur der Editcursor, nicht der Playcursor weiter, im Gegensatz zu Ctrl+links. Das ist nun gefixt. - danke an Malik Aziz_    
-_5.1.2: Während Wiedergabe sprang der Playcursor nur zum nächsten Marker rechts vom Edit-Cursor. Jetzt springt es zum nächsten Marker rechts vom Playcursor. Wenn Wiedergabe gestopped ist, springt es weiterhin zum nächsten Cursor rechts vom Edit-Cursor. - danke an Malik Aziz_  
+_5.2: Während Wiedergabe sprang der Playcursor nur zum nächsten Marker rechts vom Edit-Cursor. Jetzt springt es zum nächsten Marker rechts vom Playcursor. Wenn Wiedergabe gestopped ist, springt es weiterhin zum nächsten Cursor rechts vom Edit-Cursor. - danke an Malik Aziz_  
 
 ## Recording
 - Muting von Tracks während der Aufnahme  
@@ -116,7 +117,7 @@ Es gibt auch als Alternative eine Action namens "Time Selection: Mute selected t
 - Ripple Insert Recording  
 _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_  
 _5.1.1: Es wurden keine sauberen Undo-Punkte erzeugt, so dass Undo und Redo Marker und Items im Projekt unvorhergesehen verschieben konnte. Das ist nun behoben, so dass mit ein paar Mal Undo die Aufnahme rückgängig und ein paar Mal Redo die Aufnahme wieder hergestellt werden kann._  
-_5.1.2: Das muten mit Alt+Y konnte manchmal kaputte Mutespuren erzeugen. Das ist nun gefixt._
+_5.2: Das muten mit Alt+Y konnte manchmal kaputte Mutespuren erzeugen. Das ist nun gefixt._
 
 ## Post Produktion
 - Manuelles Ducking von Tracks  
@@ -137,8 +138,8 @@ _Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde di
 - View bleibt erhalten, wenn Follow Mode aus ist  
 _Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
 - RippleCut  
-_5.1.2: Ripple Cut konnte Items ohne aktiven Take(z.B. Text-Items) nicht schneiden. Das ist nun behoben. (Regression aus 5.1)_
-_5.1.2: Ripple Cut hat die Item-Auswahl nicht entfernt, was schnelles bearbeiten von Items umständlich gemacht hat. Das ist nun behoben. (Regression aus 5.1)_
+_5.2: Ripple Cut konnte Items ohne aktiven Take(z.B. Text-Items) nicht schneiden. Das ist nun behoben. (Regression aus 5.1)_
+_5.2: Ripple Cut hat die Item-Auswahl nicht entfernt, was schnelles bearbeiten von Items umständlich gemacht hat. Das ist nun behoben. (Regression aus 5.1)_
 
 
 ## Marker Management  
@@ -146,8 +147,8 @@ _5.1.2: Ripple Cut hat die Item-Auswahl nicht entfernt, was schnelles bearbeiten
 _Es können jetzt mit der Action "Markers: Import chapters from file as markers(Ultraschall)" Kapitelmarken aus Audioformaten als Marker importiert werden. Bislang wurde nur WAV unterstützt, was wir auf eine Vielzahl weiterer Formate wie WAV, OGG, OPUS, MP3, etc erweitert haben.
 Mit der Action "Markers: Import edit-markers from mediafile as markers(Ultraschall)" erzeugt der Import Edit-Marker.
 Beide Actions sind auch im Podcast-Menü verfügbar._  
-_5.1.2: Kapitelmarkenimport setzte die Marker an die Position des nächsten Markers, nicht des aktuellen Markers. Das ist nun behoben. Danke an Joram_  
-_5.1.2: es gibt einen neuen Menüpunkt "Import chapter markers from chapter marker file" im Podcast-Menü -> 3. Post Production -> Chapter markers (in Post-Production), mit der es möglich ist, exportierte Kapitelmarkendateien wieder zu importieren. Gewünscht von ruppbe._  
+_5.2: Kapitelmarkenimport setzte die Marker an die Position des nächsten Markers, nicht des aktuellen Markers. Das ist nun behoben. Danke an Joram_  
+_5.2: es gibt einen neuen Menüpunkt "Import chapter markers from chapter marker file" im Podcast-Menü -> 3. Post Production -> Chapter markers (in Post-Production), mit der es möglich ist, exportierte Kapitelmarkendateien wieder zu importieren. Gewünscht von ruppbe._  
 - Go to Next Marker  
 _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen._
 - Edit Marker  
@@ -157,7 +158,7 @@ _Wenn man zwischen Projekt-Tabs hin und her gewechselt hat, so konnte es sein, d
 Der Markersound sollte aber nur abgespielt werden, wenn der Playcursor über einen Marker wandert. Dies ist behoben. gemeldet von Philipp Weißmann_
 - Marker Dashboard   
 _Wenn man als Kapitelmarkenbild ein anderes Format genutzt hat als die unterstützten .png oder .jpg, dann erschien eine kryptische Fehlermeldung. Das ist nun behoben. gemeldet von Malik Aziz_  
-_5.1.2: Bei Takes ohne Source-Datei konnte es zu einem Crash kommen. Das ist nun behoben. gemeldet von Thomas Kahle_
+_5.2: Bei Takes ohne Source-Datei konnte es zu einem Crash kommen. Das ist nun behoben. gemeldet von Thomas Kahle_
 
 ## MagicRouting
 _Beim Start wurde MagicRouting automatisch eingeschaltet. Das konnte dazu führen, dass beim Start Routings im zuletzt (wieder)-geöffneten Projekt überschrieben wurden. Es gibt nun eine Einstellung in den Settings, "Always start MagicRouting at startup", mit der man das automatische Einschalten von MagicRouting ausschalten kann.
