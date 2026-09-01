@@ -3,10 +3,10 @@ Ultraschall 5.1 Releasevideo(Youtube): https://www.youtube.com/watch?v=ypGYygd9R
 ## System
 
 - REAPER: Update auf die Version 6.83
-- API: Update der Ultraschall-API auf Version 4.9   
+- API: Update der Ultraschall-API auf Version 5.3   
 _mit 1.663 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können._  
 - SWS  
-_Update auf Version v2.13.2.0_  
+_Update auf Version v2.14.0.7
 - JS-Extension  
 _Update auf 1.3.10.0_  
 - 5.2: Update Reaper-Version auf 7.78
@@ -150,6 +150,7 @@ Beide Actions sind auch im Podcast-Menü verfügbar._
 _5.2: Kapitelmarkenimport setzte die Marker an die Position des nächsten Markers, nicht des aktuellen Markers. Das ist nun behoben. Danke an Joram_  
 _5.2: es gibt einen neuen Menüpunkt "Import chapter markers from chapter marker file" im Podcast-Menü -> 3. Post Production -> Chapter markers (in Post-Production), mit der es möglich ist, exportierte Kapitelmarkendateien wieder zu importieren. Gewünscht von ruppbe._  
 - Go to Next Marker  
+_5.2 : es gibt einen neuen Menüpunkt "Import chapter markers from chapter marker file at editcursor-position(Ultraschall)" im Untermenu "Chapter markers (in Post-Production)", der es einem ermöglicht exportierte Kapitelmarken ab der Position des Editcursors einzufügen. gewünscht von Max Jacob Ost_
 _Wenn man mit der Action "Go to Next Marker" ans Ende des Projekts gekommen ist, sprang der Editcursor immer zwischen dem letzten Marker und dem Ende des Projektes hin und her. Das ist nun behoben und der Editcursor bleibt am Ende des Projektes auch dort stehen._
 - Edit Marker  
 _Mit Shift+E kann man jetzt einen Edit-Marker anlegen, dem man eine Kurzbeschreibung hinzufügen kann. Dadurch weiß man sofort, weshalb man den Marker angelegt hat._
@@ -167,6 +168,13 @@ Das bewirkt, dass der zuletzt eingestellte State des MagicRoutings wieder herges
 ## Soundboard
 - Playlist-Feature  
 _Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist jetzt behoben, dank tomtjes._
+
+## Playsound Actions
+_5.2: Es ist nun möglich sich eine Action in der Actionliste zu erstellen, die einen bestimmten Sound in der Soundboardspur abspielt oder in der Soundboardspur ablegt.
+Dazu in der Actionliste die Action "Sounds: Create new audio-play-action for soundboard track" raussuchen und starten. Im sich öffnenden Dialog kann man nun die Sounddatei auswählen, testanhören(Soundboardspur ist dafür notwendig!), auswählen ob eine Kapitelmarke eingefügt werden soll immer wenn der Sound abgespielt wird, ob der Sound abgespielt werden soll oder als Audiodatei in die Soundboardspur eingefügt werden soll sowie das Volume.
+Hat man alles eingestellt, klickt man auf "Create audioplay-action" und wird gefragt, ob man das Audio auch auf einen Shortcut legen will(Tastatur oder einen Midi-Controller).
+Danach kann der Sound immer per Tastendruck abgespielt werden, wenn eine Soundboardspur vorliegt.
+Die Action kann man in der Actionliste finden, wenn man nach dem Dateinamen der verwendeten Sounddatei sucht._
 
 ## Stream Deck  
 - Fehlermeldung  
