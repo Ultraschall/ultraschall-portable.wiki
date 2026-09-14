@@ -71,6 +71,7 @@ _5.1.1: Einstellungen wurden nicht gespeichert(Regression aus 5.1) - das ist nun
 ## Ultraschall Dynamics
 - grafischer Bereich
 _5.2: Die Punkte im GFX-Bereich haben nun die Kürzel als Text, damit man weiß, ob es Target (T), Noise Floor (NF) oder Noise Gate (NG) ist. So kann man schnell sehen, welcher Punkt durch welchen Regler beeinflusst wird._
+_5.2: Die Punkte sind jetzt nicht mehr orange sondern in Ultraschall gelb._
 
 ## Export
 - AudioGram  
