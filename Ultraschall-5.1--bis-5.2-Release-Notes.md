@@ -6,7 +6,7 @@ Ultraschall 5.1 Releasevideo(Youtube): https://www.youtube.com/watch?v=ypGYygd9R
 - API: Update der Ultraschall-API auf Version 5.3   
 _mit 1.663 LUA-Funktionen um Podcasting-Features in REAPER komfortabler programmieren zu können._  
 - SWS  
-_Update auf Version v2.14.0.7
+_Update auf Version v2.14.0.7_
 - JS-Extension  
 _Update auf 1.3.10.0_  
 - 5.2: Update Reaper-Version auf 7.78
@@ -51,6 +51,8 @@ _5.2: Die Größe des Soundcheck-Fensters wird nicht mehr forciert, da das Verha
 - Toolbar Buttons  
 _5.2: Follow-Mode und Mouse-Over-Mode-Buttons wurden nicht korrekt umgestellt auf richtigen Modus, wenn man zwischen Tabs hin und her wechselte, das ist nun behoben (gemeldet von nitramred)_  
 _5.2: Das Reaper-Fenster war nicht maximiert beim Erststart, das ist nun behoben(Regression aus 5.1)_
+- TCP-Toolbar
+_5.2: Im TCP(der Bereich, wo die Track Controls wie Mute und Solo angezeigt werden) gibt es jetzt Buttons, mit denen man schnell einen Track, einen Studiolink Track und einen Soundboard Track erstellen kann. Das dürfte das Einrichten von Projekten sehr viel einfacher gestalten. Danke an Malik für die Designs der Buttons._
 
 ## Ultraclock  
 - LUFS-Lautheits-Messung  
@@ -65,6 +67,10 @@ _5.2: Die anklickbaren Elemente werden nun gehighlighted durch heller werden und
 _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde neu implementiert und beschleunigt. Das klicken auf die LUFS-Messung 
  öffnet jetzt das LUFS-Metering-Plugin im Master-Track, was vorher nicht immer der Fall war und zu Fehlern führte. Es gab desweiteren kosmetische Veränderungen für Non-Retina Auflösungen._   
 _5.1.1: Einstellungen wurden nicht gespeichert(Regression aus 5.1) - das ist nun behoben_
+
+## Ultraschall Dynamics
+- grafischer Bereich
+_5.2: Die Punkte im GFX-Bereich haben nun die Kürzel als Text, damit man weiß, ob es Target (T), Noise Floor (NF) oder Noise Gate (NG) ist. So kann man schnell sehen, welcher Punkt durch welchen Regler beeinflusst wird._
 
 ## Export
 - AudioGram  
