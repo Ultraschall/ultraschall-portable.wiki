@@ -26,7 +26,7 @@ _Unter Linux war die Anzeige von Ultraschall noch nicht so ganz rund. Jetzt sind
 _Die Templates wurden vom Installer bisher in ein Backup verschoben. Ab der 5.1.1 bleiben diese nun erhalten. - danke an Heiko Panjas_
 - 5.1.1: Versionscheck  
 _Beim Start von Ultraschall nach der Installation warnen wir nun einmalig, wenn die falsche Reaper-Version installiert wurde, inklusive einem Link, wo die richtige Version von Reaper zu finden ist._
-- 5.2: Rosetta
+- 5.2: Rosetta  
 _Der Installer verlangt auf MacOS nicht mehr eine Rosetta-Installation._  
 
 ## User Interface und Dialoge
@@ -51,8 +51,10 @@ _5.2: Die Größe des Soundcheck-Fensters wird nicht mehr forciert, da das Verha
 - Toolbar Buttons  
 _5.2: Follow-Mode und Mouse-Over-Mode-Buttons wurden nicht korrekt umgestellt auf richtigen Modus, wenn man zwischen Tabs hin und her wechselte, das ist nun behoben (gemeldet von nitramred)_  
 _5.2: Das Reaper-Fenster war nicht maximiert beim Erststart, das ist nun behoben(Regression aus 5.1)_
-- TCP-Toolbar
+- TCP-Toolbar  
 _5.2: Im TCP(der Bereich, wo die Track Controls wie Mute und Solo angezeigt werden) gibt es jetzt Buttons, mit denen man schnell einen Track, einen Studiolink Track und einen Soundboard Track erstellen kann. Das dürfte das Einrichten von Projekten sehr viel einfacher gestalten. Danke an Malik für die Designs der Buttons._
+- Ultraschall Settings Dialog  
+_5.2: Wir haben den Settings Dialog komplett neu geschrieben und gestaltet. Er sollte nun übersichtlicher sein und ist mit Screenreader bedienbar(benötigt Osara-Extension)_
 
 ## Ultraclock  
 - LUFS-Lautheits-Messung  
@@ -69,8 +71,8 @@ _Die Uhr konnte bei manchen Soundcheck-Anzeigen Reaper verlangsamen. Das wurde n
 _5.1.1: Einstellungen wurden nicht gespeichert(Regression aus 5.1) - das ist nun behoben_
 
 ## Ultraschall Dynamics
-- grafischer Bereich
-_5.2: Die Punkte im GFX-Bereich haben nun die Kürzel als Text, damit man weiß, ob es Target (T), Noise Floor (NF) oder Noise Gate (NG) ist. So kann man schnell sehen, welcher Punkt durch welchen Regler beeinflusst wird._
+- grafischer Bereich  
+_5.2: Die Punkte im GFX-Bereich haben nun die Kürzel als Text, damit man weiß, ob es Target (T), Noise Floor (NF) oder Noise Gate (NG) ist. So kann man schnell sehen, welcher Punkt durch welchen Regler beeinflusst wird._  
 _5.2: Die Punkte sind jetzt nicht mehr orange sondern in Ultraschall gelb._
 
 ## Export
@@ -116,6 +118,8 @@ _Skip Loop Playback verschiebt den View zum Anfang der Time-Selection wenn ausge
 - Ctrl+rechts  
 _5.1.1: Während der Wiedergabe sprang nur der Editcursor, nicht der Playcursor weiter, im Gegensatz zu Ctrl+links. Das ist nun gefixt. - danke an Malik Aziz_    
 _5.2: Während Wiedergabe sprang der Playcursor nur zum nächsten Marker rechts vom Edit-Cursor. Jetzt springt es zum nächsten Marker rechts vom Playcursor. Wenn Wiedergabe gestopped ist, springt es weiterhin zum nächsten Cursor rechts vom Edit-Cursor. - danke an Malik Aziz_  
+- Shuttle-Skripte(JKL)  
+_5.2: Shift+J und Shift+L springen einen kurzen Schritt zurück oder vorwärts und spielen das dort vorhandene Audio mit ab. Die Schrittweite ist in den Ultraschall Settings einstellbar_
 
 ## Recording
 - Muting von Tracks während der Aufnahme  
@@ -125,6 +129,8 @@ Es gibt auch als Alternative eine Action namens "Time Selection: Mute selected t
 _Edit Marker wurden verändert, wenn man Ripple Insert Recording benutzt hat. Dies wurde behoben. gemeldet von Max Jacob Ost_  
 _5.1.1: Es wurden keine sauberen Undo-Punkte erzeugt, so dass Undo und Redo Marker und Items im Projekt unvorhergesehen verschieben konnte. Das ist nun behoben, so dass mit ein paar Mal Undo die Aufnahme rückgängig und ein paar Mal Redo die Aufnahme wieder hergestellt werden kann._  
 _5.2: Das muten mit Alt+Y konnte manchmal kaputte Mutespuren erzeugen. Das ist nun gefixt._
+- Replace Recording  
+_5.2: Replace Recording erlaubt es den Bereich in einer Zeitselektion neu aufzunehmen. Dazu macht man eine Zeitselektion, schaltet die Tracks, auf denen aufgenommen werden soll auf scharf, setzt den Editcursor vor die Zeitselektion und wählt das Shortcut Ctrl+Alt+Shift+R. Dabei gibt es zwei Modi, die in den Settings auf der Recording-Seite eingestellt werden können: einmal mit Preview(dann wird die aufzunehmende Stelle einmal abgespielt, dann 3 Sekunden Pause, dann startet die Aufnahme) und einmal ohne Preview, so dass die Aufnahme sofort startet._
 
 ## Post Produktion
 - Manuelles Ducking von Tracks  
@@ -145,8 +151,9 @@ _Wenn man bislang RippleCut angewendet hat während Play lief, so blieb wurde di
 - View bleibt erhalten, wenn Follow Mode aus ist  
 _Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum Playcursor, weg vom Schnitt. Das passiert nur noch, wenn der Follow Mode an ist. Ansonsten bleibt der View beim gerade gemachten Schnitt stehen._
 - RippleCut  
-_5.2: Ripple Cut konnte Items ohne aktiven Take(z.B. Text-Items) nicht schneiden. Das ist nun behoben. (Regression aus 5.1)_
+_5.2: Ripple Cut konnte Items ohne aktiven Take(z.B. Text-Items) nicht schneiden. Das ist nun behoben. (Regression aus 5.1)_  
 _5.2: Ripple Cut hat die Item-Auswahl nicht entfernt, was schnelles bearbeiten von Items umständlich gemacht hat. Das ist nun behoben. (Regression aus 5.1)_
+_5.2: Wenn eine Zeitselektion bis zu einem Marker gesetzt wurde, so wurde der Marker direkt am Ende der Zeitselektion nicht mitverschoben. Das ist nun behoben. _
 
 
 ## Marker Management  
