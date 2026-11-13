@@ -153,7 +153,7 @@ _Wenn man einen Schnitt gemacht hat, während Play lief, so sprang der View zum 
 - RippleCut  
 _5.2: Ripple Cut konnte Items ohne aktiven Take(z.B. Text-Items) nicht schneiden. Das ist nun behoben. (Regression aus 5.1)_  
 _5.2: Ripple Cut hat die Item-Auswahl nicht entfernt, was schnelles bearbeiten von Items umständlich gemacht hat. Das ist nun behoben. (Regression aus 5.1)_  
-_5.2: Wenn eine Zeitselektion bis zu einem Marker gesetzt wurde, so wurde der Marker direkt am Ende der Zeitselektion nicht mitverschoben. Das ist nun behoben. _
+_5.2: Wenn eine Zeitselektion bis zu einem Marker gesetzt wurde, so wurde der Marker direkt am Ende der Zeitselektion nicht mitverschoben. Das ist nun behoben._  
 
 
 ## Marker Management  
