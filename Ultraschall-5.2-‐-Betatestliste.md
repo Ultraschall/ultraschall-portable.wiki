@@ -1,10 +1,11 @@
-Zum Ablauf:
-Die aktuell benötigte Version ist Reaper 7.86.
+## Zum Ablauf:
+Die aktuell benötigte Version ist **Reaper 7.86**.
 
 Testet Ultraschall 5.2 mal im Produktivbetrieb, ob noch alles sich so verhält, wie Ihr es gewohnt seid. Bei sämtlichen Abweichungen, meldet uns:
-a) was wolltet Ihr tun(welchen Shortcut/Button habt ihr z.B: geklickt)?
-b) was hattet Ihr erwartet an Verhalten?
-c) was ist stattdessen passiert?
+1. Was wolltet Ihr tun(welchen Shortcut/Button habt ihr z.B: geklickt)?
+2. Was hattet Ihr erwartet an Verhalten?
+3. Was ist stattdessen passiert?
+
 Schickt uns auch das Projekt, an dem Ihr arbeitet(nur die rpp-Datei) und speichert es einmal ab, NACH dem fehlerhaften Verhalten(als "Fehler-Nachher.rpp"), dann macht Undo, dann speichert es nochmal unter "Fehler-Vorher.rpp").
 Gebt auch unbedingt an, welches Betriebssystem Ihr benutzt habt und macht gern Screenshots.
 Bonuspunkte, wenn Ihr ein Screenvideo vom fehlerhaften Verhalten macht, das könnt Ihr am Besten mit LiceCap: https://www.cockos.com/licecap/
@@ -14,6 +15,30 @@ Ansonsten gibt es noch viele Bugfixes und neue Features, die Ihr mal testen soll
 Gebt uns auch bitte Feedback, wenn Ihr nicht versteht, wie ein Feature funktioniert, auch das hilft uns da nochmal nachzuschrauben.
 
 Und gebt uns gern Feedback, wenn etwas genauso funktioniert, wie es gedacht ist. dann können wir das als "funktioniert" abhaken.
+
+## Download URLs REAPER 7.86
+* Windows: https://www.reaper.fm/files/7.x/reaper786_x64-install.exe
+* macOS: https://www.reaper.fm/files/7.x/reaper786_universal.dmg
+* linux x86: https://www.reaper.fm/files/7.x/reaper786_linux_x86_64.tar.xz
+* linux aarch64: https://www.reaper.fm/files/7.x/reaper786_linux_aarch64.tar.xz
+
+## Download Ultraschall Beta 5.2 (build 311)
+* Windows: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_311_202612041848/ULTRASCHALL_R5.2.0-preview.msi
+* macOS: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_311_202612041848/ULTRASCHALL_R5.2.0-preview.dmg
+* linux x86: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_311_202612041848/ULTRASCHALL_R5.2.0-x86_64-preview.tar.gz
+* linux aarch64: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_311_202612041848/ULTRASCHALL_R5.2.0-aarch64-preview.tar.gz
+
+## vor der Installation:
+* Bitte deinstalliert vorhanden Versionen von Reaper und Ultraschall.
+* Macht Backups!
+
+## Installation
+wichtig: wir haben den windows und macOS installer nicht signiert. Das OS wird also rumjammern. Unter macOS müsst ihr in den Systemeinstellungen unter Sicherheit einmal erlauben, dass der installer ausgeführt werden darf. Bei Windows kann es schon beim download zu einer Meldung kommen, dass die Datei umsigniert ist. Das ist in okay.
+### installiert reaper
+* startet reaper einmal und beendet es direkt wieder.
+### installiert Ultraschall
+* Windows und macOS: einfach den Installer starten und durchlaufen lassen
+* Linux: ein Terminalfenster öffnen. Das tar.gz entpacken und die install.sh ausführen
 
 
 Hier nun noch eine Liste an Dingen, die neu/geändert sind in ULtraschall 5.2 und getestet werden müssen.
