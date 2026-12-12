@@ -43,9 +43,26 @@ wichtig: wir haben den windows und macOS installer nicht signiert. Das OS wird a
 ### installiert reaper
 * startet reaper einmal und beendet es direkt wieder.
 ### installiert Ultraschall
-* Windows und macOS: einfach den Installer starten und durchlaufen lassen
-* Linux: ein Terminalfenster öffnen. Das tar.gz entpacken und die install.sh ausführen
+#### Windows und macOS: einfach den Installer starten und durchlaufen lassen
+#### Linux
+* download reaper to your download folder
+* open a terminal and execute these commands:
+``` shell
+cd ~/Downloads
+tar -xf reaper786_linux_aarch64.tar.xz 
+cd reaper_linux_aarch64/
+./install-reaper.sh 
+```
+now start reaper once and exit it right away.
+* download ultraschall for linux-x86 or linux-arch64
+* open a terminal and execute these commands:
 
+``` shell
+cd ~/Downloads
+tar -xf ULTRASCHALL_R5.2.0-aarch64-preview.tar.gz 
+cd ULTRASCHALL_R5.2.0-aarch64-preview/
+./install.sh 
+```
 
 Hier nun noch eine Liste an Dingen, die neu/geändert sind in ULtraschall 5.2 und getestet werden müssen.
 
