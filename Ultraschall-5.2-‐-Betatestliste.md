@@ -22,13 +22,13 @@ Und gebt uns gern Feedback, wenn etwas genauso funktioniert, wie es gedacht ist.
 * linux x86: https://www.reaper.fm/files/7.x/reaper786_linux_x86_64.tar.xz
 * linux aarch64: https://www.reaper.fm/files/7.x/reaper786_linux_aarch64.tar.xz
 
-## Download Ultraschall Beta 5.2 (build 311)
+## Download Ultraschall Beta 5.2 (build 311) (schon veraltet!)
 * Windows: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_311_202612041848/ULTRASCHALL_R5.2.0-preview.msi
 * macOS: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_311_202612041848/ULTRASCHALL_R5.2.0-preview.dmg
 * linux x86: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_311_202612041848/ULTRASCHALL_R5.2.0-x86_64-preview.tar.gz
 * linux aarch64: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_311_202612041848/ULTRASCHALL_R5.2.0-aarch64-preview.tar.gz
 
-## Download Ultraschall Beta 5.2 (build 311)
+## Download Ultraschall Beta 5.2 (build 312)
 * Windows: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_312_202612121615/ULTRASCHALL_R5.2.0-preview.msi
 * macOS: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_312_202612121615/ULTRASCHALL_R5.2.0-preview.dmg
 * linux x86: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_312_202612121615/ULTRASCHALL_R5.2.0-x86_64-preview.tar.gz
