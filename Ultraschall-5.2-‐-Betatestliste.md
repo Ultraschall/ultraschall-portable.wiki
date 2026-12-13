@@ -71,7 +71,7 @@ _Update auf 1.3.10.0_
 - 5.2: Update Reaper-Version auf 7.78
 
 ## GUI
-- bitte mal testen, ob das Fenster des Startscreens und der Ultraschall Settings in der richtigen Größe erscheinen, also weder zu klein noch zu groß.
+(Läuft!)- bitte mal testen, ob das Fenster des Startscreens und der Ultraschall Settings in der richtigen Größe erscheinen, also weder zu klein noch zu groß.
 Gebt beim Feedback dazu an, ob welches Betriebssystem Ihr benutzt habt und ob Euer Rechner HiDPI/Retina unterstützt.
 Wichtig: auf Retina-Macs werden angeschlossene externe Bildschirme als nicht-Retina behandelt. Wenn Ihr also mit nem externen Monitor am Mac testet und da Auffälligkeiten Euch auffallen, sagt bitte dazu, ob Ihr nen externen Monitor benutzt habt.
 
