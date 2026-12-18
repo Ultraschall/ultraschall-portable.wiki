@@ -35,10 +35,10 @@ Und gebt uns gern Feedback, wenn etwas genauso funktioniert, wie es gedacht ist.
 * linux aarch64: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_312_202612121615/ULTRASCHALL_R5.2.0-aarch64-preview.tar.gz
 
 ## Download Ultraschall Beta 5.2 (build 313)
-* Windows: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181653/ULTRASCHALL_R5.2.0-preview.msi
-* macOS: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181653/ULTRASCHALL_R5.2.0-preview.dmg
-* linux x86: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181653/ULTRASCHALL_R5.2.0-x86_64-preview.tar.gz
-* linux aarch64: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181653/ULTRASCHALL_R5.2.0-aarch64-preview.tar.gz
+* Windows: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181812/ULTRASCHALL_R5.2.0-preview.msi
+* macOS: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181812/ULTRASCHALL_R5.2.0-preview.dmg
+* linux x86: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181812/ULTRASCHALL_R5.2.0-x86_64-preview.tar.gz
+* linux aarch64: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181812/ULTRASCHALL_R5.2.0-aarch64-preview.tar.gz
 
 ## vor der Installation:
 * Bitte deinstalliert vorhanden Versionen von Reaper und Ultraschall.
