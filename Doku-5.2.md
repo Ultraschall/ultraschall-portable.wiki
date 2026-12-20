@@ -1,5 +1,5 @@
 ## Installation Linux:
-
+https://github.com/Ultraschall/ultraschall-portable/wiki/Ultraschall-5.2-%E2%80%90-Betatestliste#download-ultraschall-beta-52-build-313
 
 ## Ultraschall Settings:  
 _General:_  
