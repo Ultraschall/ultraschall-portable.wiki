@@ -72,6 +72,8 @@ _Devices-Tab:_
 <img width="514" height="359" alt="image" src="https://github.com/user-attachments/assets/2531b3a1-7ecc-4c6c-a497-dbd47a6d1624" />
 
 ## Audiogramme
+<img width="1156" height="720" alt="image" src="https://github.com/user-attachments/assets/2c6b0fdc-964e-4142-87ea-18259001ec1b" />
+
 
 ## MP3 Metadata to Clipboard
 
