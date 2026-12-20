@@ -63,6 +63,10 @@ _Devices-Tab:_
 <img width="281" height="371" alt="worktime-counter" src="https://github.com/user-attachments/assets/18423094-ac17-494b-afc7-c923773afdbd" />
 
 ## Blink Ultraclock x minutes before end of show(Ultraclock)
+<img width="761" height="368" alt="image" src="https://github.com/user-attachments/assets/f097a232-e3bd-4450-91c8-9c88bb1405c8" />
+
+<img width="298" height="369" alt="BlinkBeforeEnd" src="https://github.com/user-attachments/assets/da5f801d-f6aa-41d0-8617-45cbcfa9e96e" />
+
 
 ## Ultraschall Dynamics
 <img width="514" height="359" alt="image" src="https://github.com/user-attachments/assets/2531b3a1-7ecc-4c6c-a497-dbd47a6d1624" />
