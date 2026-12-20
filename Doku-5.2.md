@@ -1,4 +1,4 @@
-##Ultraschall Settings:  
+## Ultraschall Settings:  
 _General:_  
 <img width="672" height="405" alt="Settings-General" src="https://github.com/user-attachments/assets/81755687-c791-476b-a44b-84fe353f59fc" />
 
@@ -51,7 +51,7 @@ _Soundcheck-Tab:_
 Devices-Tab:  
 <img width="674" height="408" alt="image" src="https://github.com/user-attachments/assets/627ac98a-c569-4ed9-9189-58a29aedd7a6" />
 
-##Replace Recording(Punch In)
+## Replace Recording(Punch In)
 
 ## Add Tracks Toolbar
 
