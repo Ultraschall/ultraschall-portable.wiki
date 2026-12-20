@@ -83,6 +83,8 @@ _Devices-Tab:_
 <img width="612" height="233" alt="TapeModeOff" src="https://github.com/user-attachments/assets/2c94959f-dd06-4970-a943-cc292daf2564" />
 
 ## Playsound Action
+<img width="524" height="168" alt="image" src="https://github.com/user-attachments/assets/d53baeb0-afd9-45df-a0ec-f613528fd86d" />
+
 
 ## Chaptermarker Import at Edit Cursor
 
