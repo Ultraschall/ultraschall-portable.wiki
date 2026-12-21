@@ -52,7 +52,7 @@ _5.2: Die Größe des Soundcheck-Fensters wird nicht mehr forciert, da das Verha
 _5.2: Follow-Mode und Mouse-Over-Mode-Buttons wurden nicht korrekt umgestellt auf richtigen Modus, wenn man zwischen Tabs hin und her wechselte, das ist nun behoben (gemeldet von nitramred)_  
 _5.2: Das Reaper-Fenster war nicht maximiert beim Erststart, das ist nun behoben(Regression aus 5.1)_
 - TCP-Toolbar  
-_5.2: Im TCP(der Bereich, wo die Track Controls wie Mute und Solo angezeigt werden) gibt es jetzt Buttons, mit denen man schnell einen Track, einen Studiolink Track und einen Soundboard Track erstellen kann. Das dürfte das Einrichten von Projekten sehr viel einfacher gestalten. Danke an Malik für die Designs der Buttons._
+_5.2: Im TCP(der Bereich, wo die Track Controls wie Mute und Solo angezeigt werden) gibt es jetzt Buttons, mit denen man schnell einen Track, einen Studiolink Track und einen Soundboard Track erstellen kann. Das dürfte das Einrichten von Projekten sehr viel einfacher gestalten. Diese weisen die Tracks auch dem nächsten, unbenutzten Audiointerface-Input zu, so dass man das nicht mehr per Hand einstellen muss. Danke an Malik für die Designs der Buttons._
 - Ultraschall Settings Dialog  
 _5.2: Wir haben den Settings Dialog komplett neu geschrieben und gestaltet. Er sollte nun übersichtlicher sein und ist mit Screenreader bedienbar(benötigt Osara-Extension)_
 
@@ -96,7 +96,8 @@ _Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine 
 _Es gibt eine neue Action, die es schnell einem erlaubt die Time-Selection als Flac rauszurendern. Man wählt eine Time-Selection, startet die Action "Quick render of the snippet in time selection as Flac", gibt einen Namen ein und dann wird die Projektstelle rausgerendert. Das Ergebnis wird im Projektordner/RenderedSnippets gespeichert.
 Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgerendert hat._
 - Youtube-Chapters  
-_Im Menü Podcast > Chapter markers gibt es jetzt einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._
+_Im Menü Podcast > Chapter markers gibt es jetzt einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._  
+_5.2: Edit und andere Marker wurden mit exportiert. Jetzt sind es nur noch die Chaptermarker._
 - Kapitelmarken URLs    
 _Das Exportieren von Kapitelmarken als chapters.txt-Datei unterstützt neu eingegebene Kapitelmarken-URLs. Somit ist der Import von Kapitelmarken mit Urls etwas leichter für PodLove. gewünscht von d33pjs_
 - Render Fertig-Ping  
@@ -182,7 +183,8 @@ Das bewirkt, dass der zuletzt eingestellte State des MagicRoutings wieder herges
 ## Soundboard
 - Playlist-Feature  
 _Manchmal spielte die Action für den nächsten Sound in der Soundboard-Playlist den falschen Sound. Dies ist jetzt behoben, dank tomtjes._
-
+- Template Armed  
+_5.2: Das Soundboard-Template war nicht gearmed beim Hinzufügen eines Soundboard-Tracks, was dazu führen kann, dass man aus Versehen die Soundboardspur nicht mit aufnimmt._
 ## Playsound Actions
 _5.2: Es ist nun möglich sich eine Action in der Actionliste zu erstellen, die einen bestimmten Sound in der Soundboardspur abspielt oder in der Soundboardspur ablegt.
 Dazu in der Actionliste die Action "Sounds: Create new audio-play-action for soundboard track" raussuchen und starten. Im sich öffnenden Dialog kann man nun die Sounddatei auswählen, testanhören(Soundboardspur ist dafür notwendig!), auswählen ob eine Kapitelmarke eingefügt werden soll immer wenn der Sound abgespielt wird, ob der Sound abgespielt werden soll oder als Audiodatei in die Soundboardspur eingefügt werden soll sowie das Volume.
