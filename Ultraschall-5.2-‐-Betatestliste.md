@@ -40,7 +40,7 @@ Und gebt uns gern Feedback, wenn etwas genauso funktioniert, wie es gedacht ist.
 * linux x86: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181812/ULTRASCHALL_R5.2.0-x86_64-preview.tar.gz
 * linux aarch64: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_313_202612181812/ULTRASCHALL_R5.2.0-aarch64-preview.tar.gz
 
-## Download Ultraschall Beta 5.2 (build 314) (auch veraltet!)
+## Download Ultraschall Beta 5.2 (build 314)
 * Windows: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_314_202612221225/ULTRASCHALL_R5.2.0-preview.msi
 * macOS: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_314_202612221225/ULTRASCHALL_R5.2.0-preview.dmg
 * linux x86: https://github.com/Ultraschall/ultraschall-installer/releases/download/R5.2.0_314_202612221225/ULTRASCHALL_R5.2.0-x86_64-preview.tar.gz
