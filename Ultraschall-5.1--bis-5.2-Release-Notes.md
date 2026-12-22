@@ -94,7 +94,10 @@ _Unter Windows kann man jetzt auch m4a als Audioformat exportieren._
 _Benannte man das Preset MP3 um in mp3, so wurde es nicht mehr erkannt und eine Fehlermeldung erschien. Presets können nun groß und klein geschrieben benannt sein. gemeldet von Malik Aziz_
 - Quick Snippet Render  
 _Es gibt eine neue Action, die es schnell einem erlaubt die Time-Selection als Flac rauszurendern. Man wählt eine Time-Selection, startet die Action "Quick render of the snippet in time selection as Flac", gibt einen Namen ein und dann wird die Projektstelle rausgerendert. Das Ergebnis wird im Projektordner/RenderedSnippets gespeichert.
-Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgerendert hat._
+Die Dateinamen beinhalten die Projektposition, an der man die Stelle herausgerendert hat.
+
+Die Option ist auch im Podcast-Menü -> Export zu finden_
+_5.2: fragt nun nach, ob nach dem Export die Datei im Explorer/Finder gezeigt werden soll._
 - Youtube-Chapters  
 _Im Menü Podcast > Chapter markers gibt es jetzt einen Menüpunkt namens "Export Youtube Chapters to Clipboard", der die Kapitelmarken im Youtube-Kapitelmarkenstil in die Zwischenablage packt. Diese kann man in der Description des zu erstellenden Youtube-Videos nutzen, um Kapitelmarken zu setzen._  
 _5.2: Edit und andere Marker wurden mit exportiert. Jetzt sind es nur noch die Chaptermarker._
