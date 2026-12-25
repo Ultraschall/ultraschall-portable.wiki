@@ -22,6 +22,9 @@ Node.js ab Version 18, inklusive npm
 
 - Audacity Screenshot updaten auf Audacity 4
 
+## Ordner für die Änderung ist:
+```docs```
+
 ## Installation Linux:
 https://github.com/Ultraschall/ultraschall-portable/wiki/Ultraschall-5.2-%E2%80%90-Betatestliste#download-ultraschall-beta-52-build-313
 
