@@ -1,3 +1,25 @@
+# Anzeigen der Webseite (local)
+
+## Vorraussetzungen (MAC):
+
+Node.js ab Version 18, inklusive npm
+
+## Einmalig einrichten:
+- Node.js
+- Repository holen ( https://github.com/Ultraschall/ultraschall-manual/tree/doku-5.2 )
+- in dem Zweig ultraschall-manual
+  ```npm install ``` ausführen
+
+## Webserver starten mit
+```npm run start```
+(Der Browser öffnet sich von selbst)
+
+## Offene Punkte
+- Es werden einige veraltete Versionen verwendet. => Umsetzung nach Abschuss von Doku für 5.2 
+- DeepL hat ein neues vollkommen überteuertes Model für die Übersetzung, für diese Version geht es noch mit der Freien Version, danach Umzug auf Google geplant (Nach 5.2 Abschluss)
+
+# Neuerungen in 5.2
+
 - Audacity Screenshot updaten auf Audacity 4
 
 ## Installation Linux:
